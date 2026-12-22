@@ -82,8 +82,8 @@ nav button{padding:0 13px}
 #opts{position:absolute;z-index:5;top:56px;left:0;right:0;margin:0;padding:4px;list-style:none;background:var(--bg);border:2px solid var(--ink);border-radius:6px;max-height:340px;overflow:auto;box-shadow:0 10px 24px #0b1e3833}
 #opts li{padding:10px 12px;border-radius:4px;cursor:pointer;line-height:1.3}
 #opts li[aria-selected=true]{background:var(--sky)}
-#join{margin-top:12px;padding:16px 20px;border:2px solid var(--ink);border-radius:8px}#join label{font-weight:700}#join div{display:flex;gap:8px;margin-top:8px}#join p{margin:8px 0 0;font-size:14px;color:var(--soft)}
-#nick{flex:1;height:46px;padding:0 14px;border:2px solid var(--ink);border-radius:6px;background:var(--bg);font-size:16px}
+#join label{display:block;font-weight:700;margin-bottom:6px}#join p{margin:0 0 14px}#joinSay{margin:10px 0 0!important;font-size:14px;color:var(--soft)}
+#nick{width:100%;height:50px;padding:0 14px;border:2px solid var(--ink);border-radius:6px;background:var(--bg);font-size:17px}
 .line{display:flex;justify-content:space-between;gap:16px}#clock{margin:8px 0 0;font-size:15px;color:var(--soft);white-space:nowrap}#clock b{color:var(--ink);font-size:17px;font-variant-numeric:tabular-nums}
 #say.err{color:light-dark(#b3261e,#ff9c92);font-weight:600}.locked{color:var(--soft);border-style:dashed}
 #sil{margin:12px 0 0;display:flex;align-items:end;gap:18px;background:var(--sky);border-radius:8px;padding:12px 20px 0;overflow:hidden}
@@ -94,6 +94,7 @@ nav button{padding:0 13px}
 #end.pic{grid-template-columns:auto minmax(0,1fr) auto}
 #say{min-height:24px;margin:8px 0 0;font-size:15px;color:var(--soft)}
 #end{margin-top:12px;padding:20px;background:var(--sky);border-radius:8px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center}
+#postErr{grid-column:1/-1;order:9;margin:0!important;padding:10px 14px;border-radius:6px;background:var(--bg);color:light-dark(#b3261e,#ff9c92);font-weight:600}
 #stamp{display:inline-block;margin:0 0 8px!important;padding:4px 12px;border-radius:5px;background:var(--go);color:#fff;font-weight:700}#stamp.lost{background:#4d5d74}
 #end h2{font-size:clamp(28px,5vw,40px)}#end p{margin:4px 0 0}
 #end .acts{display:flex;flex-wrap:wrap;gap:8px}
@@ -107,8 +108,7 @@ nav button{padding:0 13px}
 </div>
 <div class="line"><p id="say" role="status"></p><p id="clock" hidden><span>Time</span> <b role="timer">0:00</b></p></div>
 <figure id="sil" hidden><svg viewBox="0 0 200 192" role="img" aria-label="Silhouette of the mystery teammate"><path/><image width="2800"/></svg><figcaption></figcaption></figure>
-<form id="join" hidden><label for="nick">Join today's leaderboard</label><div><input id="nick" maxlength="20" placeholder="Username" autocomplete="nickname"><button class="main" id="bJoin">Add me</button></div><p id="joinSay" role="status">Your username, guesses and time will be visible to anyone with the link. After today, you'll be added automatically each day you solve it in this browser.</p></form>
-<section id="end" hidden><div><p id="stamp" hidden></p><p id="endLead"></p><h2 id="endName"></h2><p id="endInfo"></p><p id="next"></p></div><div class="acts"><button class="main" id="bShare">Copy result</button><button id="bAgain">Practice round</button><button id="bToday" hidden>Today's puzzle</button></div></section>
+<section id="end" hidden><div><p id="stamp" hidden></p><p id="endLead"></p><h2 id="endName"></h2><p id="endInfo"></p><p id="next"></p></div><p id="postErr" role="alert" hidden></p><div class="acts"><button class="main" id="bShare">Copy result</button><button id="bPost" hidden>Post results on leaderboard</button><button id="bAgain">Practice round</button><button id="bToday" hidden>Today's puzzle</button></div></section>
 
 <style>
 #board{display:grid;gap:8px;margin-top:12px}
@@ -162,6 +162,7 @@ dialog .foot{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
 </dl>
 <p>A few teammates share all six clues, so a full row of green can still be the wrong person. Stuck? Silhouette shows their outline at any time, or their school if they have no photo yet. First initial unlocks on your last guess. Neither costs a guess, but your copied result mentions them. When the round ends, the outline turns into their photo. A new teammate appears every day at midnight Toronto time, the same one for everyone, and nobody repeats until the whole team has had a turn. You also get 3 practice games a day.</p><p>The daily clock starts with your first guess or when you open the silhouette, and it keeps running if you leave the page.</p>
 <div class="foot"><button class="main" data-x>Start guessing</button></div></dialog>
+<dialog id="dJoin" aria-labelledby="hj"><form id="join"><h2 id="hj">Post your result</h2><p id="joinRes"></p><label for="nick">Display name</label><input id="nick" maxlength="20" placeholder="Name to show on the leaderboard" autocomplete="nickname"><p id="joinSay" role="status"></p><div class="foot"><button class="main" id="bJoin">Post to leaderboard</button><button type="button" data-x>Cancel</button></div></form></dialog>
 <dialog id="dBoard" aria-labelledby="hb"><h2 id="hb">Leaderboard</h2><div class="tabs"><button id="bPrev" aria-label="Previous day">◀</button><b id="boardDay"></b><button id="bNext" aria-label="Next day">▶</button><button id="bNow">Today</button></div><p id="winner" hidden></p><p id="boardSay" role="status"></p><ol id="rows"></ol><p style="font-size:14px;color:var(--soft)">Fewest guesses first, then fastest time. A new board starts at midnight Toronto time. You can only join on the day itself, so replaying a past puzzle doesn't count.</p><div class="foot"><button class="main" data-x>Close</button></div></dialog>
 <dialog id="dStats" aria-labelledby="hs"><h2 id="hs">Your stats</h2><div class="nums" id="nums"></div><div id="dist"></div><h3 id="hh3">Your daily results</h3><div id="hist"></div><p style="font-size:14px;color:var(--soft)">Daily puzzles only, saved in this browser.</p><div class="foot"><button class="main" data-x>Close</button></div></dialog>
 <dialog id="dPast" aria-labelledby="hp"><h2 id="hp">Past puzzles</h2><p id="noPast" hidden>There are no past puzzles yet. Today is the very first one, and it will be here to replay from tomorrow.</p><p id="pickDay"><label for="day">Pick a day. It won't change your stats or that day's leaderboard.</label></p><input type="date" id="day"><div class="foot"><button class="main" id="goDay">Play this day</button><button data-x>Close</button></div></dialog>
@@ -170,7 +171,7 @@ dialog .foot{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
 {
 // ---- Settings
 // Leaderboard address: a Firebase Realtime Database URL. Leave empty to hide the leaderboard.
-const BOARD="";
+const BOARD="https://peak-who-default-rtdb.firebaseio.com";
 
 // ---- Roster, loaded from roster.json, which the weekly check keeps up to date
 const LEVELS=["","Coordinator","Analyst","Associate","Senior / lead","Director","AVP","VP","SVP","Executive"];
@@ -317,7 +318,7 @@ function savePractice(){
 function save(){if(g.mode==="practice")savePractice();if(g.mode==="daily"){store[g.day]={...store[g.day],a:g.answer,g:g.guesses,h:g.hint,s:g.sil,t0:g.t0,t1:g.t1,p:over()?g.guesses.map(n=>clues(BY[n],A()).map(c=>c.s)):undefined};keep()}}
 function guess(name){
   const n=g.guesses.length;if(catchUp()&&g.guesses.length!==n){$("q").value="";close();if(!over())$("say").textContent="Caught up with your other tab. Guess again.";return}
-  if(over()||g.guesses.includes(name))return;startClock();g.guesses.push(name);if(over()&&g.t0)g.t1=Date.now();save();$("q").value="";close();draw(true);if(over()){$("end").scrollIntoView({block:"nearest"});if(g.mode==="daily"&&me.name)setTimeout(post,2200)}}
+  if(over()||g.guesses.includes(name))return;startClock();g.guesses.push(name);if(over()&&g.t0)g.t1=Date.now();save();$("q").value="";close();draw(true);if(over()){$("end").scrollIntoView({block:"nearest"})}}
 
 // ---- Search box
 let hits=[],at=0;
@@ -385,15 +386,25 @@ async function post(){
   try{
     const r=await fetch(`${slot(d)}/${await myKey(d)}.json`,{method:"PUT",body:JSON.stringify({name:me.name,guesses:s.g.length,ms:Math.max(0,Math.min(864e5,s.t1-s.t0)),n:dayNo(d),at:{".sv":"timestamp"}})});
     if(!r.ok)throw Error(r.status);
-    store=read("peakwho.v1",store);store[d].posted=true;keep();boardBox();openBoard(d);
-  }catch(e){$("joinSay").textContent=/^4/.test(e.message)?"The leaderboard didn't accept that. Try a different username, or check that the day hasn't changed.":"Couldn't reach the leaderboard. Check your connection and try again.";$("join").hidden=false}
+    store=read("peakwho.v1",store);store[d].posted=true;keep();boardBox();$("dJoin").close();openBoard(d);
+  }catch(e){$("joinSay").textContent=/^4/.test(e.message)?"The leaderboard didn't accept that. You may have posted already, or the day has changed.":"Couldn't reach the leaderboard. Check your connection and try again."}
   posting=false;
 }
+const canPost=()=>BOARD&&g.mode==="daily"&&won()&&store[g.day]?.t1&&g.day===today();
 function boardBox(){
-  const s=store[g.day];
-  $("join").hidden=!(BOARD&&g.mode==="daily"&&won()&&s?.t1&&!s.posted&&g.day===today());
-  if(!$("join").hidden){$("end").after($("join"));if(!$("nick").value)$("nick").value=me.name||""}
+  const s=store[g.day];$("bPost").hidden=!(BOARD&&g.mode!=="practice"&&over()&&won());$("postErr").hidden=true;
+  $("bPost").textContent=g.mode==="daily"&&s?.posted?"See leaderboard":"Post results on leaderboard";
 }
+$("bPost").onclick=()=>{
+  store=read("peakwho.v1",store);const s=store[g.day];if(g.mode==="daily"&&s?.posted)return openBoard(g.day);
+  if(!canPost()){
+    $("postErr").textContent=g.day!==today()?`You can't post this one. Results only count on the day of the puzzle, and this is from ${nice(g.day)==="Yesterday"?"yesterday":nice(g.day)}.`:"This result has no time saved, so it can't go on the leaderboard. Tomorrow's will.";
+    $("postErr").hidden=false;$("postErr").scrollIntoView({block:"nearest"});return;
+  }
+  $("joinRes").textContent=`${s.g.length} ${s.g.length===1?"guess":"guesses"}, ${clock(s.t1-s.t0)}`;
+  $("joinSay").textContent="Your name, guesses and time will be visible to anyone with the link. You can post once a day.";
+  $("nick").value=me.name||"";$("dJoin").showModal();$("nick").focus();
+};
 let boardDate="";
 const nice=d=>d===today()?"Today":d===addDay(today(),-1)?"Yesterday":new Date(d+"T12:00Z").toLocaleDateString("en-CA",{weekday:"short",month:"short",day:"numeric",year:"numeric",timeZone:"UTC"});
 async function openBoard(d){
@@ -413,13 +424,13 @@ async function openBoard(d){
 }
 $("bBoard").onclick=$("bNow").onclick=()=>openBoard(today());
 $("bPrev").onclick=()=>openBoard(addDay(boardDate,-1));$("bNext").onclick=()=>openBoard(addDay(boardDate,1));
-$("join").onsubmit=e=>{e.preventDefault();const n=$("nick").value.replace(/[<>\s]+/g," ").trim().slice(0,20);if(!n){$("joinSay").textContent="Type a username first.";return}me.name=n;keepMe();post()};
+$("join").onsubmit=e=>{e.preventDefault();if(g.day!==today()){$("joinSay").textContent="The day has changed, so this result can't be posted any more.";return}const n=$("nick").value.replace(/[<>\s]+/g," ").trim().slice(0,20);if(!n){$("joinSay").textContent="Type a display name first.";return}me.name=n;keepMe();post()};
 
 // ---- Updates: when someone comes back to an open tab, load the new day or a new version of the game
 let version,looked=0;
 const seen=async()=>{const r=await Promise.all(["./","roster.json"].map(u=>fetch(u,{method:"HEAD",cache:"no-cache"})));return r.every(x=>x.ok)?r.map(x=>x.headers.get("etag")||x.headers.get("last-modified")).join():null};
 document.addEventListener("visibilitychange",async()=>{
-  if(document.hidden||!g||(g.mode==="past"&&g.guesses.length&&!over())||document.querySelector("dialog[open]")||$("q").value||(!$("join").hidden&&$("nick").value&&!me.name))return;
+  if(document.hidden||!g||(g.mode==="past"&&g.guesses.length&&!over())||document.querySelector("dialog[open]")||$("q").value)return;
   if(g.mode==="daily"&&g.day!==today()&&(over()||!g.guesses.length)){location.reload();return}
   if(Date.now()-looked<3e5)return;looked=Date.now();
   try{const v=await seen();if(v&&version&&v!==version)location.reload();else version=v||version}catch{}
