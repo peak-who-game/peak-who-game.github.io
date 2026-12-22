@@ -4,21 +4,22 @@ A daily guessing game about the Peakhill team. Eight guesses, one mystery teamma
 
 ## Files
 
-- `index.html`: the whole game (layout, roster, clues and logic)
+- `index.html`: the game
+- `roster.json`: everyone in the game, plus the schedule of daily teammates
 - `faces.jpg`: the headshot sheet shown when a round ends
+- `tools/update_roster.py`: the weekly roster check
+- `.github/workflows/roster.yml`: runs the check every Monday just after midnight, Toronto time
 
-Keep both files in the same folder. There is nothing to install or build.
+## The weekly check
 
-## Updating the roster
+It reads the public Peakhill team page, adds new people, removes people who have left (and wipes their photo), and picks up changes to titles, teams and photos. Days already played, and today's teammate, never change. If the page looks broken, it stops without changing anything.
 
-People are listed near the top of the script in `index.html`, one per line:
+To run it now: **Actions**, **Weekly roster check**, **Run workflow**.
 
-    Name|Title|level 1-9|focus
-
-Schools are in the `SCHOOLS` list below that. Adding or removing people changes the order of future (and past) daily puzzles. Photos follow the order of the `SIL` list, 14 across in `faces.jpg`.
+New people's level, focus and school are worked out from their title and bio. To correct one, edit that person in `roster.json`. Corrections are kept until their title or team changes.
 
 ## Good to know
 
-- Scores and the practice limit are saved in each player's browser.
-- Answers can be found by anyone who reads the source code.
-- Roster, titles, schools and photos come from the Peakhill team page, December 22, 2026.
+- Scores, streaks and the practice limit are saved in each player's browser.
+- Answers can be found by anyone who reads the files here.
+- Leaderboard times come from the player's browser, so treat it as friendly competition.
