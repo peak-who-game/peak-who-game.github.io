@@ -154,7 +154,7 @@ dialog .foot{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
 <p>Name the mystery teammate in 8 guesses. Each guess moves the climber one camp higher and shows how close you are. Green is a match, yellow is close.</p>
 <dl>
 <dt>Team</dt><dd>Department on the team page. Yellow means they share one of two teams, since some people sit on both.</dd>
-<dt>School</dt><dd>Where they studied, from their Peakhill bio. Yellow means one school is shared. Unknown means the bio names none, and it turns green if the answer is unknown too.</dd>
+<dt>School</dt><dd>Where they studied, from their Peakhill bio. The province or state is underneath. Yellow means a school in the same province or state (or the same country, outside Canada and the U.S.). Unknown means the bio names none, and it turns green if the answer is unknown too.</dd>
 <dt>Level</dt><dd id="lv"></dd>
 <dt>Focus</dt><dd>The market, product or specialty in their title, such as Ontario, CMHC or Tax. Yellow means one of two focuses is shared.</dd>
 <dt>Surname</dt><dd>First letter of the last name. Yellow is within 3 letters. The arrow says whether to go earlier or later in the alphabet.</dd>
@@ -175,6 +175,44 @@ const BOARD="https://peak-who-default-rtdb.firebaseio.com";
 
 // ---- Roster, loaded from roster.json, which the weekly check keeps up to date
 const LEVELS=["","Coordinator","Analyst","Associate","Senior / lead","Director","AVP","VP","SVP","Executive"];
+// Province, state or country of each school, for the yellow School clue
+const REGIONS={
+"Ontario": "Western|U of Toronto|York|Laurier|TMU|Queen’s|George Brown|Guelph|Waterloo|Brock|Sheridan|Algonquin|Lakehead|McMaster|Carleton|Seneca|Windsor|Humber|Ottawa",
+"Quebec": "McGill|Concordia|HEC Montréal|Bishop’s|Montréal",
+"B.C.": "UBC|Simon Fraser|BCIT|Victoria|Fairleigh Dickinson",
+"Alberta": "U of Alberta|Calgary|Lethbridge|SAIT|MacEwan",
+"Nova Scotia": "Dalhousie|Saint Mary’s",
+"Manitoba": "Manitoba",
+"New York": "Cornell|Canisius|Columbia|NYU|Touro|Yeshiva",
+"Minnesota": "St. Thomas (MN)|Northwestern St. Paul|Bemidji State|Minnesota State|U of Minnesota",
+"Missouri": "Missouri|Saint Louis",
+"Wisconsin": "Wisconsin–Stout",
+"Florida": "Miami|Lynn",
+"Colorado": "Colorado Boulder|Colorado College",
+"Delaware": "Delaware",
+"Georgia": "Georgia|Georgia State",
+"Texas": "UT Dallas|North Texas",
+"Maryland": "Washington College",
+"Montana": "Montana State",
+"D.C.": "George Washington",
+"Illinois": "Northwestern|Illinois State",
+"Massachusetts": "Brandeis|MIT",
+"Indiana": "Notre Dame|Indiana",
+"N. Carolina": "Appalachian State",
+"Oregon": "Oregon State",
+"Arizona": "Grand Canyon",
+"France": "Le Havre",
+"Scotland": "Napier|Edinburgh",
+"England": "London (UK)",
+"India": "NMIMS|Delhi|Mumbai",
+"Mauritius": "UTech Mauritius",
+"Israel": "Bar Ilan",
+"Trinidad": "West Indies",
+"Pakistan": "Punjab",
+"Turkey": "Boğaziçi",
+"Macau": "Macau"
+};
+const REGION=Object.fromEntries(Object.entries(REGIONS).flatMap(([r,s])=>s.split("|").map(x=>[x,r])));
 const plain=s=>s.normalize("NFD").replace(/[\u0300-\u036f’'“”"]/g,"").toLowerCase();
 let PEOPLE=[],BY={},IDS={},DAYS=[],FACES_URL="faces.jpg";
 const sha=async s=>[...new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(s)))].map(b=>b.toString(16).padStart(2,"0")).join("");
@@ -188,11 +226,12 @@ async function loadRoster(){
 }
 
 // ---- Clues
+const regions=p=>[...new Set(p.school.map(s=>REGION[s]).filter(Boolean))];
 const setCmp=(a,b)=>a.length===b.length&&a.every(x=>b.includes(x))?"go":a.some(x=>b.includes(x))?"near":"";
 const numCmp=(a,b,d)=>a===b?"go":Math.abs(a-b)<=d?"near":"";
 const clues=(g,a)=>[
   {k:"Team",v:g.teams.join(" + "),s:setCmp(g.teams,a.teams)},
-  {k:"School",v:g.school.join(" + "),s:setCmp(g.school,a.school)},
+  {k:"School",v:g.school.join(" + "),sub:regions(g).join(" + "),s:setCmp(g.school,a.school)||(regions(g).some(x=>regions(a).includes(x))?"near":"")},
   {k:"Level",v:LEVELS[g.level],s:numCmp(g.level,a.level,1),d:Math.sign(a.level-g.level),w:["lower","higher"]},
   {k:"Focus",v:g.focus.join(" + "),s:setCmp(g.focus,a.focus)},
   {k:"Surname",big:g.initial,s:numCmp(g.initial.charCodeAt(0),a.initial.charCodeAt(0),3),d:Math.sign(a.initial.charCodeAt(0)-g.initial.charCodeAt(0)),w:["earlier","later"]},
@@ -226,7 +265,7 @@ function draw(fresh){
   $("which").textContent=g.mode==="past"?`No. ${dayNo(g.day)}, ${g.day}, doesn't count for stats or the leaderboard`:`No. ${dayNo(g.day)}, guess the Peakhill teammate in 8 tries`;
   $("board").innerHTML=g.guesses.map((name,i)=>{const p=BY[name];return`<div class="row${fresh&&i===n-1?" new":""}" role="group" aria-label="Guess ${i+1}: ${esc(name)}"><div class="who">${esc(name)}</div>${clues(p,a).map((c,j)=>{
     const st=c.s==="go"?"match":c.s?"close":"no match",ar=c.d?`<i>${c.d>0?"▲":"▼"} ${c.w[+(c.d>0)]}</i>`:"";
-    return`<div class="t ${c.s}" style="--i:${j}" role="img" aria-label="${c.k}: ${esc(c.big??c.v)}, ${st}${c.d?", answer is "+c.w[+(c.d>0)]:""}"><em>${c.k}</em>${c.big!=null?`<b>${c.big}</b>`:esc(c.v)}${ar}</div>`}).join("")}</div>`}).join("")
+    return`<div class="t ${c.s}" style="--i:${j}" role="img" aria-label="${c.k}: ${esc(c.big??c.v)}${c.sub?", "+esc(c.sub):""}, ${st}${c.d?", answer is "+c.w[+(c.d>0)]:""}"><em>${c.k}</em>${c.big!=null?`<b>${c.big}</b>`:esc(c.v)}${c.sub?`<i>${esc(c.sub)}</i>`:""}${ar}</div>`}).join("")}</div>`}).join("")
     +(end?"":Array.from({length:8-n},(_,i)=>`<div class="blank">${n+i+1}</div>`).join(""));
   const [x,y]=won()?TOP:n?CAMPS[n-1]:BASE;
   $("climber").style.transform=`translate(${x}px,${y}px)`;
