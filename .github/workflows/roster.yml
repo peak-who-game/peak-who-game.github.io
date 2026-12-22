@@ -1,0 +1,39 @@
+name: Weekly roster check
+
+# Reads the public Peakhill team page every Monday just after midnight in Toronto,
+# updates the game's roster, and republishes the site. It can also be started by
+# hand from the Actions tab. If it fails, GitHub emails the person who set it up.
+on:
+  schedule:
+    - cron: "23 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency: roster-check
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install beautifulsoup4 numpy opencv-python-headless pillow tzdata
+      - run: python tools/update_roster.py
+      - name: Save changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add roster.json faces.jpg
+          if git diff --cached --quiet; then echo "Nothing to save"; exit 0; fi
+          git commit -F .commit-message
+          git push
+      - name: Republish the site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
