@@ -1,6 +1,6 @@
 {
 "checked": "2026-12-22",
-"faces": "faces.jpg?v=f4c2818472",
+"faces": "faces.jpg?v=b581beed7a",
 "people": [
 {
 "name": "Harley Gold",
@@ -2124,9 +2124,9 @@
 "school": [
 "Concordia"
 ],
-"photo": null,
-"face": null,
-"outline": null
+"photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/12/Michael-Small-768x768.jpg",
+"face": 172,
+"outline": "58064f0c4c124a204a29463349425157505c4b6244683c6d197c167f0ba305c405c607c7c1c7c2c5c2c0c0acc0a3bd94bb84b980b67da8758c678763815a8055834b87428b358a32862a861d8312810e7c09740471036103"
 },
 {
 "name": "Seth Roteman",
