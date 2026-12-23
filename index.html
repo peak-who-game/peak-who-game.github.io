@@ -410,18 +410,19 @@ $("bHelp").onclick=()=>$("dHelp").showModal();
 let shown=14;
 const longDay=d=>new Date(d+"T12:00Z").toLocaleDateString("en-CA",{weekday:"long",month:"long",day:"numeric",timeZone:"UTC",...(d.slice(0,4)!==today().slice(0,4)&&{year:"numeric"})});
 function pastList(){
-  store=read("peakwho.v1",store);const total=dayNo(today())-1;
-  $("pastSay").textContent=total<1?"There are no past puzzles yet. Today's will be here from tomorrow.":`${total===1?"There is 1 past puzzle":`There are ${total} past puzzles`} so far, and a new one is added every day. Playing them is just for fun: it won't change your stats or the leaderboard.`;
-  $("days").innerHTML=Array.from({length:Math.max(0,Math.min(total,shown))},(_,i)=>{
-    const d=addDay(today(),-1-i),x=result(d),full=longDay(d);
-    return`<li><div><strong>${i?full:"Yesterday, "+full}</strong><span>No. ${dayNo(d)} · </span><span class="${x?.w?"ok":""}">${x?x.w?`✓ You solved it in ${x.n}`:"You didn't solve it":"You haven't played it"}</span></div><div class="acts"><button class="main" data-play="${d}" aria-label="${x?"Play again":"Play"}, ${full}">${x?"Play again":"Play"}</button><button data-board="${d}" aria-label="Leaderboard for ${full}">Leaderboard</button></div></li>`}).join("");
+  store=read("peakwho.v1",store);const total=dayNo(today());
+  $("pastSay").textContent="Today's puzzle counts for your stats and the leaderboard. Earlier ones are just for fun.";
+  $("days").innerHTML=Array.from({length:Math.min(total,shown)},(_,i)=>{
+    const d=addDay(today(),-i),x=result(d),full=longDay(d),on=!i&&!x&&(store[d]?.name||store[d]?.g?.length);
+    const act=i?(x?"Play again":"Play"):x?"See result":on?"Continue":"Play";
+    return`<li><div><strong>${i>1?full:(i?"Yesterday, ":"Today, ")+full}</strong><span>No. ${dayNo(d)} · </span><span class="${x?.w?"ok":""}">${x?x.w?`✓ You solved it in ${x.n}`:"You didn't solve it":on?"You're partway through":"You haven't played it"}</span></div><div class="acts"><button class="main" data-play="${d}" aria-label="${act}, ${full}">${act}</button><button data-board="${d}" aria-label="Leaderboard for ${full}">Leaderboard</button></div></li>`}).join("");
   $("older").hidden=total<=shown;
 }
 $("bPast").onclick=()=>{shown=14;pastList();$("dPast").showModal()};
 $("older").onclick=()=>{const n=shown;shown+=14;pastList();$("days").children[n]?.querySelector("button").focus()};
 $("days").onclick=e=>{
   const b=e.target.closest("button");if(!b)return;$("dPast").close();
-  if(b.dataset.play){past(b.dataset.play);scrollTo({top:0});$("q").focus()}else openBoard(b.dataset.board);
+  if(b.dataset.play===today())$("bDay").click();else if(b.dataset.play){past(b.dataset.play);scrollTo({top:0});$("q").focus()}else openBoard(b.dataset.board);
 };
 $("bStats").onclick=()=>{
   const done=Object.entries(store).map(([d,s])=>({d,n:s.g.length,w:s.g.includes(s.a)})).filter(r=>r.w||r.n>=8),wins=new Set(done.filter(r=>r.w).map(r=>r.d));
@@ -433,6 +434,11 @@ $("bStats").onclick=()=>{
   $("hist").innerHTML=done.sort((a,b)=>b.d.localeCompare(a.d)).map(r=>{const s=store[r.d];return`<div class="past"><div><b>${esc(s.a)}</b><br><span>${r.d===today()?"Today":r.d}${r.d>=START?", No. "+dayNo(r.d):""}</span></div><b>${r.w?r.n:"X"}/8${s.t0&&s.t1?" · "+clock(s.t1-s.t0):""}</b><div class="sq" aria-hidden="true">${(s.p||(s.a in BY?s.g.filter(n=>n in BY).map(n=>clues(BY[n],BY[s.a]).map(c=>c.s)):[])).map(q=>`<div>${q.map(c=>`<i class="${esc(c)}"></i>`).join("")}</div>`).join("")}</div></div>`}).join("")||"<p>Finish a daily puzzle and it will be listed here.</p>";
   $("dStats").showModal();
 };
+// Clicking outside a window closes it. The press must start outside too, so selecting text never closes it by accident.
+document.querySelectorAll("dialog").forEach(w=>{
+  const out=e=>{const q=w.getBoundingClientRect();return e.target===w&&(e.clientX<q.left||e.clientX>q.right||e.clientY<q.top||e.clientY>q.bottom)};let from=false;
+  w.addEventListener("pointerdown",e=>from=out(e));w.addEventListener("click",e=>{if(from&&out(e))w.close();from=false});
+});
 document.querySelectorAll("[data-x]").forEach(b=>b.onclick=()=>b.closest("dialog").close());
 document.addEventListener("visibilitychange",()=>{if(!document.hidden)catchUp();tick()});
 addEventListener("pageshow",e=>{if(e.persisted)catchUp()});
