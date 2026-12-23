@@ -33,22 +33,17 @@ LEVELS = [(6, r"(associate|assistant) vice president|\bavp\b"), (8, r"(senior|ex
           (5, r"director|chief of staff"), (1, r"administrat|coordinator|assistant|student|intern\b|front desk"),
           (4, r"senior|\blead\b|manager"), (2, r"analyst|junior"), (3, r".")]
 
-FOCUS = [("Ontario", r"\bON\b|Ontario|Ottawa|Toronto"), ("Quebec", r"\bQC\b|Qu[eé]bec"), ("B.C.", r"\bBC\b|British Columbia"),
-         ("Prairies", r"Alberta|Prairie"), ("Atlantic", r"Atlantic"), ("U.S. markets", r"U\.S\."),
-         ("CMHC", r"CMHC"), ("Renewals", r"Renewal"), ("Assumptions", r"Assumption"), ("Syndications", r"Syndication"),
-         ("Specialty loans", r"Specialty Loan"), ("Securitization", r"Securitization"), ("Portfolio", r"Portfolio"),
-         ("Credit", r"Credit"), ("Institutional", r"Institutional"), ("Investor relations", r"Investor Relations"),
-         ("Fund mgmt", r"Fund Management"), ("Business dev.", r"Business Development"), ("Public sector", r"Public Sector"), ("REIT", r"REIT"),
-         ("Capital markets", r"(?<!U\.S\. )Capital Markets"), ("Digital marketing", r"Digital Marketing"),
-         ("Marketing", r"(?<!Digital )Marketing"), ("Brand", r"\bBrand"), ("Technology", r"Software|Technology|Developer"),
-         ("Tax", r"\bTax\b"), ("Accounting", r"Accountant|Accounting"), ("Funding", r"Funding|Closer"),
-         ("Operations", r"Operations"), ("Finance", r"Finance\b"), ("People", r"People|Human Resources"),
-         ("Administration", r"Administrat|Front Desk"), ("Legal", r"Counsel|Articling|Legal"), ("Asset mgmt", r"Asset Management")]
-TEAM_FOCUS = {"Canadian Origination": "Financing", "U.S. Origination": "U.S. markets", "Credit Operations": "Credit",
-              "Investor Relations": "Investor relations", "Equity Partners": "Equity", "Project Advisory": "Projects",
-              "Opportunity REIT": "REIT", "Commercial Realty": "Realty", "Marketing": "Marketing",
-              "Loan Asset Mgmt": "Asset mgmt", "Funding": "Funding", "Accounting & Finance": "Finance",
-              "People & Culture": "People", "Legal & Compliance": "Legal", "Presidents": "Firm-wide"}
+# What they studied: the first specific subject in the bio, then a second if there is one
+SUBJECTS = [("Real estate", r"Real Estate|Urban Land|Urban (Studies|Planning)|Land Economics"), ("Finance", r"Finance\b|Financial (Management|Engineering|Services|Planning)"),
+            ("Accounting", r"Accounting|Accountancy"), ("Marketing", r"Marketing"), ("Economics", r"Economics?\b"),
+            ("Law", r"\bJ\.?D\b|Juris Doctor|\bLL\.?B|Bachelor of Laws|Paralegal"), ("Politics", r"Politic|Public (Policy|Administration)|International Relations"),
+            ("Computer science", r"Computer Science|Software Engineering|Information (Technology|Systems)|Data Science"),
+            ("Architecture", r"Architectur"), ("Engineering", r"(?<!Software )(?<!Financial )Engineering"), ("Math", r"Mathematics|Statistics|Actuarial"),
+            ("Psychology", r"Psychology|Behaviou?ral"), ("Education", r"Education\b"), ("Media & design", r"Design|Media|Communications?\b|Journalism|Film"),
+            ("Science", r"Biolog|Biotech|Chemistry|Physics|Physiolog|Neuroscience|Health Stud|Medicine|Forensic|Environmental"),
+            ("Arts", r"History|Philosophy|Literature|Sociolog|Criminolog|English\b|Languages?|Anthropolog")]
+BROAD = [("Business", r"Commerce|B\.?Comm?\b|Business|\bBBA\b|\bHBA\b|\bMBA\b|Bachelor of Management|Management"),
+         ("Arts", r"Bachelor of Arts|\bB\.?A\.?\b"), ("Science", r"Bachelor of Science|\bB\.?Sc")]
 
 SCHOOLS = [("Western", r"Western University|University of Western Ontario|Ivey|Huron College"),
            ("U of Toronto", r"University of Toronto|Rotman"), ("McGill", r"McGill|Desautels"),
@@ -108,17 +103,28 @@ def read_page(html):
 
 
 def level(title): return next(n for n, rx in LEVELS if re.search(rx, title, re.I))
-def focus(title, teams):
-    hit = [f for f, rx in FOCUS if re.search(rx, title)]
-    return hit[:2] or [TEAM_FOCUS.get(teams[0], teams[0])]
+
+def study_lines(bio):
+    text = re.sub(r"\b(St|Dr|Mr|Ms|Mt)\. ", r"\1.~", bio)   # keep "St. Thomas" in one sentence
+    lines = [s.replace("~", " ") for s in re.split(r"(?<=[a-z\)][.!?])\s+", text)]
+    return [s for s in lines if re.search(STUDY, s, re.I) and not re.search(r"professor|teaches", s, re.I)]
+
+
+def study(bio):
+    found = []
+    for s in study_lines(bio):
+        if not re.search(r"Universit|College|School|Institute|Polytechnic|bachelor|master|degree|diploma|\bMBA\b|\bBBA\b", s, re.I): continue
+        s = re.split(r",? (?:and |with )?(?:an? )?minor", s)[0]
+        s = re.sub(r"(School|Faculty|College|Institute) of [A-Z]\w+( (and |& )?[A-Z]\w+)?|\w+ (Business )?School( of Business)?|Law Society", " ", s)
+        hits = [(m.start(), n) for n, rx in SUBJECTS if (m := re.search(rx, s))]
+        found += [n for _, n in sorted(hits)]
+        if not found: found += [n for n, rx in BROAD if re.search(rx, s)][:1]
+    return list(dict.fromkeys(found))[:2] or ["Unknown"]
 
 
 def school(bio):
-    text = re.sub(r"\b(St|Dr|Mr|Ms|Mt)\. ", r"\1.~", bio)   # keep "St. Thomas" in one sentence
     found = []
-    for s in re.split(r"(?<=[a-z\)][.!?])\s+", text):
-        s = s.replace("~", " ")
-        if not re.search(STUDY, s, re.I) or re.search(r"professor|teaches", s, re.I): continue
+    for s in study_lines(bio):
         hits = [(m.start(), m.end(), n) for n, rx in SCHOOLS for m in re.finditer(rx, s)]
         for m in re.finditer(r"University of (?:the )?((?:[A-Z][\w’'–-]+ ?){1,3})|((?:[A-Z][\w’'–-]+ ){1,3})(?:University|College|Polytechnic)\b", s):
             n = clean(m.group(1) or m.group(2)); n = re.sub(r"^The ?", "", n)
@@ -210,11 +216,13 @@ def main():
         return i
 
     for n, new in page.items():
-        p = dict(old.get(n) or {"name": n, "face": None, "outline": None, "photo": None, "title": None, "school": ["Unknown"]})
+        p = dict(old.get(n) or {"name": n, "face": None, "outline": None, "photo": None, "title": None, "school": ["Unknown"], "study": ["Unknown"]})
         if p["title"] != new["title"] or p.get("teams") != new["teams"]:
             if n in old: changed.append(n)
-            p.update(title=new["title"], teams=new["teams"], level=level(new["title"]), focus=focus(new["title"], new["teams"]))
+            p.update(title=new["title"], teams=new["teams"], level=level(new["title"]))
         if p["school"] == ["Unknown"]: p["school"] = school(new["bio"])
+        if p.get("study", ["Unknown"]) == ["Unknown"]: p["study"] = study(new["bio"])
+        p.pop("focus", None)
         if p["photo"] != new["photo"]:
             p.update(face=None, outline=None, photo=None)
             if new["photo"]:
