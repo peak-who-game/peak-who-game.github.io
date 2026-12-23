@@ -9,16 +9,20 @@
 "Presidents"
 ],
 "level": 9,
-"focus": [
-"Firm-wide"
-],
 "school": [
 "U of Toronto",
 "Canisius"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Harley-Gold-500x500-1.jpg",
 "face": 0,
-"outline": "590378037b06820d89198b248b378840834a834f84529162a46fae78b27db484b39eafb7aac1a9c7a7c85ec80fc80dc80cc60cc310bb20a02c7e2f7b367552695566555c4f534b484839441b471349114d0d"
+"outline": "590378037b06820d89198b248b378840834a834f84529162a46fae78b27db484b39eafb7aac1a9c7a7c85ec80fc80dc80cc60cc310bb20a02c7e2f7b367552695566555c4f534b484839441b471349114d0d",
+"study": [
+"Economics",
+"Business"
+],
+"focus": [
+"Firm-wide"
+]
 },
 {
 "name": "Jonah Belkin",
@@ -28,16 +32,20 @@
 "Presidents"
 ],
 "level": 9,
-"focus": [
-"Equity"
-],
 "school": [
 "Cornell",
 "Columbia"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Jonah-Belkin-500x500-1.jpg",
 "face": 1,
-"outline": "5d0377037a048007870e8a178d248d2d90348e438852875b87648e6c916fb584b887b98cb9a3b6c5b6c7b4c858c803c801c800c600c003b806ac0e8e108612831a7e2379446b525e535a53574e4f473e462248174b11500b5308"
+"outline": "5d0377037a048007870e8a178d248d2d90348e438852875b87648e6c916fb584b887b98cb9a3b6c5b6c7b4c858c803c801c800c600c003b806ac0e8e108612831a7e2379446b525e535a53574e4f473e462248174b11500b5308",
+"study": [
+"Economics",
+"Real estate"
+],
+"focus": [
+"Equity"
+]
 },
 {
 "name": "Sandor Biderman",
@@ -47,15 +55,19 @@
 "Presidents"
 ],
 "level": 9,
-"focus": [
-"U.S. markets"
-],
 "school": [
 "Miami"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Sandor-Biderman-500x500-1.jpg",
 "face": 2,
-"outline": "5e046a0575097c108015821b834482517b587b5d7c6180678a6cad78b57cb77fbc8bc4a9c8b4c8c5c8c7c6c875c814c812c714c010ac0fa110841280197a336f3d6945614b5a4c564c4a4b46443b433143294723481a4b105209"
+"outline": "5e046a0575097c108015821b834482517b587b5d7c6180678a6cad78b57cb77fbc8bc4a9c8b4c8c5c8c7c6c875c814c812c714c010ac0fa110841280197a336f3d6945614b5a4c564c4a4b46443b433143294723481a4b105209",
+"study": [
+"Finance",
+"Marketing"
+],
+"focus": [
+"U.S. markets"
+]
 },
 {
 "name": "Michael Grossman",
@@ -65,16 +77,20 @@
 "Presidents"
 ],
 "level": 9,
-"focus": [
-"Projects"
-],
 "school": [
 "McGill",
 "George Brown"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2025/03/Michael-Grossman-Final.jpg",
 "face": 3,
-"outline": "5f0371047b08810d8410871a87278a2e88418449824f8054805a855f8d65a16db678b97bbb7ebd8bbd92c0a4c0abc2b4c3c3c5c7c4c8c3c866c803c801c800c603bf05b808b009a00c911088117e137b177745654862505a515650534e474b40473049274b154d0f520a5706"
+"outline": "5f0371047b08810d8410871a87278a2e88418449824f8054805a855f8d65a16db678b97bbb7ebd8bbd92c0a4c0abc2b4c3c3c5c7c4c8c3c866c803c801c800c603bf05b808b009a00c911088117e137b177745654862505a515650534e474b40473049274b154d0f520a5706",
+"study": [
+"Arts",
+"Architecture"
+],
+"focus": [
+"Projects"
+]
 },
 {
 "name": "Kip Dunkelberger",
@@ -84,15 +100,18 @@
 "Presidents"
 ],
 "level": 9,
-"focus": [
-"U.S. markets"
-],
 "school": [
 "Northwestern St. Paul"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Kip-Dunkelberger-500x500-1.jpg",
 "face": 4,
-"outline": "560367037104790a801183178421843f7f53796179677b68826c9f75a67aaa7eac84b7b4b9c3bcc7bac86cc806c804c704c605c1069208880a800f7a137637653e5e45554652464f3f413d383d33402c4020411b4216480d4e07"
+"outline": "560367037104790a801183178421843f7f53796179677b68826c9f75a67aaa7eac84b7b4b9c3bcc7bac86cc806c804c704c605c1069208880a800f7a137637653e5e45554652464f3f413d383d33402c4020411b4216480d4e07",
+"study": [
+"Business"
+],
+"focus": [
+"U.S. markets"
+]
 },
 {
 "name": "Cory Capland",
@@ -102,15 +121,18 @@
 "Presidents"
 ],
 "level": 9,
-"focus": [
-"REIT"
-],
 "school": [
 "Laurier"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/11/Cory-Capland-New-768x768.jpg",
 "face": 5,
-"outline": "560372037b0a800f851c86278830853481507f557e587f5c86638b68916db07ab67fba83bd86bf8ec3a3c4c5c3c86cc803c801c700c500a703a1088a0b820f7e19783c6a43654a5e4b57494f4747434142373f304127411f4316490c4e07"
+"outline": "560372037b0a800f851c86278830853481507f557e587f5c86638b68916db07ab67fba83bd86bf8ec3a3c4c5c3c86cc803c801c700c500a703a1088a0b820f7e19783c6a43654a5e4b57494f4747434142373f304127411f4316490c4e07",
+"study": [
+"Business"
+],
+"focus": [
+"REIT"
+]
 },
 {
 "name": "Jamie Ziegel",
@@ -120,16 +142,19 @@
 "Presidents"
 ],
 "level": 9,
-"focus": [
-"Realty",
-"Sales"
-],
 "school": [
 "Unknown"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/11/Jamie-Ziegel-1-768x768.png",
 "face": 6,
-"outline": "66046b0476057e0a860b8d11921b9322902990348d3e8d4788518758845e846087639767aa71af76b381b69fbab1bbc1bec7bcc860c802c800c700c500aa03a2088a0b800f7a296e3b644162455e4e544f504f4c48444636463149224918530d5a075d05"
+"outline": "66046b0476057e0a860b8d11921b9322902990348d3e8d4788518758845e846087639767aa71af76b381b69fbab1bbc1bec7bcc860c802c800c700c500aa03a2088a0b800f7a296e3b644162455e4e544f504f4c48444636463149224918530d5a075d05",
+"study": [
+"Unknown"
+],
+"focus": [
+"Realty",
+"Sales"
+]
 },
 {
 "name": "Colin Ross",
@@ -139,15 +164,18 @@
 "Presidents"
 ],
 "level": 9,
-"focus": [
-"Realty"
-],
 "school": [
 "Western"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/11/Colin-Ross-768x768.jpg",
 "face": 7,
-"outline": "5e036e047606810d8513871e862f873c85467e507e5e80608565946ba470ad74b178b47db585b9b4b9c0bbc6bac8b8c85dc801c800c500a2039a08820a790c76197034663f62445e4c574d534d4d4c4b4747454043364317490c4e0751055905"
+"outline": "5e036e047606810d8513871e862f873c85467e507e5e80608565946ba470ad74b178b47db585b9b4b9c0bbc6bac8b8c85dc801c800c500a2039a08820a790c76197034663f62445e4c574d534d4d4c4b4747454043364317490c4e0751055905",
+"study": [
+"Economics"
+],
+"focus": [
+"Realty"
+]
 },
 {
 "name": "Max Goyzman",
@@ -156,15 +184,18 @@
 "Canadian Origination"
 ],
 "level": 7,
-"focus": [
-"Ontario"
-],
 "school": [
 "Western"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2025/03/Max-Goyzman.png",
 "face": 8,
-"outline": "6304720479078108830a85118c188f1b902090248e328e388b43844b835c836686698a6da077b17db581ba91bd9ebea3beb5c1c6c0c8bec857c803c800c605c406c008b608b00aa60a9b1190128715811d7b32743f6c48694d64515f525b4f4f4645443e432f42263f223f1e411b47144f0b5e08"
+"outline": "6304720479078108830a85118c188f1b902090248e328e388b43844b835c836686698a6da077b17db581ba91bd9ebea3beb5c1c6c0c8bec857c803c800c605c406c008b608b00aa60a9b1190128715811d7b32743f6c48694d64515f525b4f4f4645443e432f42263f223f1e411b47144f0b5e08",
+"study": [
+"Business"
+],
+"focus": [
+"Ontario"
+]
 },
 {
 "name": "Roberto D’Abate",
@@ -173,10 +204,6 @@
 "Canadian Origination"
 ],
 "level": 7,
-"focus": [
-"Quebec",
-"Ontario"
-],
 "school": [
 "McGill",
 "Concordia",
@@ -184,7 +211,15 @@
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Roberto-DAbate.jpg",
 "face": 9,
-"outline": "58036e03710477067d0b810f831585238b2a8b39884382497f4f7f59805d86648866b476ba7bbf82c395c59fc8a7c8c5c8c7c6c870c803c801c700c50093038b0584087b0b78187139663e62455a4a584b564c53494d4346423f403244294520451746124d0a5305"
+"outline": "58036e03710477067d0b810f831585238b2a8b39884382497f4f7f59805d86648866b476ba7bbf82c395c59fc8a7c8c5c8c7c6c870c803c801c700c50093038b0584087b0b78187139663e62455a4a584b564c53494d4346423f403244294520451746124d0a5305",
+"study": [
+"Economics",
+"Business"
+],
+"focus": [
+"Quebec",
+"Ontario"
+]
 },
 {
 "name": "Nicolas Tarrene",
@@ -193,16 +228,20 @@
 "Canadian Origination"
 ],
 "level": 7,
-"focus": [
-"Ontario"
-],
 "school": [
 "Le Havre",
 "Napier"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Nicolas-Tarrene.jpg",
 "face": 10,
-"outline": "5a076b07750a7b0d8114851b851e8532863c824b785d78627b658d6b9e71a473a776aa7cae89b8a2bcafc7c6c7c8c5c884c818c816c717c013a4137b17761e70276d3d6742634b5a4c554b4d4644433a462b471c4a134c11500d"
+"outline": "5a076b07750a7b0d8114851b851e8532863c824b785d78627b658d6b9e71a473a776aa7cae89b8a2bcafc7c6c7c8c5c884c818c816c717c013a4137b17761e70276d3d6742634b5a4c554b4d4644433a462b471c4a134c11500d",
+"study": [
+"Business",
+"Science"
+],
+"focus": [
+"Ontario"
+]
 },
 {
 "name": "Steven Hart",
@@ -211,15 +250,19 @@
 "Canadian Origination"
 ],
 "level": 7,
-"focus": [
-"Prairies"
-],
 "school": [
 "Calgary"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/M3_3298-Steven-Hart-Crop-BusinessPortraits.ca_-768x768.jpg",
 "face": 11,
-"outline": "590465047107790a8011841b842f8736873b84487e507f56855e88609968b472ba77bf7dc6a9c8aec8c5c8c7c6c87bc812c810c80fc612b1169b18911b821f78227527714a664d624d5f495a4752464544404334421e451548104f0d5408"
+"outline": "590465047107790a8011841b842f8736873b84487e507f56855e88609968b472ba77bf7dc6a9c8aec8c5c8c7c6c87bc812c810c80fc612b1169b18911b821f78227527714a664d624d5f495a4752464544404334421e451548104f0d5408",
+"study": [
+"Economics",
+"Business"
+],
+"focus": [
+"Prairies"
+]
 },
 {
 "name": "Shawn Ning",
@@ -228,16 +271,20 @@
 "Canadian Origination"
 ],
 "level": 7,
-"focus": [
-"B.C."
-],
 "school": [
 "Cornell",
 "NYU"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Shawn-Ning.jpg",
 "face": 12,
-"outline": "530368036c04710577097e10831b832c85318538824480467b49794c7854795882648466996da171a675aa79ae7eaf83b290b2bfb3c3b5c6b5c7b3c870c815c813c715c016af1d8a1e83217e247b2778446c4a664d634c5e4655434b3f463d423b363d2c3e1f4113460b4f05"
+"outline": "530368036c04710577097e10831b832c85318538824480467b49794c7854795882648466996da171a675aa79ae7eaf83b290b2bfb3c3b5c6b5c7b3c870c815c813c715c016af1d8a1e83217e247b2778446c4a664d634c5e4655434b3f463d423b363d2c3e1f4113460b4f05",
+"study": [
+"Finance",
+"Math"
+],
+"focus": [
+"B.C."
+]
 },
 {
 "name": "George Misik",
@@ -246,15 +293,18 @@
 "Canadian Origination"
 ],
 "level": 7,
-"focus": [
-"Ontario"
-],
 "school": [
 "U of Toronto"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2022/02/George-Misik.jpeg",
 "face": 13,
-"outline": "590376037b0786138a188f348e40884c885289569966b571bd77c17bc384c39ec1adb9c5b8c864c803c801c700c501bf04bb0ea9178f1d7d207a23772c723f6d4f6952665362535f494346364730471e49154d0d5307"
+"outline": "590376037b0786138a188f348e40884c885289569966b571bd77c17bc384c39ec1adb9c5b8c864c803c801c700c501bf04bb0ea9178f1d7d207a23772c723f6d4f6952665362535f494346364730471e49154d0d5307",
+"study": [
+"Unknown"
+],
+"focus": [
+"Ontario"
+]
 },
 {
 "name": "Rob Reichelt",
@@ -263,15 +313,19 @@
 "Canadian Origination"
 ],
 "level": 7,
-"focus": [
-"B.C."
-],
 "school": [
 "UBC"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Rob-Reichelt.jpg",
 "face": 14,
-"outline": "5f036e0374057c0d80128318832b8632863c834a7d577e5b805da36aaa6eaf73b89fb8a5bdc6bcc8bac85dc803c800c604c507c308b908a3099b0d8410761373196d20693c5f425b46574952494f423d41364233452d462a4722461a46154b0e5207"
+"outline": "5f036e0374057c0d80128318832b8632863c834a7d577e5b805da36aaa6eaf73b89fb8a5bdc6bcc8bac85dc803c800c604c507c308b908a3099b0d8410761373196d20693c5f425b46574952494f423d41364233452d462a4722461a46154b0e5207",
+"study": [
+"Finance",
+"Real estate"
+],
+"focus": [
+"B.C."
+]
 },
 {
 "name": "Lorne Morein",
@@ -280,15 +334,19 @@
 "Canadian Origination"
 ],
 "level": 7,
-"focus": [
-"Financing"
-],
 "school": [
 "Western"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Lorne-Morein-New.jpg",
 "face": 15,
-"outline": "57037403770684138619862b8835864080477b547b577c5b83628a67a771b677b980bd8ec09bc4b9c4c5c3c875c806c804c803c605bd05b50a960e86127a16761f71326c3e6745634c5d4d5849524844453d451d461547114d095305"
+"outline": "57037403770684138619862b8835864080477b547b577c5b83628a67a771b677b980bd8ec09bc4b9c4c5c3c875c806c804c803c605bd05b50a960e86127a16761f71326c3e6745634c5d4d5849524844453d451d461547114d095305",
+"study": [
+"Business",
+"Arts"
+],
+"focus": [
+"Financing"
+]
 },
 {
 "name": "Michelle Yates",
@@ -297,15 +355,18 @@
 "Canadian Origination"
 ],
 "level": 7,
-"focus": [
-"Atlantic"
-],
 "school": [
 "Saint Mary’s"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Michelle-Yates-New.jpg",
 "face": 16,
-"outline": "56036d0374057b0a7f10871c8a2a8e53936d96769e7ea487aaa1acadb1bcb1c2b4c7b3c8b2c875c819c817c719c31ab71a9d1c81217b237933723570366c37433a2d3e234119480f4c0b"
+"outline": "56036d0374057b0a7f10871c8a2a8e53936d96769e7ea487aaa1acadb1bcb1c2b4c7b3c8b2c875c819c817c719c31ab71a9d1c81217b237933723570366c37433a2d3e234119480f4c0b",
+"study": [
+"Arts"
+],
+"focus": [
+"Atlantic"
+]
 },
 {
 "name": "TJ Kaloti",
@@ -314,16 +375,20 @@
 "Canadian Origination"
 ],
 "level": 7,
-"focus": [
-"Ontario"
-],
 "school": [
 "York",
 "Queen’s"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/TJ-Kaloti.jpg",
 "face": 17,
-"outline": "5703750378057d0c821b832f853882497f4d7b5975617465776a7b6e9e7ba17eaa8dad94b2a6bfc5bec7bcc87cc80fc80dc80cc60d9d1083137b1777356a465a48574854464b42463f32432d4324451948104d0a"
+"outline": "5703750378057d0c821b832f853882497f4d7b5975617465776a7b6e9e7ba17eaa8dad94b2a6bfc5bec7bcc87cc80fc80dc80cc60d9d1083137b1777356a465a48574854464b42463f32432d4324451948104d0a",
+"study": [
+"Finance",
+"Business"
+],
+"focus": [
+"Ontario"
+]
 },
 {
 "name": "Clayton Brown",
@@ -332,15 +397,18 @@
 "Canadian Origination"
 ],
 "level": 7,
-"focus": [
-"B.C."
-],
 "school": [
 "McGill"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Clayton-Brown.jpg",
 "face": 18,
-"outline": "55036f03780a7e108013821f833b7e507a567a597b5c7e5f8363a56dae71b074b17bb89bb8a1bbb5bcc6bbc86fc80ec80cc70bc50bb20da70d96117f1475166f1b6c30663e62445f495a4a554848464641423e3d3e2e412742174410480a4b08"
+"outline": "55036f03780a7e108013821f833b7e507a567a597b5c7e5f8363a56dae71b074b17bb89bb8a1bbb5bcc6bbc86fc80ec80cc70bc50bb20da70d96117f1475166f1b6c30663e62445f495a4a554848464641423e3d3e2e412742174410480a4b08",
+"study": [
+"Finance"
+],
+"focus": [
+"B.C."
+]
 },
 {
 "name": "Robert Drizis",
@@ -349,16 +417,19 @@
 "Canadian Origination"
 ],
 "level": 7,
-"focus": [
-"Ontario",
-"Affordable housing"
-],
 "school": [
 "U of Toronto"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Robert-Drizis.jpg",
 "face": 19,
-"outline": "56036d037905820c871588198833863e85428147804a7f56795f79657c687f6ba377a97daf89b397b59ebbb6bdc1bdc7bac870c808c806c705c5059e09880b810e7e117b3769435d4858474e45474243413f3e34402a401d421646114f08"
+"outline": "56036d037905820c871588198833863e85428147804a7f56795f79657c687f6ba377a97daf89b397b59ebbb6bdc1bdc7bac870c808c806c705c5059e09880b810e7e117b3769435d4858474e45474243413f3e34402a401d421646114f08",
+"study": [
+"Real estate"
+],
+"focus": [
+"Ontario",
+"Affordable housing"
+]
 },
 {
 "name": "Gaurav Sobti",
@@ -367,15 +438,19 @@
 "Canadian Origination"
 ],
 "level": 7,
-"focus": [
-"Financing"
-],
 "school": [
 "Waterloo"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Gaurav-Sobti.jpg",
 "face": 20,
-"outline": "59037203800b8615881f883486408344834b7f547b5c7b5f7e628367926d9b729e74a37cab93b1a7b4b2b7bebac7b9c8b8c873c80ec80cc70ec00cb20c890f7d12771a6f355e385b3c53424d4349403d3e303f2c4327431e451747114f095405"
+"outline": "59037203800b8615881f883486408344834b7f547b5c7b5f7e628367926d9b729e74a37cab93b1a7b4b2b7bebac7b9c8b8c873c80ec80cc70ec00cb20c890f7d12771a6f355e385b3c53424d4349403d3e303f2c4327431e451747114f095405",
+"study": [
+"Accounting",
+"Science"
+],
+"focus": [
+"Financing"
+]
 },
 {
 "name": "Mark Cardoso",
@@ -384,16 +459,19 @@
 "Canadian Origination"
 ],
 "level": 7,
-"focus": [
-"Quebec",
-"Ontario"
-],
 "school": [
 "Unknown"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Mark-Cardoso.jpg",
 "face": 21,
-"outline": "51036503690475097a0e7c10811c812f833881427e4b7b4f7857785c7e6483699170a476ae7ab27eb688bca7bdb8bfc5bec7bcc882c815c813c715c015a0198a1b811e7e227a406e436b4764475a43523e463d3d3d343e30422b4428441545104909"
+"outline": "51036503690475097a0e7c10811c812f833881427e4b7b4f7857785c7e6483699170a476ae7ab27eb688bca7bdb8bfc5bec7bcc882c815c813c715c015a0198a1b811e7e227a406e436b4764475a43523e463d3d3d343e30422b4428441545104909",
+"study": [
+"Unknown"
+],
+"focus": [
+"Quebec",
+"Ontario"
+]
 },
 {
 "name": "Isabel Lontoc",
@@ -402,15 +480,18 @@
 "Canadian Origination"
 ],
 "level": 7,
-"focus": [
-"Ontario"
-],
 "school": [
 "Unknown"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/07/Isabel-Lontoc-2.jpg",
 "face": 22,
-"outline": "540374037c0884108a1e8e2f903a905992659a709d73a978b17fb584b78eb997b9b9b8c0bac7b8c878c815c813c812c615be18ba1aad1ea71e91218c26862683247b246f266c2c652d5f3254383b3c284017470d4d07"
+"outline": "540374037c0884108a1e8e2f903a905992659a709d73a978b17fb584b78eb997b9b9b8c0bac7b8c878c815c813c812c615be18ba1aad1ea71e91218c26862683247b246f266c2c652d5f3254383b3c284017470d4d07",
+"study": [
+"Unknown"
+],
+"focus": [
+"Ontario"
+]
 },
 {
 "name": "Spencer Harris",
@@ -419,15 +500,19 @@
 "Canadian Origination"
 ],
 "level": 7,
-"focus": [
-"Financing"
-],
 "school": [
 "Manitoba"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Spencer-Harris.jpg",
 "face": 23,
-"outline": "5803680370057a0a81118315852286377e517a597a637e67846c8d70a677aa79ad7cb28ab7a1bcc4bcc7b9c866c803c801c700c500a504a0098d0d800f7e17782573396b41654a5b4b574b534138411f450f480c4c085105"
+"outline": "5803680370057a0a81118315852286377e517a597a637e67846c8d70a677aa79ad7cb28ab7a1bcc4bcc7b9c866c803c801c700c500a504a0098d0d800f7e17782573396b41654a5b4b574b534138411f450f480c4c085105",
+"study": [
+"Economics",
+"Business"
+],
+"focus": [
+"Financing"
+]
 },
 {
 "name": "Kane Boultwood",
@@ -436,15 +521,18 @@
 "Canadian Origination"
 ],
 "level": 7,
-"focus": [
-"Financing"
-],
 "school": [
 "Unknown"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Kane-Boultwood.jpg",
 "face": 24,
-"outline": "56036f03720476057d0b86118814891989298d318e348b428a46844d845185558a5b8f619567b171b776be7dc086c09ebbb7b9c0b9c7b7c867c803c801c700c500b609ad178e198722782a743471416f4e6c52685460545b50564d4d4a48463c4537472b48144b0d4e0a"
+"outline": "56036f03720476057d0b86118814891989298d318e348b428a46844d845185558a5b8f619567b171b776be7dc086c09ebbb7b9c0b9c7b7c867c803c801c700c500b609ad178e198722782a743471416f4e6c52685460545b50564d4d4a48463c4537472b48144b0d4e0a",
+"study": [
+"Unknown"
+],
+"focus": [
+"Financing"
+]
 },
 {
 "name": "Benjamin Tobin",
@@ -453,15 +541,19 @@
 "Canadian Origination"
 ],
 "level": 7,
-"focus": [
-"Ontario"
-],
 "school": [
 "Western"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2022/02/Benjamin-Tobin.jpeg",
 "face": 25,
-"outline": "500368036c0470057b0e7d117f1c7e287f367d3f764b765177557d5a825e8a64b077b57cb884bb92bda7bdb2beb8bec7bbc888c81dc81bc71ec220b8228e2484297e31783e71456b4967495d44534145403b402e3f283f154011420f4809"
+"outline": "500368036c0470057b0e7d117f1c7e287f367d3f764b765177557d5a825e8a64b077b57cb884bb92bda7bdb2beb8bec7bbc888c81dc81bc71ec220b8228e2484297e31783e71456b4967495d44534145403b402e3f283f154011420f4809",
+"study": [
+"Economics",
+"Politics"
+],
+"focus": [
+"Ontario"
+]
 },
 {
 "name": "Andrew Galler",
@@ -470,15 +562,18 @@
 "Canadian Origination"
 ],
 "level": 7,
-"focus": [
-"Financing"
-],
 "school": [
 "Saint Mary’s"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Andrew-Galler-500x500-1.jpg",
 "face": 26,
-"outline": "54036f037406780a7f14831b832b862f8733863d80487f517b5a7c607f638266946cab73ad75b078b282b38bb3a7b6c0b8c7b6c86dc809c807c706c506b209a2098f0b860d7f117b16783a694a574b524b48433f4133422f452b4517480e4f07"
+"outline": "54036f037406780a7f14831b832b862f8733863d80487f517b5a7c607f638266946cab73ad75b078b282b38bb3a7b6c0b8c7b6c86dc809c807c706c506b209a2098f0b860d7f117b16783a694a574b524b48433f4133422f452b4517480e4f07",
+"study": [
+"Business"
+],
+"focus": [
+"Financing"
+]
 },
 {
 "name": "Yoni Naidich",
@@ -487,16 +582,20 @@
 "Canadian Origination"
 ],
 "level": 7,
-"focus": [
-"Financing"
-],
 "school": [
 "Lethbridge",
 "SAIT"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Yoni-Naieich.jpg",
 "face": 27,
-"outline": "56036e0377087e0f851d872e8738824d7b5b7c5f8669896c906faf77b67bb87ebb8cc5b0c8bac8c6c7c8c5c871c803c801c700c500b003ac069f0f80127d17792475366f3f6c46664b604c5a464e45493f3c3f35412c421f45175008"
+"outline": "56036e0377087e0f851d872e8738824d7b5b7c5f8669896c906faf77b67bb87ebb8cc5b0c8bac8c6c7c8c5c871c803c801c700c500b003ac069f0f80127d17792475366f3f6c46664b604c5a464e45493f3c3f35412c421f45175008",
+"study": [
+"Finance",
+"Business"
+],
+"focus": [
+"Financing"
+]
 },
 {
 "name": "Alyssa Foley",
@@ -505,15 +604,18 @@
 "Canadian Origination"
 ],
 "level": 7,
-"focus": [
-"Financing"
-],
 "school": [
 "Western"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Alyssa-Foley.jpg",
 "face": 28,
-"outline": "550371037b0b85158c239238954799529a599d61a071a175a579b17fb382b385b398b49eb3a3b3b2b1c0b3c7b1c862c803c801c705c210a6198e1f82227d2c79307530683558354c383e3a2f3d234019470f4e08"
+"outline": "550371037b0b85158c239238954799529a599d61a071a175a579b17fb382b385b398b49eb3a3b3b2b1c0b3c7b1c862c803c801c705c210a6198e1f82227d2c79307530683558354c383e3a2f3d234019470f4e08",
+"study": [
+"Arts"
+],
+"focus": [
+"Financing"
+]
 },
 {
 "name": "Armaan Kaler",
@@ -522,15 +624,18 @@
 "Canadian Origination"
 ],
 "level": 7,
-"focus": [
-"Financing"
-],
 "school": [
 "Calgary"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Armaan-Kaler-500x500-1.jpg",
 "face": 29,
-"outline": "5f03650371057805840787098f1390179020922c923c91438e478e4f8a54885b836183698b738e769d7ca280af84b186b489b58eb798b7a2b5abb5bdb3c6b1c857c802c800c700c500aa01a5079c07950a880b840e81137d1e7a3a72446f516553635461535d4e584b534b454634462b441c4a0e4e0a51075a07"
+"outline": "5f03650371057805840787098f1390179020922c923c91438e478e4f8a54885b836183698b738e769d7ca280af84b186b489b58eb798b7a2b5abb5bdb3c6b1c857c802c800c700c500aa01a5079c07950a880b840e81137d1e7a3a72446f516553635461535d4e584b534b454634462b441c4a0e4e0a51075a07",
+"study": [
+"Finance"
+],
+"focus": [
+"Financing"
+]
 },
 {
 "name": "Jonathan Matthews",
@@ -539,15 +644,18 @@
 "Canadian Origination"
 ],
 "level": 7,
-"focus": [
-"Financing"
-],
 "school": [
 "UBC"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/11/Jonathan-Matthews-768x768.png",
 "face": 30,
-"outline": "61066c0675087e0f891c8b238b328c388b46894e83547e5d7d627d68806b8671a783af86b38ab99bbdabc0bec4c5c3c7c1c86dc80bc809c70bc00cb30c9c0f90158a3c7146654d614e5e4d5a4b54444c4244413b44314522471a520d570a"
+"outline": "61066c0675087e0f891c8b238b328c388b46894e83547e5d7d627d68806b8671a783af86b38ab99bbdabc0bec4c5c3c7c1c86dc80bc809c70bc00cb30c9c0f90158a3c7146654d614e5e4d5a4b54444c4244413b44314522471a520d570a",
+"study": [
+"Business"
+],
+"focus": [
+"Financing"
+]
 },
 {
 "name": "Daniela Peeva",
@@ -556,16 +664,20 @@
 "Canadian Origination"
 ],
 "level": 7,
-"focus": [
-"Financing"
-],
 "school": [
 "York",
 "London (UK)"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Daniela-Peeva-1-768x768.jpg",
 "face": 31,
-"outline": "61036e0376068110891b8d229135923e9651976a9a6fa173a476a97cab84acada9c0abc7a9c856c80bc809c708c50cb812a61b8a217f257a2f7036683a583a3f3d2a431946144b0e53075804"
+"outline": "61036e0376068110891b8d229135923e9651976a9a6fa173a476a97cab84acada9c0abc7a9c856c80bc809c708c50cb812a61b8a217f257a2f7036683a583a3f3d2a431946144b0e53075804",
+"study": [
+"Law",
+"Arts"
+],
+"focus": [
+"Financing"
+]
 },
 {
 "name": "Daniele Antoniazzi",
@@ -574,15 +686,18 @@
 "Canadian Origination"
 ],
 "level": 6,
-"focus": [
-"Quebec"
-],
 "school": [
 "Unknown"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Daniele-Antoniazzi.jpg",
 "face": 32,
-"outline": "5a0372037d048308860d8917892f88338439833d8149814f7f567d5d77647666776b786e7b719079977e9c83a29aa7b9a7bfa9c5a8c7a6c866c80fc80dc70fc00fa9119c1192148019791d7525703968425f435841523e4b3e473f413c383e2f3e214511470f5008"
+"outline": "5a0372037d048308860d8917892f88338439833d8149814f7f567d5d77647666776b786e7b719079977e9c83a29aa7b9a7bfa9c5a8c7a6c866c80fc80dc70fc00fa9119c1192148019791d7525703968425f435841523e4b3e473f413c383e2f3e214511470f5008",
+"study": [
+"Unknown"
+],
+"focus": [
+"Quebec"
+]
 },
 {
 "name": "Harj Sohi",
@@ -591,15 +706,18 @@
 "Canadian Origination"
 ],
 "level": 6,
-"focus": [
-"Financing"
-],
 "school": [
 "Unknown"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/10/Harj-Sohi-768x768.jpg",
 "face": 33,
-"outline": "5e0366036e047907820d8614881c882e8a378a3c8846844c8356845b89618c649266b06fbc75c079c37cc682c88cc8b0c3c3c1c7bfc86ac803c801c700c500be04ba0aad18831d7c21782d733c6f476c486a49684860455545484239443044214514490f4d0b5407"
+"outline": "5e0366036e047907820d8614881c882e8a378a3c8846844c8356845b89618c649266b06fbc75c079c37cc682c88cc8b0c3c3c1c7bfc86ac803c801c700c500be04ba0aad18831d7c21782d733c6f476c486a49684860455545484239443044214514490f4d0b5407",
+"study": [
+"Unknown"
+],
+"focus": [
+"Financing"
+]
 },
 {
 "name": "JP Lynn",
@@ -608,15 +726,18 @@
 "Canadian Origination"
 ],
 "level": 6,
-"focus": [
-"Financing"
-],
 "school": [
 "Western"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/James-Lynn.jpg",
 "face": 34,
-"outline": "5c036c0373047c0a86138a1e8a2d89328a398743804b7e557e5987648d6aa874af7bb383b594b2a8afb4aac1abc7aac85bc803c801c800c600bc01b90aac1e7f227a26762e734a6d4d6a4f68515d50594d554a4b46424434442046184d0e5506"
+"outline": "5c036c0373047c0a86138a1e8a2d89328a398743804b7e557e5987648d6aa874af7bb383b594b2a8afb4aac1abc7aac85bc803c801c800c600bc01b90aac1e7f227a26762e734a6d4d6a4f68515d50594d554a4b46424434442046184d0e5506",
+"study": [
+"Business"
+],
+"focus": [
+"Financing"
+]
 },
 {
 "name": "Lucas Isenberg",
@@ -625,15 +746,18 @@
 "Canadian Origination"
 ],
 "level": 6,
-"focus": [
-"Financing"
-],
 "school": [
 "McGill"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Lucas-Isenberg.jpg",
 "face": 35,
-"outline": "530372037b0a81118516861b853c84447f4c7b567c59815f87668b6ab47bb980bc85be90c1a1c3aac5b5c8bcc8c7c5c891c824c822c724c324bb21a6218a247e287a2f754071476d4a6a4c664d604654454d4246423c4032401d4214440d450a4c05"
+"outline": "530372037b0a81118516861b853c84447f4c7b567c59815f87668b6ab47bb980bc85be90c1a1c3aac5b5c8bcc8c7c5c891c824c822c724c324bb21a6218a247e287a2f754071476d4a6a4c664d604654454d4246423c4032401d4214440d450a4c05",
+"study": [
+"Politics"
+],
+"focus": [
+"Financing"
+]
 },
 {
 "name": "Mark Nirenshtein",
@@ -642,15 +766,19 @@
 "Canadian Origination"
 ],
 "level": 6,
-"focus": [
-"Financing"
-],
 "school": [
 "Western"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Mark-Nirenshtein.1.jpg",
 "face": 36,
-"outline": "5a03670371067b0c80138226822d8432843881437a4b7a597c5f82668b6f9a77af7fb885bc8cbe97beb7c0c5bfc863c804c802c705c20d99108a1485247c4272456f496b4b634b5f445442463f3f3d363d203e16420f4d075305"
+"outline": "5a03670371067b0c80138226822d8432843881437a4b7a597c5f82668b6f9a77af7fb885bc8cbe97beb7c0c5bfc863c804c802c705c20d99108a1485247c4272456f496b4b634b5f445442463f3f3d363d203e16420f4d075305",
+"study": [
+"Business",
+"Computer science"
+],
+"focus": [
+"Financing"
+]
 },
 {
 "name": "Simon Khodkar",
@@ -659,15 +787,18 @@
 "Canadian Origination"
 ],
 "level": 6,
-"focus": [
-"Financing"
-],
 "school": [
 "Unknown"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Simon-Khodkar.jpg",
 "face": 37,
-"outline": "55036d0375097c107f19802e833681457a4d7951795f7d678c75a681b187b68cb892b8b8bbc7b9c870c810c80ec711c213b719981e8c208a2387407b49744c6d4b69485f454e41483e3a4030401d4214480d4b075004"
+"outline": "55036d0375097c107f19802e833681457a4d7951795f7d678c75a681b187b68cb892b8b8bbc7b9c870c810c80ec711c213b719981e8c208a2387407b49744c6d4b69485f454e41483e3a4030401d4214480d4b075004",
+"study": [
+"Unknown"
+],
+"focus": [
+"Financing"
+]
 },
 {
 "name": "Vanessa Houliaras",
@@ -676,15 +807,19 @@
 "Canadian Origination"
 ],
 "level": 6,
-"focus": [
-"Financing"
-],
 "school": [
 "MacEwan"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Vanessa-Houliaras.jpg",
 "face": 38,
-"outline": "6103720376047c09820e86158d229438954597579e609f6ba770a872a877a37da382a58ea796a8a4aba6afa8b1a9afaca7aea5b0a4b4a7b8a7bda4c09ec29dc49dc869c812c810c80fc611bc14af169c1c931c7f2374246c2966305c31543450354645194c10520a5806"
+"outline": "6103720376047c09820e86158d229438954597579e609f6ba770a872a877a37da382a58ea796a8a4aba6afa8b1a9afaca7aea5b0a4b4a7b8a7bda4c09ec29dc49dc869c812c810c80fc611bc14af169c1c931c7f2374246c2966305c31543450354645194c10520a5806",
+"study": [
+"Accounting",
+"Business"
+],
+"focus": [
+"Financing"
+]
 },
 {
 "name": "Chris Wu",
@@ -693,15 +828,19 @@
 "Canadian Origination"
 ],
 "level": 4,
-"focus": [
-"Financing"
-],
 "school": [
 "Western"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Chris-Wu.jpg",
 "face": 39,
-"outline": "4c0c5d0c620d68126c166f19731e752976387b3e7b44794e7651725570596e617165786c7b6f9a79a67fab84ad8bae92b39db3acb8b6bdc5bdc7bbc883c817c815c716be16ac15a816a2168718801b7d3e70426c446a436440603d583953384f3542383839273c1b3f174313"
+"outline": "4c0c5d0c620d68126c166f19731e752976387b3e7b44794e7651725570596e617165786c7b6f9a79a67fab84ad8bae92b39db3acb8b6bdc5bdc7bbc883c817c815c716be16ac15a816a2168718801b7d3e70426c446a436440603d583953384f3542383839273c1b3f174313",
+"study": [
+"Finance",
+"Economics"
+],
+"focus": [
+"Financing"
+]
 },
 {
 "name": "Farid Hadjialibeigi",
@@ -710,15 +849,18 @@
 "Canadian Origination"
 ],
 "level": 3,
-"focus": [
-"Financing"
-],
 "school": [
 "Unknown"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Farid-Hadjialibeigi.jpg",
 "face": 40,
-"outline": "59036e03720476087b108016821c842c8733873b864282487f558058865e8b638f67b477bb7ebf83c28ec5a1c5c5c4c86cc803c801c700c500ba03b305a908990d8b137f177b1a782872336f3f6b4862485d455344464138442d452047174a0d5206"
+"outline": "59036e03720476087b108016821c842c8733873b864282487f558058865e8b638f67b477bb7ebf83c28ec5a1c5c5c4c86cc803c801c700c500ba03b305a908990d8b137f177b1a782872336f3f6b4862485d455344464138442d452047174a0d5206",
+"study": [
+"Accounting"
+],
+"focus": [
+"Financing"
+]
 },
 {
 "name": "Daniel Pepall",
@@ -727,15 +869,18 @@
 "Canadian Origination"
 ],
 "level": 2,
-"focus": [
-"Financing"
-],
 "school": [
 "Unknown"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Daniel-Pepall.jpg",
 "face": 41,
-"outline": "5703680376057c0a84128517853184397857785e79627a667f6ba378a77cac86b6b3b8c3bbc7b9c870c80ec80cc80bc60d97107e147918752a6d326c3a684a594b54454a423d3e383e35402043144a0b4e07"
+"outline": "5703680376057c0a84128517853184397857785e79627a667f6ba378a77cac86b6b3b8c3bbc7b9c870c80ec80cc80bc60d97107e147918752a6d326c3a684a594b54454a423d3e383e35402043144a0b4e07",
+"study": [
+"Unknown"
+],
+"focus": [
+"Financing"
+]
 },
 {
 "name": "Dylan Bower",
@@ -744,15 +889,18 @@
 "Canadian Origination"
 ],
 "level": 2,
-"focus": [
-"Financing"
-],
 "school": [
 "Laurier"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Dylan-Bower.jpg",
 "face": 42,
-"outline": "5403740377047f07860e8a168c218b25872a863384497e507d537d58805b8965a673ac78b17db384b391b496b39eafaca9bea8c2a9c7a7c862c807c805c704c506bd139519811c7b24753e6c49684c655160525b52544d494943473d45313f283f1d4310460d4a09"
+"outline": "5403740377047f07860e8a168c218b25872a863384497e507d537d58805b8965a673ac78b17db384b391b496b39eafaca9bea8c2a9c7a7c862c807c805c704c506bd139519811c7b24753e6c49684c655160525b52544d494943473d45313f283f1d4310460d4a09",
+"study": [
+"Finance"
+],
+"focus": [
+"Financing"
+]
 },
 {
 "name": "Gavin Golosky",
@@ -761,15 +909,19 @@
 "Canadian Origination"
 ],
 "level": 2,
-"focus": [
-"Financing"
-],
 "school": [
 "U of Toronto"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/11/Gavin-Golosky-768x768.jpg",
 "face": 43,
-"outline": "5f0362036d06770a7f118519862385398343814a7c507c557e5986619069ac70c078c77dc881c8c5c7c867c803c801c700c500b003ac088f0b830d7d11791476277041684465495e4958454f414a3f433d393d1d3f16450e4d085504"
+"outline": "5f0362036d06770a7f118519862385398343814a7c507c557e5986619069ac70c078c77dc881c8c5c7c867c803c801c700c500b003ac088f0b830d7d11791476277041684465495e4958454f414a3f433d393d1d3f16450e4d085504",
+"study": [
+"Finance",
+"Economics"
+],
+"focus": [
+"Financing"
+]
 },
 {
 "name": "Jaspal Bath",
@@ -778,15 +930,19 @@
 "Canadian Origination"
 ],
 "level": 2,
-"focus": [
-"Financing"
-],
 "school": [
 "U of Toronto"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/04/Jaspal-Bath.jpg",
 "face": 44,
-"outline": "5403700373047c07810c84158431863a844183507f5d7b627b6c7d6f8071897391759f79ab7daf81b488bba4c1b9c3c2c4c4c7c6c7c8c5c876c806c804c706c006a00798098e0c851080197b39704a5f4b5c4b51484c444a42473f3b4030401e4114470b4b07"
+"outline": "5403700373047c07810c84158431863a844183507f5d7b627b6c7d6f8071897391759f79ab7daf81b488bba4c1b9c3c2c4c4c7c6c7c8c5c876c806c804c706c006a00798098e0c851080197b39704a5f4b5c4b51484c444a42473f3b4030401e4114470b4b07",
+"study": [
+"Finance",
+"Economics"
+],
+"focus": [
+"Financing"
+]
 },
 {
 "name": "Levi Gupta",
@@ -795,15 +951,18 @@
 "Canadian Origination"
 ],
 "level": 2,
-"focus": [
-"Financing"
-],
 "school": [
 "Unknown"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/M3_2867-Levi-Gupta-Crop-BusinessPortraits.ca_-768x768.jpg",
 "face": 45,
-"outline": "57036803700476097f11821e822b85318533833783437f527d59795e78637b66816ca579ac7daf80b288b697bdc2c0c7bfc8bec874c80ac808c708c609c109a90aa30a9b0d880f81167a1f75376e3c6b495e4a59475146494143403f3f31402d4329431f45144c09"
+"outline": "57036803700476097f11821e822b85318533833783437f527d59795e78637b66816ca579ac7daf80b288b697bdc2c0c7bfc8bec874c80ac808c708c609c109a90aa30a9b0d880f81167a1f75376e3c6b495e4a59475146494143403f3f31402d4329431f45144c09",
+"study": [
+"Unknown"
+],
+"focus": [
+"Financing"
+]
 },
 {
 "name": "Luke Pitblado",
@@ -812,15 +971,18 @@
 "Canadian Origination"
 ],
 "level": 2,
-"focus": [
-"Financing"
-],
 "school": [
 "Western"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/M3_3180-Luke-Pitblado-Crop-BusinessPortraits.ca_-768x768.jpg",
 "face": 46,
-"outline": "5a036c0377057c09851289198a29873d85457d4f7d597e5e81638566896a8e6f9975b37fbb86c08dc298c5a5c8abc8c5c7c888c823c821c723c020a821a2218c2384287f3b7848714a6f5167515f4b57484b45404433422b411b4217461050085606"
+"outline": "5a036c0377057c09851289198a29873d85457d4f7d597e5e81638566896a8e6f9975b37fbb86c08dc298c5a5c8abc8c5c7c888c823c821c723c020a821a2218c2384287f3b7848714a6f5167515f4b57484b45404433422b411b4217461050085606",
+"study": [
+"Arts"
+],
+"focus": [
+"Financing"
+]
 },
 {
 "name": "Maddix Labbe",
@@ -829,15 +991,18 @@
 "Canadian Origination"
 ],
 "level": 2,
-"focus": [
-"Financing"
-],
 "school": [
 "Unknown"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Maddix-Labbe.jpg",
 "face": 47,
-"outline": "640373037704810c8819891e8824882e853e82497d4f7c527b567b61856e8871a67fab84ae87b093b0c0b2c7b0c85bc80fc80dc70cc5179d1e8923842c7d47744a71506750604d5c495048404632432a421f46104c084e065704"
+"outline": "640373037704810c8819891e8824882e853e82497d4f7c527b567b61856e8871a67fab84ae87b093b0c0b2c7b0c85bc80fc80dc70cc5179d1e8923842c7d47744a71506750604d5c495048404632432a421f46104c084e065704",
+"study": [
+"Unknown"
+],
+"focus": [
+"Financing"
+]
 },
 {
 "name": "Matthew Hudon",
@@ -846,15 +1011,18 @@
 "Canadian Origination"
 ],
 "level": 2,
-"focus": [
-"Financing"
-],
 "school": [
 "Dalhousie"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/M3_3604-Matthew-Hudon-Crop-BusinessPortraits.ca_-768x768.jpg",
 "face": 48,
-"outline": "590368037505810d8512881c8834854581527e57785e786279677a6b7f709a7a9d7da282a48aa693a9b1a9bfadc7acc8abc865c80cc80ac709c5099e0c8a0d851180177b376c3c674161485a4956454e44454035402b421a45114a0c5505"
+"outline": "590368037505810d8512881c8834854581527e57785e786279677a6b7f709a7a9d7da282a48aa693a9b1a9bfadc7acc8abc865c80cc80ac709c5099e0c8a0d851180177b376c3c674161485a4956454e44454035402b421a45114a0c5505",
+"study": [
+"Finance"
+],
+"focus": [
+"Financing"
+]
 },
 {
 "name": "Nikola Pucnin",
@@ -863,15 +1031,19 @@
 "Canadian Origination"
 ],
 "level": 2,
-"focus": [
-"Financing"
-],
 "school": [
 "U of Toronto"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Nikola-Pucnin.jpg",
 "face": 49,
-"outline": "5a0370047606800f851688358545804f8058815b855f8d65956eb279bd81c185c38dc39fc0aebac0b8c6b7c863c803c801c700c501c103bd0ea81c81207c227a2f7647704c6c5068516551584b4d4746454043374431441d46164e0b5505"
+"outline": "5a0370047606800f851688358545804f8058815b855f8d65956eb279bd81c185c38dc39fc0aebac0b8c6b7c863c803c801c700c501c103bd0ea81c81207c227a2f7647704c6c5068516551584b4d4746454043374431441d46164e0b5505",
+"study": [
+"Psychology",
+"Science"
+],
+"focus": [
+"Financing"
+]
 },
 {
 "name": "Oz Rosenberg",
@@ -880,15 +1052,18 @@
 "Canadian Origination"
 ],
 "level": 2,
-"focus": [
-"Financing"
-],
 "school": [
 "U of Toronto"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Oz-Rosenberg.jpg",
 "face": 50,
-"outline": "58036c037507810e871489178a208a2a8933853981497c4f7a577b5a82628867956ca06faf75b57bb782b79eb8aab7b0b7bbb5c7b3c868c80cc80ac70dc30ebc12a5159a1c831f7b21792675466b4d644e5c4b514a4b4444423d41343d273d1b4012440e5205"
+"outline": "58036c037507810e871489178a208a2a8933853981497c4f7a577b5a82628867956ca06faf75b57bb782b79eb8aab7b0b7bbb5c7b3c868c80cc80ac70dc30ebc12a5159a1c831f7b21792675466b4d644e5c4b514a4b4444423d41343d273d1b4012440e5205",
+"study": [
+"Business"
+],
+"focus": [
+"Financing"
+]
 },
 {
 "name": "Tristan Tang",
@@ -897,15 +1072,18 @@
 "Canadian Origination"
 ],
 "level": 2,
-"focus": [
-"Financing"
-],
 "school": [
 "U of Alberta"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Tristan-Tang.jpg",
 "face": 51,
-"outline": "58035d03710577087d0d83148720873181477d4c755a75677c707f73a47fb084b28abba4c2b6c6c5c5c7c3c878c809c807c806c6079409890a850e81137d3372386e3f664562465e465943553c433b39382b3a223c18430f4c085405"
+"outline": "58035d03710577087d0d83148720873181477d4c755a75677c707f73a47fb084b28abba4c2b6c6c5c5c7c3c878c809c807c806c6079409890a850e81137d3372386e3f664562465e465943553c433b39382b3a223c18430f4c085405",
+"study": [
+"Finance"
+],
+"focus": [
+"Financing"
+]
 },
 {
 "name": "Samuel St-Laurent",
@@ -914,15 +1092,18 @@
 "Canadian Origination"
 ],
 "level": 6,
-"focus": [
-"Financing"
-],
 "school": [
 "Unknown"
 ],
 "photo": null,
 "face": null,
-"outline": null
+"outline": null,
+"study": [
+"Unknown"
+],
+"focus": [
+"Financing"
+]
 },
 {
 "name": "Georgia Lessard",
@@ -931,15 +1112,19 @@
 "Canadian Origination"
 ],
 "level": 2,
-"focus": [
-"Financing"
-],
 "school": [
 "Victoria"
 ],
 "photo": null,
 "face": null,
-"outline": null
+"outline": null,
+"study": [
+"Economics",
+"Finance"
+],
+"focus": [
+"Financing"
+]
 },
 {
 "name": "Harsh Makhecha",
@@ -948,15 +1133,19 @@
 "Canadian Origination"
 ],
 "level": 2,
-"focus": [
-"Financing"
-],
 "school": [
 "U of Toronto"
 ],
 "photo": null,
 "face": null,
-"outline": null
+"outline": null,
+"study": [
+"Finance",
+"Economics"
+],
+"focus": [
+"Financing"
+]
 },
 {
 "name": "Hugo Breuil",
@@ -965,15 +1154,19 @@
 "Canadian Origination"
 ],
 "level": 2,
-"focus": [
-"Financing"
-],
 "school": [
 "UBC"
 ],
 "photo": null,
 "face": null,
-"outline": null
+"outline": null,
+"study": [
+"Finance",
+"Real estate"
+],
+"focus": [
+"Financing"
+]
 },
 {
 "name": "Parker Halverson",
@@ -982,15 +1175,18 @@
 "Canadian Origination"
 ],
 "level": 2,
-"focus": [
-"Financing"
-],
 "school": [
 "U of Alberta"
 ],
 "photo": null,
 "face": null,
-"outline": null
+"outline": null,
+"study": [
+"Business"
+],
+"focus": [
+"Financing"
+]
 },
 {
 "name": "Sean Donaldson",
@@ -999,15 +1195,19 @@
 "Canadian Origination"
 ],
 "level": 2,
-"focus": [
-"Financing"
-],
 "school": [
 "Cornell"
 ],
 "photo": null,
 "face": null,
-"outline": null
+"outline": null,
+"study": [
+"Real estate",
+"Business"
+],
+"focus": [
+"Financing"
+]
 },
 {
 "name": "Zac Levezira",
@@ -1016,15 +1216,19 @@
 "Canadian Origination"
 ],
 "level": 2,
-"focus": [
-"Financing"
-],
 "school": [
 "U of Toronto"
 ],
 "photo": null,
 "face": null,
-"outline": null
+"outline": null,
+"study": [
+"Finance",
+"Computer science"
+],
+"focus": [
+"Financing"
+]
 },
 {
 "name": "Jason Hardy",
@@ -1033,15 +1237,19 @@
 "U.S. Origination"
 ],
 "level": 8,
-"focus": [
-"U.S. markets"
-],
 "school": [
 "Unknown"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Jason-Hardy-500x500-1.jpg",
 "face": 52,
-"outline": "50086b08760e79117c147e1a7f1d7f2e8535863c853f814a7a5179547a5a86699170af86b48bb692b9a1bac0bcc7bac877c810c80ec710c311ba19a31c8a227e28772b753873426f476c49694a5e455843503d4a3c463a3a3c32402d401e4119480e4c0a"
+"outline": "50086b08760e79117c147e1a7f1d7f2e8535863c853f814a7a5179547a5a86699170af86b48bb692b9a1bac0bcc7bac877c810c80ec710c311ba19a31c8a227e28772b753873426f476c49694a5e455843503d4a3c463a3a3c32402d401e4119480e4c0a",
+"study": [
+"Business",
+"Law"
+],
+"focus": [
+"U.S. markets"
+]
 },
 {
 "name": "Asher Bittman",
@@ -1050,15 +1258,18 @@
 "U.S. Origination"
 ],
 "level": 7,
-"focus": [
-"U.S. markets"
-],
 "school": [
 "Unknown"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/11/Asher-Bittman-768x768.png",
 "face": 53,
-"outline": "5109620a75117a168220872987358a3f8945874c7f557f6380678c74927ab78fbf95c399c49ec5aec8b4c8c5c7c87cc814c812c714c315ba1aa41f962293278f487e4c7a5075506e4e6b4863475f4656414b3f453d403d363a2b3a203c1a4610"
+"outline": "5109620a75117a168220872987358a3f8945874c7f557f6380678c74927ab78fbf95c399c49ec5aec8b4c8c5c7c87cc814c812c714c315ba1aa41f962293278f487e4c7a5075506e4e6b4863475f4656414b3f453d403d363a2b3a203c1a4610",
+"study": [
+"Unknown"
+],
+"focus": [
+"U.S. markets"
+]
 },
 {
 "name": "Charlie Traeger",
@@ -1067,15 +1278,18 @@
 "U.S. Origination"
 ],
 "level": 7,
-"focus": [
-"U.S. markets"
-],
 "school": [
 "Bemidji State"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Charlie-Traeger-500x500-1.jpg",
 "face": 54,
-"outline": "5c0870087b0d8718881c883089348c388d3c8c46875283577f607e658269a977ac7aae7cb38abebfc1c7c0c8bfc871c806c804c703c504be04b406a7089c0c951091307838714168475d4859485542424436432e431c47154d0f540b"
+"outline": "5c0870087b0d8718881c883089348c388d3c8c46875283577f607e658269a977ac7aae7cb38abebfc1c7c0c8bfc871c806c804c703c504be04b406a7089c0c951091307838714168475d4859485542424436432e431c47154d0f540b",
+"study": [
+"Accounting"
+],
+"focus": [
+"U.S. markets"
+]
 },
 {
 "name": "Connor Dahl",
@@ -1084,15 +1298,18 @@
 "U.S. Origination"
 ],
 "level": 7,
-"focus": [
-"U.S. markets"
-],
 "school": [
 "Colorado Boulder"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Connor-Dahl-500x500-1.jpg",
 "face": 55,
-"outline": "4d0967097110751478197b217b317f3b7e3f7c4976527657775a7f6583699875a47faa85b18db492b699bab1babfbcc6bcc7bac880c81bc819c71bc01bb81db021a5229f25932a8c338235793f6d426a41673c5a3a533549313e323a3634361f3a184011480b"
+"outline": "4d0967097110751478197b217b317f3b7e3f7c4976527657775a7f6583699875a47faa85b18db492b699bab1babfbcc6bcc7bac880c81bc819c71bc01bb81db021a5229f25932a8c338235793f6d426a41673c5a3a533549313e323a3634361f3a184011480b",
+"study": [
+"Economics"
+],
+"focus": [
+"U.S. markets"
+]
 },
 {
 "name": "Jack Schildkraut",
@@ -1101,15 +1318,18 @@
 "U.S. Origination"
 ],
 "level": 7,
-"focus": [
-"U.S. markets"
-],
 "school": [
 "Delaware"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/M3_4198-Jack-Schildkraut-Crop-BusinessPortraits.ca_-768x768.jpg",
 "face": 56,
-"outline": "64036c03780980118317833b81477b507b5b7c5e84668b6ba877af7bb780be90c5a9c8afc8c5c8c7c6c874c817c815c814c6158d18821a80227a2f75426e4a694c674c5e4b554850414840444025421a4315490c52065904"
+"outline": "64036c03780980118317833b81477b507b5b7c5e84668b6ba877af7bb780be90c5a9c8afc8c5c8c7c6c874c817c815c814c6158d18821a80227a2f75426e4a694c674c5e4b554850414840444025421a4315490c52065904",
+"study": [
+"Economics"
+],
+"focus": [
+"U.S. markets"
+]
 },
 {
 "name": "John Shearrow",
@@ -1118,16 +1338,19 @@
 "U.S. Origination"
 ],
 "level": 7,
-"focus": [
-"U.S. markets"
-],
 "school": [
 "Georgia",
 "Georgia State"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/John-Shearrow-500x500-2.jpg",
 "face": 57,
-"outline": "580464046f0577097d0e8011871c872386298631883d8747834d82577f5f7f6280658368896da578bc80bf83c286c291c8a0c8c5c7c870c803c801c700c5009c0396038b058808850f81257a2c753a704468456340593d4b3b433b253c203e1a4415470f4b0b4e08"
+"outline": "580464046f0577097d0e8011871c872386298631883d8747834d82577f5f7f6280658368896da578bc80bf83c286c291c8a0c8c5c7c870c803c801c700c5009c0396038b058808850f81257a2c753a704468456340593d4b3b433b253c203e1a4415470f4b0b4e08",
+"study": [
+"Business"
+],
+"focus": [
+"U.S. markets"
+]
 },
 {
 "name": "Madison Rust",
@@ -1136,15 +1359,18 @@
 "U.S. Origination"
 ],
 "level": 7,
-"focus": [
-"U.S. markets"
-],
 "school": [
 "UT Dallas"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/M3_3954-Madison-Rust-Crop-BusinessPortraits.ca_-768x768.jpg",
 "face": 58,
-"outline": "59036f0374047908800f85158c238e2e913b90508b57855d85608a658d68ac70af73b175b37cb690b79cb7b8b5c2b6c7b4c86bc803c800c605c608c30fa3119b19801e7826742871296a2a5a324b343f3735411a48114f0a"
+"outline": "59036f0374047908800f85158c238e2e913b90508b57855d85608a658d68ac70af73b175b37cb690b79cb7b8b5c2b6c7b4c86bc803c800c605c608c30fa3119b19801e7826742871296a2a5a324b343f3735411a48114f0a",
+"study": [
+"Science"
+],
+"focus": [
+"U.S. markets"
+]
 },
 {
 "name": "Michael “Mick” Thorsland",
@@ -1153,15 +1379,18 @@
 "U.S. Origination"
 ],
 "level": 7,
-"focus": [
-"U.S. markets"
-],
 "school": [
 "Unknown"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Michael-Thorsland-500x500-1.jpg",
 "face": 59,
-"outline": "4f086a08720e77107b147d167f1d8021803081367c4c79507a548562906a9c6ea573b07db583b59cb7abb8bebbc6bbc7b9c87ac818c816c719c2218a2183237b247627732a7047644a604a5e495a414c41463d3c3b343e2d3e1a3f15440e490a"
+"outline": "4f086a08720e77107b147d167f1d8021803081367c4c79507a548562906a9c6ea573b07db583b59cb7abb8bebbc6bbc7b9c87ac818c816c719c2218a2183237b247627732a7047644a604a5e495a414c41463d3c3b343e2d3e1a3f15440e490a",
+"study": [
+"Unknown"
+],
+"focus": [
+"U.S. markets"
+]
 },
 {
 "name": "Miles Kallial",
@@ -1170,15 +1399,19 @@
 "U.S. Origination"
 ],
 "level": 7,
-"focus": [
-"U.S. markets"
-],
 "school": [
 "Missouri"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/M3_4354-Miles-Kallial-Crop-BusinessPortraits.ca_-768x768.jpg",
 "face": 60,
-"outline": "56035e03650672087a0f7e147f317c3b7b48774e7558715d72617a6a9873a278a87eb596c8b3c8c5c8c7c6c87fc814c812c711c10eb50ba90aa50a890d7d127815751e71266f336a3667405b40573d4e38473634362339173f0e44094906"
+"outline": "56035e03650672087a0f7e147f317c3b7b48774e7558715d72617a6a9873a278a87eb596c8b3c8c5c8c7c6c87fc814c812c711c10eb50ba90aa50a890d7d127815751e71266f336a3667405b40573d4e38473634362339173f0e44094906",
+"study": [
+"Finance",
+"Real estate"
+],
+"focus": [
+"U.S. markets"
+]
 },
 {
 "name": "Peter Hennen",
@@ -1187,15 +1420,19 @@
 "U.S. Origination"
 ],
 "level": 7,
-"focus": [
-"U.S. markets"
-],
 "school": [
 "Minnesota State"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Peter-Hennen-500x500-1.jpg",
 "face": 61,
-"outline": "67087008800b89108c148d249031903d8c5786648568886b9b75a37da789a993a999aca5adb0b0c3b2c7b0c85cc810c80ec70dc50fb714a218941c8d24842c7c377348684d63525a52514e474b364c304b1c4c18501456115b0d6209"
+"outline": "67087008800b89108c148d249031903d8c5786648568886b9b75a37da789a993a999aca5adb0b0c3b2c7b0c85cc810c80ec70dc50fb714a218941c8d24842c7c377348684d63525a52514e474b364c304b1c4c18501456115b0d6209",
+"study": [
+"Real estate",
+"Finance"
+],
+"focus": [
+"U.S. markets"
+]
 },
 {
 "name": "Stu Thomas",
@@ -1204,15 +1441,18 @@
 "U.S. Origination"
 ],
 "level": 7,
-"focus": [
-"U.S. markets"
-],
 "school": [
 "Washington College"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Stu-Thomas-500x500-1.jpg",
 "face": 62,
-"outline": "680574057e088a118e189020922b923990438b4f885a885d8a5f96659f65a969ac6cb171b479b783c1aec5bbc8c2c8c5c7c7c5c861c803c800c700c302bb03b307a60a971088148427782f71436547614d574e524d4d483e44314524481a5010560a5c08"
+"outline": "680574057e088a118e189020922b923990438b4f885a885d8a5f96659f65a969ac6cb171b479b783c1aec5bbc8c2c8c5c7c7c5c861c803c800c700c302bb03b307a60a971088148427782f71436547614d574e524d4d483e44314524481a5010560a5c08",
+"study": [
+"Unknown"
+],
+"focus": [
+"U.S. markets"
+]
 },
 {
 "name": "Vishal Dutt",
@@ -1221,15 +1461,18 @@
 "U.S. Origination"
 ],
 "level": 7,
-"focus": [
-"U.S. markets"
-],
 "school": [
 "Unknown"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Vishal-Dutt-500x500-1.jpg",
 "face": 63,
-"outline": "4f096109710c740f7d197f1b801f803082397c51805a86619870a579ae84b78dbb92bbb0bebec1c6c1c7bfc87bc80dc80bc70dc40fbc13a5159c168e18841b792073246f3a673d653e633e5f3a56384f3843363437203c1841124a0b"
+"outline": "4f096109710c740f7d197f1b801f803082397c51805a86619870a579ae84b78dbb92bbb0bebec1c6c1c7bfc87bc80dc80bc70dc40fbc13a5159c168e18841b792073246f3a673d653e633e5f3a56384f3843363437203c1841124a0b",
+"study": [
+"Unknown"
+],
+"focus": [
+"U.S. markets"
+]
 },
 {
 "name": "Will Flaa",
@@ -1238,15 +1481,19 @@
 "U.S. Origination"
 ],
 "level": 7,
-"focus": [
-"U.S. markets"
-],
 "school": [
 "North Texas"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Will-Flaa.png",
 "face": 64,
-"outline": "4c065207630c68116d176f1a7229772e7932783a7546714b715072547d5faf78b37eb483bfa1c1c5c0c879c80cc80ac809c60cab118d147d17771a743c653f634061405e3f5a3952364733363432372e381b3a133f0e4509"
+"outline": "4c065207630c68116d176f1a7229772e7932783a7546714b715072547d5faf78b37eb483bfa1c1c5c0c879c80cc80ac809c60cab118d147d17771a743c653f634061405e3f5a3952364733363432372e381b3a133f0e4509",
+"study": [
+"Real estate",
+"Finance"
+],
+"focus": [
+"U.S. markets"
+]
 },
 {
 "name": "Jacob Gerber",
@@ -1255,15 +1502,18 @@
 "U.S. Origination"
 ],
 "level": 4,
-"focus": [
-"U.S. markets"
-],
 "school": [
 "Montana State"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/M3_4299-Jacob-Gerber-Crop-BusinessPortraits.ca_-768x768.jpg",
 "face": 65,
-"outline": "53036a036d0476067c0b831584198628863b84437d4b7a5079587a5d83668b6cb982bf88c18ec4a4c5b8c6c3c8c5c7c7c5c881c810c80ec80dc60fc00fba1492158917861c8138763f72456c4a624a55464b413e402d3e253c203c1b3f10410d4a07"
+"outline": "53036a036d0476067c0b831584198628863b84437d4b7a5079587a5d83668b6cb982bf88c18ec4a4c5b8c6c3c8c5c7c7c5c881c810c80ec80dc60fc00fba1492158917861c8138763f72456c4a624a55464b413e402d3e253c203c1b3f10410d4a07",
+"study": [
+"Media & design"
+],
+"focus": [
+"U.S. markets"
+]
 },
 {
 "name": "Trevor Anderson",
@@ -1272,15 +1522,18 @@
 "U.S. Origination"
 ],
 "level": 4,
-"focus": [
-"U.S. markets"
-],
 "school": [
 "Wisconsin–Stout"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Trevor-Anderson-500x500-1.jpg",
 "face": 66,
-"outline": "64096c09790c841588198b208c278c2f8e378e458d4d865f866a896d8f6f9a72a274a777ac7caf84b49eb9b5bac1bdc7bbc85ec80ac808c807c607bc0ab10e9d138e17891a86307d45714a6c5162525e52564b4e4742473c4930491e4c1953125e0b"
+"outline": "64096c09790c841588198b208c278c2f8e378e458d4d865f866a896d8f6f9a72a274a777ac7caf84b49eb9b5bac1bdc7bbc85ec80ac808c807c607bc0ab10e9d138e17891a86307d45714a6c5162525e52564b4e4742473c4930491e4c1953125e0b",
+"study": [
+"Unknown"
+],
+"focus": [
+"U.S. markets"
+]
 },
 {
 "name": "Bryce Dunkelberger",
@@ -1289,15 +1542,19 @@
 "U.S. Origination"
 ],
 "level": 3,
-"focus": [
-"U.S. markets"
-],
 "school": [
 "St. Thomas (MN)"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Bryce-Dunkelberger-500x500-1.jpg",
 "face": 67,
-"outline": "610365036b047a048208880e8a15912392288f338f3f8d488657865b87608b678f6bac80c58fc792c894c8c5c7c871c80ac808c807c60ea01487177f1c7a1f77466b4b654c634b5f4444432349144b125508"
+"outline": "610365036b047a048208880e8a15912392288f338f3f8d488657865b87608b678f6bac80c58fc792c894c8c5c7c871c80ac808c807c60ea01487177f1c7a1f77466b4b654c634b5f4444432349144b125508",
+"study": [
+"Real estate",
+"Finance"
+],
+"focus": [
+"U.S. markets"
+]
 },
 {
 "name": "Courtney Dunkelberger",
@@ -1306,15 +1563,19 @@
 "U.S. Origination"
 ],
 "level": 3,
-"focus": [
-"U.S. markets"
-],
 "school": [
 "St. Thomas (MN)"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/M3_3815-Courtney-Dunkelberger-Crop-BusinessPortraits.ca_-768x768.jpg",
 "face": 68,
-"outline": "68036f0379067f0c8919932f973d98509b689d6fa072a977ac7fb282b485b58eb5a1b4a7b4afb1c1b2c7b0c84dc802c800c700c500b601b403b006a70a9f0a9c0894088909860c83127f1f71226e2b6c2f6837513c473e35461b4e11560a6005"
+"outline": "68036f0379067f0c8919932f973d98509b689d6fa072a977ac7fb282b485b58eb5a1b4a7b4afb1c1b2c7b0c84dc802c800c700c500b601b403b006a70a9f0a9c0894088909860c83127f1f71226e2b6c2f6837513c473e35461b4e11560a6005",
+"study": [
+"Real estate",
+"Finance"
+],
+"focus": [
+"U.S. markets"
+]
 },
 {
 "name": "Trigg Johnson",
@@ -1323,15 +1584,18 @@
 "U.S. Origination"
 ],
 "level": 3,
-"focus": [
-"U.S. markets"
-],
 "school": [
 "Missouri"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/M3_3674-Trigg-Johnson-Crop-BusinessPortraits.ca_-768x768.jpg",
 "face": 69,
-"outline": "580368036f047a0a7d0d8010831b8629863c8245824d7e527b5c7a6a7d6d8474a681ab85b290b8a3bbb4c0c5bfc7bdc874c814c812c711c50fb60fae10a8108f118716801b7c3b6f416949604a5a49563d443b2e3f164211440f4b095406"
+"outline": "580368036f047a0a7d0d8010831b8629863c8245824d7e527b5c7a6a7d6d8474a681ab85b290b8a3bbb4c0c5bfc7bdc874c814c812c711c50fb60fae10a8108f118716801b7c3b6f416949604a5a49563d443b2e3f164211440f4b095406",
+"study": [
+"Marketing"
+],
+"focus": [
+"U.S. markets"
+]
 },
 {
 "name": "Noah Prokop",
@@ -1340,16 +1604,20 @@
 "U.S. Origination"
 ],
 "level": 2,
-"focus": [
-"U.S. markets"
-],
 "school": [
 "St. Thomas (MN)",
 "Colorado College"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Noah-Prokop-500x500-1.jpg",
 "face": 70,
-"outline": "64056f05780882108b1d8d2490368b45874a875882608267876d896fa079a77eab82b495b59db5aeb6b7b8bfbbc7bac8b9c868c80fc80dc70cc50eb4159b19911f8a446b4c604c5c4b58484e4742433d42304228451d510e560a5e09"
+"outline": "64056f05780882108b1d8d2490368b45874a875882608267876d896fa079a77eab82b495b59db5aeb6b7b8bfbbc7bac8b9c868c80fc80dc70cc50eb4159b19911f8a446b4c604c5c4b58484e4742433d42304228451d510e560a5e09",
+"study": [
+"Economics",
+"Business"
+],
+"focus": [
+"U.S. markets"
+]
 },
 {
 "name": "Remy Ramezani",
@@ -1358,16 +1626,19 @@
 "Credit Operations"
 ],
 "level": 8,
-"focus": [
-"Credit",
-"Operations"
-],
 "school": [
 "Western"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Remy-Caruso.jpg",
 "face": 71,
-"outline": "54036e037104790884138b248f339243925b90649168936b966caa72b077b47cb783bb93be9fc1bcc1c5c0c87ec812c810c80fc611c011a41298158917821c7c1f792a752d723068315335383a234116470e4e08"
+"outline": "54036e037104790884138b248f339243925b90649168936b966caa72b077b47cb783bb93be9fc1bcc1c5c0c87ec812c810c80fc611c011a41298158917821c7c1f792a752d723068315335383a234116470e4e08",
+"study": [
+"Politics"
+],
+"focus": [
+"Credit",
+"Operations"
+]
 },
 {
 "name": "Jen Harrop",
@@ -1376,15 +1647,18 @@
 "Credit Operations"
 ],
 "level": 8,
-"focus": [
-"Fund mgmt"
-],
 "school": [
 "Guelph"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/04/Jen-Harrop-NEW.jpg",
 "face": 72,
-"outline": "550362037106760981128314851b8531823b7d4a7c4d7d508255885f8d63aa6db271b776bb7ebc87be90c0b2c3c5c2c7c0c874c80cc80ac809c60bc0139318841f72226f256c44644662495f4956444d43423e373d253f1842134d085005"
+"outline": "550362037106760981128314851b8531823b7d4a7c4d7d508255885f8d63aa6db271b776bb7ebc87be90c0b2c3c5c2c7c0c874c80cc80ac809c60bc0139318841f72226f256c44644662495f4956444d43423e373d253f1842134d085005",
+"study": [
+"Arts"
+],
+"focus": [
+"Fund mgmt"
+]
 },
 {
 "name": "Christine Hazle",
@@ -1393,9 +1667,6 @@
 "Credit Operations"
 ],
 "level": 8,
-"focus": [
-"Credit"
-],
 "school": [
 "UBC",
 "Simon Fraser",
@@ -1403,7 +1674,14 @@
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Christine-Hazle.jpg",
 "face": 73,
-"outline": "5b0371047e0b85128b1c912e943b95459854985b9a639c65a167a36ba96fb277b67fb988b99fb8aab6b2b5bfb7c7b5c868c80ac808c807c60abc119819821d7d207a2a752f70376e3a6c3b463f2a41204a105506"
+"outline": "5b0371047e0b85128b1c912e943b95459854985b9a639c65a167a36ba96fb277b67fb988b99fb8aab6b2b5bfb7c7b5c868c80ac808c807c60abc119819821d7d207a2a752f70376e3a6c3b463f2a41204a105506",
+"study": [
+"Real estate",
+"Business"
+],
+"focus": [
+"Credit"
+]
 },
 {
 "name": "Jamie Carson",
@@ -1412,15 +1690,18 @@
 "Credit Operations"
 ],
 "level": 5,
-"focus": [
-"Syndications"
-],
 "school": [
 "Western"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/M3_3339-Jamie-Carson-Crop-BusinessPortraits.ca_-768x768.jpg",
 "face": 74,
-"outline": "58036d0473077a0c7d117f14801d802a8331833a81407e477c537a587a627b667e69816ca677b27db682ba90c1aac3b5c8c0c8c6c7c8c5c878c80cc80ac709c507b6079209840a7f0f7a14763a68445e4759474e464a413f3f343f3143284319441545114b0b5205"
+"outline": "58036d0473077a0c7d117f14801d802a8331833a81407e477c537a587a627b667e69816ca677b27db682ba90c1aac3b5c8c0c8c6c7c8c5c878c80cc80ac709c507b6079209840a7f0f7a14763a68445e4759474e464a413f3f343f3143284319441545114b0b5205",
+"study": [
+"Arts"
+],
+"focus": [
+"Syndications"
+]
 },
 {
 "name": "Alexandra Michiels",
@@ -1429,15 +1710,19 @@
 "Credit Operations"
 ],
 "level": 5,
-"focus": [
-"CMHC"
-],
 "school": [
 "HEC Montréal"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Alexandra-Michiels.jpg",
 "face": 75,
-"outline": "4d03640367046d06740b7b11821889268b34913d9343944c9958996a9a6e9d71a376a97cb084b78fc2a8c8afc8c5c8c7c6c880c811c80fc711c00eb80ea908a5098f137913711962244c254726412f2f3126362039173d124509"
+"outline": "4d03640367046d06740b7b11821889268b34913d9343944c9958996a9a6e9d71a376a97cb084b78fc2a8c8afc8c5c8c7c6c880c811c80fc711c00eb80ea908a5098f137913711962244c254726412f2f3126362039173d124509",
+"study": [
+"Finance",
+"Real estate"
+],
+"focus": [
+"CMHC"
+]
 },
 {
 "name": "Kovilen Armoogum",
@@ -1446,15 +1731,19 @@
 "Credit Operations"
 ],
 "level": 5,
-"focus": [
-"Renewals"
-],
 "school": [
 "UTech Mauritius"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/10/Kovilen-Armoogum-768x768.jpg",
 "face": 76,
-"outline": "59036603700475087e118019822081337f3c7f487d56756174667469786d92779b7e9d80a088a6a3abc3aec7acc869c810c80ec70dc50d900f81147a1777217136693b6546584754454f444b40463f423f31411c44144d0a5007"
+"outline": "59036603700475087e118019822081337f3c7f487d56756174667469786d92779b7e9d80a088a6a3abc3aec7acc869c810c80ec70dc50d900f81147a1777217136693b6546584754454f444b40463f423f31411c44144d0a5007",
+"study": [
+"Accounting",
+"Marketing"
+],
+"focus": [
+"Renewals"
+]
 },
 {
 "name": "Natalie Dawkins",
@@ -1463,16 +1752,19 @@
 "Credit Operations"
 ],
 "level": 5,
-"focus": [
-"Specialty loans"
-],
 "school": [
 "George Brown",
 "Waterloo"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Natalie-Dawkins.jpg",
 "face": 77,
-"outline": "5803710376047907810f86198726843980457b53745d735f7461776481679a6da46ea770af7cbc99c4a7c7abc8adc8c5c8c7c6c878c80fc80dc80cc60fbf0f930e900a8d09890a7c0c760f71126e22692a6837623e62415f425b42544150344030383028321937123c0d4a07"
+"outline": "5803710376047907810f86198726843980457b53745d735f7461776481679a6da46ea770af7cbc99c4a7c7abc8adc8c5c8c7c6c878c80fc80dc80cc60fbf0f930e900a8d09890a7c0c760f71126e22692a6837623e62415f425b42544150344030383028321937123c0d4a07",
+"study": [
+"Arts"
+],
+"focus": [
+"Specialty loans"
+]
 },
 {
 "name": "Arush Jain",
@@ -1481,16 +1773,19 @@
 "Credit Operations"
 ],
 "level": 4,
-"focus": [
-"Credit"
-],
 "school": [
 "York",
 "NMIMS"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Arush-Jain.jpg",
 "face": 78,
-"outline": "5a0378037f09840e8815891e892e8b368948864c855086568b5d8e60a167aa69b46eba73bc77bc85bd8bbca3baabb6bab5bdb6c6b5c861c803c801c700c500b401b204ae109a25722871346d4f675264536050594c4a4c414a304b294b1f4d174f0d50095306"
+"outline": "5a0378037f09840e8815891e892e8b368948864c855086568b5d8e60a167aa69b46eba73bc77bc85bd8bbca3baabb6bab5bdb6c6b5c861c803c801c700c500b401b204ae109a25722871346d4f675264536050594c4a4c414a304b294b1f4d174f0d50095306",
+"study": [
+"Finance"
+],
+"focus": [
+"Credit"
+]
 },
 {
 "name": "Mina MacNeil",
@@ -1499,16 +1794,19 @@
 "Credit Operations"
 ],
 "level": 4,
-"focus": [
-"Credit",
-"Ontario"
-],
 "school": [
 "Western"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Mina-Macneil.jpg",
 "face": 79,
-"outline": "5b05710576067b0a81108617881c8b3c915a936a9a78a681ab88ac97acc0aec7acc85bc80ac809c808c70bc2139f15981b851f7f247a29763273386f3a6c3a5e3b583b493d413d344023421b46144c0e5209"
+"outline": "5b05710576067b0a81108617881c8b3c915a936a9a78a681ab88ac97acc0aec7acc85bc80ac809c808c70bc2139f15981b851f7f247a29763273386f3a6c3a5e3b583b493d413d344023421b46144c0e5209",
+"study": [
+"Business"
+],
+"focus": [
+"Credit",
+"Ontario"
+]
 },
 {
 "name": "Noah Friedman",
@@ -1517,16 +1815,19 @@
 "Credit Operations"
 ],
 "level": 4,
-"focus": [
-"Credit",
-"Quebec"
-],
 "school": [
 "McGill"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Noah-Friedman.jpg",
 "face": 80,
-"outline": "66036d037a06810d8618872e8c348d3b8c44854e8256825f83638767a771b777ba7abe8bc29dc4acc4c1c5c6c4c8c2c860c802c800c700c500b803b206990b850d7c107913761d71286d426545624e594f554f514849453e45384730481a4c1256075c05"
+"outline": "66036d037a06810d8618872e8c348d3b8c44854e8256825f83638767a771b777ba7abe8bc29dc4acc4c1c5c6c4c8c2c860c802c800c700c500b803b206990b850d7c107913761d71286d426545624e594f554f514849453e45384730481a4c1256075c05",
+"study": [
+"Marketing"
+],
+"focus": [
+"Credit",
+"Quebec"
+]
 },
 {
 "name": "Rachel Dalle-Mule",
@@ -1535,15 +1836,18 @@
 "Credit Operations"
 ],
 "level": 4,
-"focus": [
-"Assumptions"
-],
 "school": [
 "Unknown"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Rachel-Dalle-Mule.jpg",
 "face": 81,
-"outline": "4e03720375057c0b8515881d8b288e388e438f498e6e9171a174a476a779aa81ad8ab5a1bbaac5c5c5c7c3c884c80fc80dc70fc00eba0e8f1086137e177a2a73306e316b31443722391a3f114708"
+"outline": "4e03720375057c0b8515881d8b288e388e438f498e6e9171a174a476a779aa81ad8ab5a1bbaac5c5c5c7c3c884c80fc80dc70fc00eba0e8f1086137e177a2a73306e316b31443722391a3f114708",
+"study": [
+"Business"
+],
+"focus": [
+"Assumptions"
+]
 },
 {
 "name": "Rachel Morra",
@@ -1552,15 +1856,18 @@
 "Credit Operations"
 ],
 "level": 3,
-"focus": [
-"Specialty loans"
-],
 "school": [
 "Unknown"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/M3_2758-Rachel-Morra-Crop-BusinessPortraits.ca_-768x768.jpg",
 "face": 82,
-"outline": "60036c0473067b0d82158e3290428e4d8e579465996b9e6fad75b078b37bb586b59fb4a5b4b8b2c2b3c7b2c85ec808c806c705c50ab5128913841c791f772b732e712f6f2f62315b33543a4a3a2f3e2044154f095504"
+"outline": "60036c0473067b0d82158e3290428e4d8e579465996b9e6fad75b078b37bb586b59fb4a5b4b8b2c2b3c7b2c85ec808c806c705c50ab5128913841c791f772b732e712f6f2f62315b33543a4a3a2f3e2044154f095504",
+"study": [
+"Unknown"
+],
+"focus": [
+"Specialty loans"
+]
 },
 {
 "name": "Jillian Spiegelman",
@@ -1569,15 +1876,18 @@
 "Credit Operations"
 ],
 "level": 3,
-"focus": [
-"Securitization"
-],
 "school": [
 "Laurier"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Jillian-Spiegelman.jpg",
 "face": 83,
-"outline": "50036e0375097d12831d8527893c894c8b54906d947497779a7aa77eac83beb0c4bcc8c1c8c7c5c87ac80bc809c709c60ac107a5089f089209890e831b7b1c7a1b751c731d722473286f2c61333638233d15420f4809"
+"outline": "50036e0375097d12831d8527893c894c8b54906d947497779a7aa77eac83beb0c4bcc8c1c8c7c5c87ac80bc809c709c60ac107a5089f089209890e831b7b1c7a1b751c731d722473286f2c61333638233d15420f4809",
+"study": [
+"Business"
+],
+"focus": [
+"Securitization"
+]
 },
 {
 "name": "Jack Goren",
@@ -1586,15 +1896,18 @@
 "Credit Operations"
 ],
 "level": 3,
-"focus": [
-"Credit"
-],
 "school": [
 "Laurier"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Jack-Goren1.jpg",
 "face": 84,
-"outline": "550369036c0473067a0b7f108317832d8634873c864a824f815780638468886cb07fb483b689ba98bea9c2c3c4c4c7c7c5c872c806c804c703c503a4078b0c7b117619722d6c336a3d674362495c4a584a554852444d4143403b4130402a401a4115470b4f06"
+"outline": "550369036c0473067a0b7f108317832d8634873c864a824f815780638468886cb07fb483b689ba98bea9c2c3c4c4c7c7c5c872c806c804c703c503a4078b0c7b117619722d6c336a3d674362495c4a584a554852444d4143403b4130402a401a4115470b4f06",
+"study": [
+"Finance"
+],
+"focus": [
+"Credit"
+]
 },
 {
 "name": "Mark D’Cruz",
@@ -1603,15 +1916,18 @@
 "Credit Operations"
 ],
 "level": 3,
-"focus": [
-"Credit"
-],
 "school": [
 "York"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/10/Mark-DCruz-768x768.jpg",
 "face": 85,
-"outline": "580370037706790880108218863884497c5a7c5e7f6187698d6c9a6fa572b077b47bb67eba96c2c5c1c7bfc86ac803c801c700c500a9039e03960581087b0d76147237673d61425a"
+"outline": "580370037706790880108218863884497c5a7c5e7f6187698d6c9a6fa572b077b47bb67eba96c2c5c1c7bfc86ac803c801c700c500a9039e03960581087b0d76147237673d61425a",
+"study": [
+"Politics"
+],
+"focus": [
+"Credit"
+]
 },
 {
 "name": "Parisa Younesian",
@@ -1620,15 +1936,19 @@
 "Credit Operations"
 ],
 "level": 3,
-"focus": [
-"Credit"
-],
 "school": [
 "Unknown"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Parisa-Younesian.jpg",
 "face": 86,
-"outline": "56036903700477087c0d82148b248e2f903790438f49906d947a957ca683ab87ad89ae8db096b0bfb1c3b4c7b2c864c807c805c707c009b50e9e138b18841d80277b29792b752d602d552f4c35373b24411948105107"
+"outline": "56036903700477087c0d82148b248e2f903790438f49906d947a957ca683ab87ad89ae8db096b0bfb1c3b4c7b2c864c807c805c707c009b50e9e138b18841d80277b29792b752d602d552f4c35373b24411948105107",
+"study": [
+"Science",
+"Computer science"
+],
+"focus": [
+"Credit"
+]
 },
 {
 "name": "Thomas Bruder",
@@ -1637,15 +1957,18 @@
 "Credit Operations"
 ],
 "level": 3,
-"focus": [
-"Credit"
-],
 "school": [
 "Guelph"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Thomas-Bruder.jpg",
 "face": 87,
-"outline": "51036c036f0479087f0e831984268130803b7c487a5378597163716c736e76717d7390799a7f9e83a288a89dada7b7b7bec7bdc8bcc882c813c811c712c210b910af0e9f0e8f1081157b1c75366a405c46584754474e444840433e3d3c2e3c1f3d17430e4a07"
+"outline": "51036c036f0479087f0e831984268130803b7c487a5378597163716c736e76717d7390799a7f9e83a288a89dada7b7b7bec7bdc8bcc882c813c811c712c210b910af0e9f0e8f1081157b1c75366a405c46584754474e444840433e3d3c2e3c1f3d17430e4a07",
+"study": [
+"Real estate"
+],
+"focus": [
+"Credit"
+]
 },
 {
 "name": "Viktor Jovanovic",
@@ -1654,15 +1977,18 @@
 "Credit Operations"
 ],
 "level": 3,
-"focus": [
-"Credit"
-],
 "school": [
 "George Washington"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Viktor-Jovanovic.jpg",
 "face": 88,
-"outline": "56036a0377067a08801182178223812981467f4d7c517b557a627b6785718a75ad7ebd87c191c59dc8a9c8c5c8c7c6c871c808c806c805c607ba0e98148616831b80247e38793e77486a496649584551404c3c3b3e323e243d1d3f11420e4c05"
+"outline": "56036a0377067a08801182178223812981467f4d7c517b557a627b6785718a75ad7ebd87c191c59dc8a9c8c5c8c7c6c871c808c806c805c607ba0e98148616831b80247e38793e77486a496649584551404c3c3b3e323e243d1d3f11420e4c05",
+"study": [
+"Finance"
+],
+"focus": [
+"Credit"
+]
 },
 {
 "name": "Abhilasha Dasgupta",
@@ -1671,15 +1997,18 @@
 "Credit Operations"
 ],
 "level": 2,
-"focus": [
-"Credit"
-],
 "school": [
 "Concordia"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Abashlasha-Dasgupte.jpg",
 "face": 89,
-"outline": "5803670373057706841289189026912f963e974aa1559f5ca1639b689a709a769c789f7ba981ad85b08ab19bb5b6b7c3b9c7b8c8b7c876c80fc80dc80cc60e9b11881581187e1f792777287529692d5c3058324d33413538372e421647105206"
+"outline": "5803670373057706841289189026912f963e974aa1559f5ca1639b689a709a769c789f7ba981ad85b08ab19bb5b6b7c3b9c7b8c8b7c876c80fc80dc80cc60e9b11881581187e1f792777287529692d5c3058324d33413538372e421647105206",
+"study": [
+"Marketing"
+],
+"focus": [
+"Credit"
+]
 },
 {
 "name": "Andy Zhang",
@@ -1688,15 +2017,19 @@
 "Credit Operations"
 ],
 "level": 2,
-"focus": [
-"Credit"
-],
 "school": [
 "U of Toronto"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/10/Andy-Zhang-768x768.jpg",
 "face": 90,
-"outline": "5c0366037607801085168c22902b943e944a9653995d9e659c6d9d719f73ac78b07cb481b58ab5a1b3aab3b6b0c6afc860c808c806c805c607c20db11d82217d2a77306b3168315b3055304332403a37411b4714500b5507"
+"outline": "5c0366037607801085168c22902b943e944a9653995d9e659c6d9d719f73ac78b07cb481b58ab5a1b3aab3b6b0c6afc860c808c806c805c607c20db11d82217d2a77306b3168315b3055304332403a37411b4714500b5507",
+"study": [
+"Finance",
+"Economics"
+],
+"focus": [
+"Credit"
+]
 },
 {
 "name": "Ben Itzhak",
@@ -1705,15 +2038,18 @@
 "Credit Operations"
 ],
 "level": 2,
-"focus": [
-"Credit"
-],
 "school": [
 "York"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Ben-Itzhak-1.jpg",
 "face": 91,
-"outline": "5f036f047b08830b89118e1a8e278b3f8946844d82598165856a8b6fb280b583b785ba8fbb99bd9ec3b9c4c5c3c7c1c86ac80ac808c807c60ab20aac0d9b0d930f8d118b1a84267e36743e704f5f505b4f534e4f4949474245364124411948114f0a"
+"outline": "5f036f047b08830b89118e1a8e278b3f8946844d82598165856a8b6fb280b583b785ba8fbb99bd9ec3b9c4c5c3c7c1c86ac80ac808c807c60ab20aac0d9b0d930f8d118b1a84267e36743e704f5f505b4f534e4f4949474245364124411948114f0a",
+"study": [
+"Finance"
+],
+"focus": [
+"Credit"
+]
 },
 {
 "name": "Jamie Braudy",
@@ -1722,15 +2058,18 @@
 "Credit Operations"
 ],
 "level": 2,
-"focus": [
-"Credit"
-],
 "school": [
 "Laurier"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Jamie-Braudy.jpg",
 "face": 92,
-"outline": "5b03710379097f0f85179332973f9a4b985398689c6ca672a977ab7eb3acb3b3b5c3b7c7b6c8b5c86dc812c810c712c413c013a4168e168618781b751d732c6d336733603659364c3a3745174e0b51085605"
+"outline": "5b03710379097f0f85179332973f9a4b985398689c6ca672a977ab7eb3acb3b3b5c3b7c7b6c8b5c86dc812c810c712c413c013a4168e168618781b751d732c6d336733603659364c3a3745174e0b51085605",
+"study": [
+"Finance"
+],
+"focus": [
+"Credit"
+]
 },
 {
 "name": "Julia Ionescu",
@@ -1739,15 +2078,18 @@
 "Credit Operations"
 ],
 "level": 2,
-"focus": [
-"Credit"
-],
 "school": [
 "Western"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Julia-Ionescu.jpg",
 "face": 93,
-"outline": "56036e0371057e0f82148b25943b94428f498f4d9052925598599c5d9c769e79a67fab85b093b199b4a0b4aeb8c1b9c6b8c875c813c811c810c611a6148e1681197c1c791f762d70326c3364305730503242372a3c1c460e4c08"
+"outline": "56036e0371057e0f82148b25943b94428f498f4d9052925598599c5d9c769e79a67fab85b093b199b4a0b4aeb8c1b9c6b8c875c813c811c810c611a6148e1681197c1c791f762d70326c3364305730503242372a3c1c460e4c08",
+"study": [
+"Business"
+],
+"focus": [
+"Credit"
+]
 },
 {
 "name": "Sneha Bashyal",
@@ -1756,15 +2098,18 @@
 "Credit Operations"
 ],
 "level": 2,
-"focus": [
-"Credit"
-],
 "school": [
 "Lethbridge"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/M3_2999-Sneha-Bashyal-Crop-BusinessPortraits.ca_-768x768.jpg",
 "face": 94,
-"outline": "610371047b0883108b1d933298499b539d6b9f6da870ad74af76b17db493b4a7b0adb0bcb1c0b5c6b5c7b3c864c811c80fc80ec610c30fc00bbc0eb40ea2177a1c721f6f266b2d6333553543401f44184f0c5805"
+"outline": "610371047b0883108b1d933298499b539d6b9f6da870ad74af76b17db493b4a7b0adb0bcb1c0b5c6b5c7b3c864c811c80fc80ec610c30fc00bbc0eb40ea2177a1c721f6f266b2d6333553543401f44184f0c5805",
+"study": [
+"Finance"
+],
+"focus": [
+"Credit"
+]
 },
 {
 "name": "Yuvraj Brar",
@@ -1773,15 +2118,18 @@
 "Credit Operations"
 ],
 "level": 2,
-"focus": [
-"Credit"
-],
 "school": [
 "TMU"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/04/Yuvraj-Brar.jpg",
 "face": 95,
-"outline": "55036e0376047d08840f881b8828872e88368842864e84577f5f7f68836c8c72a079b07fb382b585b68eb6c5b5c85ec803c801c700c5009207800b7c0e791a74376d4166495f4a5b4a54434c4042403e4235402c3f1d4112450d4a09"
+"outline": "55036e0376047d08840f881b8828872e88368842864e84577f5f7f68836c8c72a079b07fb382b585b68eb6c5b5c85ec803c801c700c5009207800b7c0e791a74376d4166495f4a5b4a54434c4042403e4235402c3f1d4112450d4a09",
+"study": [
+"Business"
+],
+"focus": [
+"Credit"
+]
 },
 {
 "name": "Jonathan Hirsh",
@@ -1790,15 +2138,18 @@
 "Credit Operations"
 ],
 "level": 2,
-"focus": [
-"CMHC"
-],
 "school": [
 "Western"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/M3_2812-Jonathan-Hirsh-Crop-BusinessPortraits.ca_-768x768.jpg",
 "face": 96,
-"outline": "5703670373047807830f87138b1a8c238c338840834980547d5b7d5f8368876baa79af7eb184b1bcb3c5b2c7b0c85dc803c801c700c5009d05970f7e137a42694d5e4e5a4e55464c443a4034402a441a4c0b5305"
+"outline": "5703670373047807830f87138b1a8c238c338840834980547d5b7d5f8368876baa79af7eb184b1bcb3c5b2c7b0c85dc803c801c700c5009d05970f7e137a42694d5e4e5a4e55464c443a4034402a441a4c0b5305",
+"study": [
+"Business"
+],
+"focus": [
+"CMHC"
+]
 },
 {
 "name": "Madelaine Kim",
@@ -1807,15 +2158,18 @@
 "Credit Operations"
 ],
 "level": 2,
-"focus": [
-"CMHC"
-],
 "school": [
 "U of Alberta"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/M3_2682-Madelaine-Kim-Crop-BusinessPortraits.ca_-768x768.jpg",
 "face": 97,
-"outline": "66036d0374057d0c8313881c8c2b924aa06fa271a975ae7aae9bafa4acc0aec7acc84ac803c800c606c60cc015a91e92227d247a2f7232693b513e444324471b4b10520957055c04"
+"outline": "66036d0374057d0c8313881c8c2b924aa06fa271a975ae7aae9bafa4acc0aec7acc84ac803c800c606c60cc015a91e92227d247a2f7232693b513e444324471b4b10520957055c04",
+"study": [
+"Business"
+],
+"focus": [
+"CMHC"
+]
 },
 {
 "name": "Russell Fong",
@@ -1824,15 +2178,18 @@
 "Credit Operations"
 ],
 "level": 2,
-"focus": [
-"CMHC"
-],
 "school": [
 "TMU"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/04/Russel-Fong.jpg",
 "face": 98,
-"outline": "4d036c037307790c8115841e842581368148776078657a677d699b71a775b086c0aec3bbc5c5c5c7c3c88bc81dc81bc711aa0f9d0f8011781372166f196c39643e5f44584451404c3f483e3b3b2e3b203c15400d4806"
+"outline": "4d036c037307790c8115841e842581368148776078657a677d699b71a775b086c0aec3bbc5c5c5c7c3c88bc81dc81bc711aa0f9d0f8011781372166f196c39643e5f44584451404c3f483e3b3b2e3b203c15400d4806",
+"study": [
+"Business"
+],
+"focus": [
+"CMHC"
+]
 },
 {
 "name": "Sam Raymond",
@@ -1841,15 +2198,18 @@
 "Credit Operations"
 ],
 "level": 2,
-"focus": [
-"CMHC"
-],
 "school": [
 "Laurier"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/M3_3054-Sam-Raymond-Crop-BusinessPortraits.ca_-768x768.jpg",
 "face": 99,
-"outline": "5c0372037b077d09810d8512871a872a89338938883b8545804c7e567a5b795f7d677f69a376a77aab84b3c0b4c4b6c7b4c85fc803c801c700c5009a0394048d097c0c79137439673f624a574b544b4d42433f38422d421845134c0a5405"
+"outline": "5c0372037b077d09810d8512871a872a89338938883b8545804c7e567a5b795f7d677f69a376a77aab84b3c0b4c4b6c7b4c85fc803c801c700c5009a0394048d097c0c79137439673f624a574b544b4d42433f38422d421845134c0a5405",
+"study": [
+"Business"
+],
+"focus": [
+"CMHC"
+]
 },
 {
 "name": "Saul Harris",
@@ -1858,15 +2218,18 @@
 "Credit Operations"
 ],
 "level": 2,
-"focus": [
-"CMHC"
-],
 "school": [
 "Touro"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Saul-Harris.jpg",
 "face": 100,
-"outline": "53036c03750a7c127f1782208336843e81487d547a5e79617a637f66a070ac74ae76b27ab785c09ec5acc8b0c8c5c8c7c6c87bc803c801c800c602bf0286047e077b13722f6836643961425843513e3d411f4316470f5006"
+"outline": "53036c03750a7c127f1782208336843e81487d547a5e79617a637f66a070ac74ae76b27ab785c09ec5acc8b0c8c5c8c7c6c87bc803c801c800c602bf0286047e077b13722f6836643961425843513e3d411f4316470f5006",
+"study": [
+"Finance"
+],
+"focus": [
+"CMHC"
+]
 },
 {
 "name": "Jordan Sharon",
@@ -1875,15 +2238,19 @@
 "Credit Operations"
 ],
 "level": 2,
-"focus": [
-"Renewals"
-],
 "school": [
 "Western"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/10/Jordan-Sharon-768x768.jpg",
 "face": 101,
-"outline": "59036f037906810989118e198f1d90228f2e90348b3f89528458855c9067936aa26fab71b777bc83be8bbe9dbbadb4c1b5c7b3c863c803c801c700c500b901b705b2139d247d287930774d70506e526b536652604c584a4e46494441422c421f4412470c490b5407"
+"outline": "59036f037906810989118e198f1d90228f2e90348b3f89528458855c9067936aa26fab71b777bc83be8bbe9dbbadb4c1b5c7b3c863c803c801c700c500b901b705b2139d247d287930774d70506e526b536652604c584a4e46494441422c421f4412470c490b5407",
+"study": [
+"Accounting",
+"Business"
+],
+"focus": [
+"Renewals"
+]
 },
 {
 "name": "Reza Hafeez",
@@ -1892,17 +2259,21 @@
 "Credit Operations"
 ],
 "level": 2,
-"focus": [
-"Assumptions",
-"Renewals"
-],
 "school": [
 "U of Toronto",
 "UBC"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Reza-Hafeez.jpg",
 "face": 102,
-"outline": "4f0358036b06720b78117a147a1d7c277833764472536c5c6c616d65736e76718d7b987e9d83a58eab9eb2a5b9b1beb5c8c3c8c7c5c886c816c814c715c414bf0ea60b960c8a0f81187837633f594054404d3a45373a36333626341e34193912400b4507"
+"outline": "4f0358036b06720b78117a147a1d7c277833764472536c5c6c616d65736e76718d7b987e9d83a58eab9eb2a5b9b1beb5c8c3c8c7c5c886c816c814c715c414bf0ea60b960c8a0f81187837633f594054404d3a45373a36333626341e34193912400b4507",
+"study": [
+"Real estate",
+"Arts"
+],
+"focus": [
+"Assumptions",
+"Renewals"
+]
 },
 {
 "name": "Suvrata Gupta",
@@ -1911,15 +2282,19 @@
 "Credit Operations"
 ],
 "level": 2,
-"focus": [
-"Portfolio"
-],
 "school": [
 "Concordia"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/IMG_6575-1-768x768.jpg",
 "face": 103,
-"outline": "5b036e0373047e0d86179133963f98509b579e61a16ea379a57bb082b486b58fb5b4b6c3b8c7b7c8b6c85ec803c801c703c304bc05ac089a0b8e0d8713811b7c267829752a722a5f2d5b2d553149363d39393d27421b47124d0c5208"
+"outline": "5b036e0373047e0d86179133963f98509b579e61a16ea379a57bb082b486b58fb5b4b6c3b8c7b7c8b6c85ec803c801c703c304bc05ac089a0b8e0d8713811b7c267829752a722a5f2d5b2d553149363d39393d27421b47124d0c5208",
+"study": [
+"Finance",
+"Real estate"
+],
+"focus": [
+"Portfolio"
+]
 },
 {
 "name": "Nicolas Caron",
@@ -1928,15 +2303,18 @@
 "Credit Operations"
 ],
 "level": 2,
-"focus": [
-"Credit"
-],
 "school": [
 "Unknown"
 ],
 "photo": null,
 "face": null,
-"outline": null
+"outline": null,
+"study": [
+"Unknown"
+],
+"focus": [
+"Credit"
+]
 },
 {
 "name": "Sanchari Biswas",
@@ -1945,15 +2323,18 @@
 "Credit Operations"
 ],
 "level": 2,
-"focus": [
-"Credit"
-],
 "school": [
 "McGill"
 ],
 "photo": null,
 "face": null,
-"outline": null
+"outline": null,
+"study": [
+"Engineering"
+],
+"focus": [
+"Credit"
+]
 },
 {
 "name": "Tim Ho",
@@ -1962,16 +2343,20 @@
 "Credit Operations"
 ],
 "level": 2,
-"focus": [
-"Credit"
-],
 "school": [
 "Simon Fraser",
 "Fairleigh Dickinson"
 ],
 "photo": null,
 "face": null,
-"outline": null
+"outline": null,
+"study": [
+"Finance",
+"Business"
+],
+"focus": [
+"Credit"
+]
 },
 {
 "name": "Cole Blicker",
@@ -1980,15 +2365,18 @@
 "Credit Operations"
 ],
 "level": 2,
-"focus": [
-"CMHC"
-],
 "school": [
 "Queen’s"
 ],
 "photo": null,
 "face": null,
-"outline": null
+"outline": null,
+"study": [
+"Business"
+],
+"focus": [
+"CMHC"
+]
 },
 {
 "name": "Jonathan Gotteiner",
@@ -1997,15 +2385,18 @@
 "Credit Operations"
 ],
 "level": 2,
-"focus": [
-"CMHC"
-],
 "school": [
 "McGill"
 ],
 "photo": null,
 "face": null,
-"outline": null
+"outline": null,
+"study": [
+"Finance"
+],
+"focus": [
+"CMHC"
+]
 },
 {
 "name": "Simon Giustini",
@@ -2014,15 +2405,19 @@
 "Credit Operations"
 ],
 "level": 2,
-"focus": [
-"CMHC"
-],
 "school": [
 "McGill"
 ],
 "photo": null,
 "face": null,
-"outline": null
+"outline": null,
+"study": [
+"Economics",
+"Politics"
+],
+"focus": [
+"CMHC"
+]
 },
 {
 "name": "Jason Gajadhar",
@@ -2031,15 +2426,18 @@
 "Credit Operations"
 ],
 "level": 2,
-"focus": [
-"Assumptions"
-],
 "school": [
 "Northwestern"
 ],
 "photo": null,
 "face": null,
-"outline": null
+"outline": null,
+"study": [
+"Business"
+],
+"focus": [
+"Assumptions"
+]
 },
 {
 "name": "Chaim Karpel",
@@ -2048,16 +2446,20 @@
 "Investor Relations"
 ],
 "level": 7,
-"focus": [
-"Institutional"
-],
 "school": [
 "Yeshiva",
 "Bar Ilan"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Chaim-Karpel.jpg",
 "face": 104,
-"outline": "55036b037004760a7f178320832e863486368440834f7b5e7b627d6583698c6ea879ad7eb189b29ab5a7bbc5bac7b8c86ec807c805c707c007960a870d81117c2471366a3b6546584853474e464a42444038441b480e4b0b5105"
+"outline": "55036b037004760a7f178320832e863486368440834f7b5e7b627d6583698c6ea879ad7eb189b29ab5a7bbc5bac7b8c86ec807c805c707c007960a870d81117c2471366a3b6546584853474e464a42444038441b480e4b0b5105",
+"study": [
+"Economics",
+"Business"
+],
+"focus": [
+"Institutional"
+]
 },
 {
 "name": "Chris Gibson",
@@ -2066,15 +2468,18 @@
 "Investor Relations"
 ],
 "level": 7,
-"focus": [
-"Institutional"
-],
 "school": [
 "Western"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/10/Chris-Gibson-768x768.jpg",
 "face": 105,
-"outline": "5e0368047107740a79107c148019811d84328736873c854a814f7b5f7c63826b8971ae7db581b985bf8ec198c5adc8b3c8c5c8c7c6c86dc806c804c703c504b607a7079e09990b890d83137d22782c763c70416c46674763475f3f4e3b3d3b39401e44124a0b5305"
+"outline": "5e0368047107740a79107c148019811d84328736873c854a814f7b5f7c63826b8971ae7db581b985bf8ec198c5adc8b3c8c5c8c7c6c86dc806c804c703c504b607a7079e09990b890d83137d22782c763c70416c46674763475f3f4e3b3d3b39401e44124a0b5305",
+"study": [
+"Politics"
+],
+"focus": [
+"Institutional"
+]
 },
 {
 "name": "Dana Saunders",
@@ -2083,16 +2488,20 @@
 "Investor Relations"
 ],
 "level": 7,
-"focus": [
-"Investor relations"
-],
 "school": [
 "U of Toronto",
 "Laurier"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Dana-Capland.jpg",
 "face": 106,
-"outline": "590373037c0a8412891c8d2b8e4e8f53965e9665956b966e9871ad79af7bb27eb79abbc0bdc7bcc8bbc86bc808c806c706c607c107b40a9f0e8e1182147f177c3071346d35693555394739343e29431746124c0b5405"
+"outline": "590373037c0a8412891c8d2b8e4e8f53965e9665956b966e9871ad79af7bb27eb79abbc0bdc7bcc8bbc86bc808c806c706c607c107b40a9f0e8e1182147f177c3071346d35693555394739343e29431746124c0b5405",
+"study": [
+"Politics",
+"Media & design"
+],
+"focus": [
+"Investor relations"
+]
 },
 {
 "name": "Justin Smolar",
@@ -2101,15 +2510,18 @@
 "Investor Relations"
 ],
 "level": 7,
-"focus": [
-"Investor relations"
-],
 "school": [
 "Concordia"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Justin-Smolar.jpg",
 "face": 107,
-"outline": "5103720379097c0c811681298435823c7e4a7c517d55845d8c63ae6fb675b877ba7ebd88c3a0c5a8c8afc8c5c8c7c6c87dc80ac808c70ac30dad1294128c157518701a6e1d6b24682a683663435f475b4a584a55474e454741354428441a460e4a094e05"
+"outline": "5103720379097c0c811681298435823c7e4a7c517d55845d8c63ae6fb675b877ba7ebd88c3a0c5a8c8afc8c5c8c7c6c87dc80ac808c70ac30dad1294128c157518701a6e1d6b24682a683663435f475b4a584a55474e454741354428441a460e4a094e05",
+"study": [
+"Business"
+],
+"focus": [
+"Investor relations"
+]
 },
 {
 "name": "Michael Small",
@@ -2118,15 +2530,19 @@
 "Investor Relations"
 ],
 "level": 7,
-"focus": [
-"Investor relations"
-],
 "school": [
 "Concordia"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/12/Michael-Small-768x768.jpg",
 "face": 172,
-"outline": "58064f0c4c124a204a29463349425157505c4b6244683c6d197c167f0ba305c405c607c7c1c7c2c5c2c0c0acc0a3bd94bb84b980b67da8758c678763815a8055834b87428b358a32862a861d8312810e7c09740471036103"
+"outline": "58064f0c4c124a204a29463349425157505c4b6244683c6d197c167f0ba305c405c607c7c1c7c2c5c2c0c0acc0a3bd94bb84b980b67da8758c678763815a8055834b87428b358a32862a861d8312810e7c09740471036103",
+"study": [
+"Politics",
+"Marketing"
+],
+"focus": [
+"Investor relations"
+]
 },
 {
 "name": "Seth Roteman",
@@ -2135,15 +2551,18 @@
 "Investor Relations"
 ],
 "level": 7,
-"focus": [
-"Investor relations"
-],
 "school": [
 "Lynn"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Seth-Roteman.jpg",
 "face": 108,
-"outline": "57055d056c0671097d13801d802a7f307f487c527d577f59875f9765b26fb572b97abd84c8a4c8c5c7c870c807c805c704c504bf06ba09a40b8f1374176f1a6c3763445c465a47574654444e414a40463f3b3f2b3e253f1c4212480c4b0a"
+"outline": "57055d056c0671097d13801d802a7f307f487c527d577f59875f9765b26fb572b97abd84c8a4c8c5c7c870c807c805c704c504bf06ba09a40b8f1374176f1a6c3763445c465a47574654444e414a40463f3b3f2b3e253f1c4212480c4b0a",
+"study": [
+"Business"
+],
+"focus": [
+"Investor relations"
+]
 },
 {
 "name": "Sunny Aidasani",
@@ -2152,16 +2571,20 @@
 "Investor Relations"
 ],
 "level": 7,
-"focus": [
-"Investor relations"
-],
 "school": [
 "Brandeis",
 "MIT"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Sunny-Aidasani.jpg",
 "face": 109,
-"outline": "56036f037a087c0a7f0d84198520852d8736873a8640864a84568459865c9162c274c777c87ac8c5c7c7c5c872c803c801c700c500890186067b08780d75256d3a653d623d5f3b513b463d303d1f3f1342104a085104"
+"outline": "56036f037a087c0a7f0d84198520852d8736873a8640864a84568459865c9162c274c777c87ac8c5c7c7c5c872c803c801c700c500890186067b08780d75256d3a653d623d5f3b513b463d303d1f3f1342104a085104",
+"study": [
+"Real estate",
+"Finance"
+],
+"focus": [
+"Investor relations"
+]
 },
 {
 "name": "Vito Ciraco",
@@ -2171,17 +2594,21 @@
 "Opportunity REIT"
 ],
 "level": 7,
-"focus": [
-"Investor relations",
-"REIT"
-],
 "school": [
 "U of Toronto",
 "Windsor"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/10/vito-4-new-768x768.png",
 "face": 110,
-"outline": "5d066c0671077b0e8216841d8632863c8545824c81547c5b7c5f7f629a6ea474a978ad7caf83b08fb294b6a5b8aebcc2bfc7bec8bdc865c803c801c703c004b704a7069408870a7f0e7a14754161445e4a584c544b50494946454435482948194d115809"
+"outline": "5d066c0671077b0e8216841d8632863c8545824c81547c5b7c5f7f629a6ea474a978ad7caf83b08fb294b6a5b8aebcc2bfc7bec8bdc865c803c801c703c004b704a7069408870a7f0e7a14754161445e4a584c544b50494946454435482948194d115809",
+"study": [
+"Economics",
+"Law"
+],
+"focus": [
+"Investor relations",
+"REIT"
+]
 },
 {
 "name": "Davina Josepovici",
@@ -2190,15 +2617,19 @@
 "Investor Relations"
 ],
 "level": 6,
-"focus": [
-"Institutional"
-],
 "school": [
 "McGill"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Davina-Josepovici-e1773170365275.jpg",
 "face": 111,
-"outline": "550570057a0c811387218b308c608d6c906f9e77a880b68bbc94bda5bdb7bebdbec7bcc877c80fc80dc710c014b018a91aa11d8a1e83217d247a287637723b6e3c663c2f411d44154a0d4e09"
+"outline": "550570057a0c811387218b308c608d6c906f9e77a880b68bbc94bda5bdb7bebdbec7bcc877c80fc80dc710c014b018a91aa11d8a1e83217d247a287637723b6e3c663c2f411d44154a0d4e09",
+"study": [
+"Marketing",
+"Business"
+],
+"focus": [
+"Institutional"
+]
 },
 {
 "name": "Rebecca Lena",
@@ -2207,15 +2638,18 @@
 "Investor Relations"
 ],
 "level": 6,
-"focus": [
-"Institutional"
-],
 "school": [
 "U of Toronto"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Rebecca-Lena.jpg",
 "face": 112,
-"outline": "59076a076f087810811d8c308f398f498c608c64926a976eac74af77b283b58bb594b79db7a6bab0b9c0bbc7bac874c812c810c80fc610b612a812951587157d187a27752e71336c346834603255324133393f1f46154f0c"
+"outline": "59076a076f087810811d8c308f398f498c608c64926a976eac74af77b283b58bb594b79db7a6bab0b9c0bbc7bac874c812c810c80fc610b612a812951587157d187a27752e71336c346834603255324133393f1f46154f0c",
+"study": [
+"Science"
+],
+"focus": [
+"Institutional"
+]
 },
 {
 "name": "Jacob Doyle",
@@ -2224,15 +2658,18 @@
 "Investor Relations"
 ],
 "level": 3,
-"focus": [
-"Business dev."
-],
 "school": [
 "Lakehead"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Jacob-Doyle.jpg",
 "face": 113,
-"outline": "560369036d04720578097b0c7e0f81148219822c843681437d4b7b597c5d826385678b6bae79b57ebb84bf8ec2a1c3c6c2c86cc806c804c803c606b409a6128b1a7d1d7a2c75456d49694a654a6044543d383e323e1b4011450b4a075104"
+"outline": "560369036d04720578097b0c7e0f81148219822c843681437d4b7b597c5d826385678b6bae79b57ebb84bf8ec2a1c3c6c2c86cc806c804c803c606b409a6128b1a7d1d7a2c75456d49694a654a6044543d383e323e1b4011450b4a075104",
+"study": [
+"Marketing"
+],
+"focus": [
+"Business dev."
+]
 },
 {
 "name": "Joanna Lam",
@@ -2241,15 +2678,18 @@
 "Investor Relations"
 ],
 "level": 3,
-"focus": [
-"Business dev."
-],
 "school": [
 "Illinois State"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/M3_4413-Joanna-lam-Crop-BusinessPortraits.ca_-768x768.jpg",
 "face": 114,
-"outline": "560364037006770b7e168221842a853685478857896d8c709e77a17aa47dab96b0aab6c0bac7b9c8b8c879c819c817c719c019941c7d207822762d72366f396e3b6c3c633a4e3a393f2343164b0c5305"
+"outline": "560364037006770b7e168221842a853685478857896d8c709e77a17aa47dab96b0aab6c0bac7b9c8b8c879c819c817c719c019941c7d207822762d72366f396e3b6c3c633a4e3a393f2343164b0c5305",
+"study": [
+"Economics"
+],
+"focus": [
+"Business dev."
+]
 },
 {
 "name": "Nathan Birnbaum",
@@ -2258,15 +2698,19 @@
 "Investor Relations"
 ],
 "level": 3,
-"focus": [
-"Business dev."
-],
 "school": [
 "UBC"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Nathan-Birnbaum1.jpg",
 "face": 115,
-"outline": "56036f0376077b0c811b8333813e80427b46794a7855795a7a5c805f85658b6aa677ae79b57db882ba8fbca6bcc7bac873c813c811c810c615a8169d1b871e7e227a2976436d4c664e634e5c4954464940413f333f204214480c4c08"
+"outline": "56036f0376077b0c811b8333813e80427b46794a7855795a7a5c805f85658b6aa677ae79b57db882ba8fbca6bcc7bac873c813c811c810c615a8169d1b871e7e227a2976436d4c664e634e5c4954464940413f333f204214480c4c08",
+"study": [
+"Economics",
+"Politics"
+],
+"focus": [
+"Business dev."
+]
 },
 {
 "name": "Cole Fingold",
@@ -2275,15 +2719,18 @@
 "Investor Relations"
 ],
 "level": 3,
-"focus": [
-"Investor relations"
-],
 "school": [
 "Western"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Cole-Fingold-768x768.jpg",
 "face": 116,
-"outline": "5d0377037c07830e87138a1a8a278c2f8a408349834c84508a5692609462b16cb771bc76be7ebe8bbca0b8b4b2c0b2c7b0c863c807c805c804c610a81a94237a2773316e4e665262535e4c534947483946314729471e491949104b0d5706"
+"outline": "5d0377037c07830e87138a1a8a278c2f8a408349834c84508a5692609462b16cb771bc76be7ebe8bbca0b8b4b2c0b2c7b0c863c807c805c804c610a81a94237a2773316e4e665262535e4c534947483946314729471e491949104b0d5706",
+"study": [
+"Business"
+],
+"focus": [
+"Investor relations"
+]
 },
 {
 "name": "Tiffany Cirillo",
@@ -2292,15 +2739,18 @@
 "Investor Relations"
 ],
 "level": 3,
-"focus": [
-"Investor relations"
-],
 "school": [
 "Dalhousie"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/M3_2655-Tiffany-Cirillo-Crop-BusinessPortraits.ca_-768x768.jpg",
 "face": 117,
-"outline": "5b0366046e077a12821c882a89378e468e539160916d9375977ca281a786b098b9aec4bec6c5c5c7c3c875c80ec80cc70fbe0f98118b157e177b1a7929752b732b5f2c552e4d2e45303b3331342635213d12450b4a075005"
+"outline": "5b0366046e077a12821c882a89378e468e539160916d9375977ca281a786b098b9aec4bec6c5c5c7c3c875c80ec80cc70fbe0f98118b157e177b1a7929752b732b5f2c552e4d2e45303b3331342635213d12450b4a075005",
+"study": [
+"Science"
+],
+"focus": [
+"Investor relations"
+]
 },
 {
 "name": "Paul Heydweiller",
@@ -2309,16 +2759,20 @@
 "Equity Partners"
 ],
 "level": 8,
-"focus": [
-"Equity"
-],
 "school": [
 "Cornell",
 "Notre Dame"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Paul-Heydweiller.jpg",
 "face": 118,
-"outline": "5503710376067c0c8112841785298830853e8346804a805281568e63aa6fbd7bc180c490c6a5c6c5c5c874c80ac808c807c60ab10e9d118d177c1c7723752f6e47664d614e5d495644484239421d44144b0a"
+"outline": "5503710376067c0c8112841785298830853e8346804a805281568e63aa6fbd7bc180c490c6a5c6c5c5c874c80ac808c807c60ab10e9d118d177c1c7723752f6e47664d614e5d495644484239421d44144b0a",
+"study": [
+"Business",
+"Real estate"
+],
+"focus": [
+"Equity"
+]
 },
 {
 "name": "Josh Robins",
@@ -2327,17 +2781,21 @@
 "Equity Partners"
 ],
 "level": 6,
-"focus": [
-"Equity",
-"Capital markets"
-],
 "school": [
 "Western",
 "York"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Josh-Robins.jpg",
 "face": 119,
-"outline": "55036b036e0478087b0b801083158318832f843580457f507d5a7e5d8767ac75af78b37cb480b78cb794baa8bac0bcc7bac86bc80bc809c709c60ea0128e1583187b1c772672446948654a634a5e455741413e353f2f3f19421049094b07"
+"outline": "55036b036e0478087b0b801083158318832f843580457f507d5a7e5d8767ac75af78b37cb480b78cb794baa8bac0bcc7bac86bc80bc809c709c60ea0128e1583187b1c772672446948654a634a5e455741413e353f2f3f19421049094b07",
+"study": [
+"Politics",
+"Business"
+],
+"focus": [
+"Equity",
+"Capital markets"
+]
 },
 {
 "name": "Ryan Goren",
@@ -2346,15 +2804,19 @@
 "Equity Partners"
 ],
 "level": 4,
-"focus": [
-"Equity"
-],
 "school": [
 "Western"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Ryan-Goren.jpg",
 "face": 120,
-"outline": "59036e047a097e0d821783298633833e82427e477c4f7b557c59836088649367aa6db373b679ba95bcc5bbc86cc80dc80bc70ac50aaf0c9c1186167519721d7134683967436448614b5c4c584c51484843424036422a421b44134a0b5006"
+"outline": "59036e047a097e0d821783298633833e82427e477c4f7b557c59836088649367aa6db373b679ba95bcc5bbc86cc80dc80bc70ac50aaf0c9c1186167519721d7134683967436448614b5c4c584c51484843424036422a421b44134a0b5006",
+"study": [
+"Business",
+"Science"
+],
+"focus": [
+"Equity"
+]
 },
 {
 "name": "Meagan Liu",
@@ -2363,15 +2825,18 @@
 "Equity Partners"
 ],
 "level": 2,
-"focus": [
-"Equity"
-],
 "school": [
 "Queen’s"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/10/Meagan-Liu-768x768.jpg",
 "face": 121,
-"outline": "5b0361036d047205790a7d0e84178a2790389255945d976c98709a72ac79af7cb27fb486b8a6b9bcbbc5bac870c813c811c713c0179c1c7f1e7c2477276b3358344f353d3c254214480c5405"
+"outline": "5b0361036d047205790a7d0e84178a2790389255945d976c98709a72ac79af7cb27fb486b8a6b9bcbbc5bac870c813c811c713c0179c1c7f1e7c2477276b3358344f353d3c254214480c5405",
+"study": [
+"Business"
+],
+"focus": [
+"Equity"
+]
 },
 {
 "name": "Robin McLernon",
@@ -2380,17 +2845,20 @@
 "Project Advisory"
 ],
 "level": 7,
-"focus": [
-"Projects",
-"Public sector"
-],
 "school": [
 "Queen’s",
 "Edinburgh"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Robin-McLernon.jpg",
 "face": 122,
-"outline": "5a04690475077b0c851989248d308e5d95679972aa79ae7db28db49ab5a6b5c0b7c7b6c86fc814c812c811c613bb13a0158d18801a7e1d7b30743371346d345b355239413b3c3c303f2143174b0d4f09"
+"outline": "5a04690475077b0c851989248d308e5d95679972aa79ae7db28db49ab5a6b5c0b7c7b6c86fc814c812c811c613bb13a0158d18801a7e1d7b30743371346d345b355239413b3c3c303f2143174b0d4f09",
+"study": [
+"Science"
+],
+"focus": [
+"Projects",
+"Public sector"
+]
 },
 {
 "name": "Michael Zegarelli",
@@ -2399,16 +2867,19 @@
 "Project Advisory"
 ],
 "level": 5,
-"focus": [
-"Projects",
-"Quebec"
-],
 "school": [
 "Concordia"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/09/Michael-Zegarelli-2-1-768x768.jpg",
 "face": 123,
-"outline": "75047d048306890b9517991c99429846925f886c88798a7c8f81a48ea994ac9dafa8b6c6b5c8b3c858c813c811c710c519961c8f1f8c25862c8440784a74506e536a5a675e605f5c5e565948563f573b5b355a2c5a225b19640e6e07"
+"outline": "75047d048306890b9517991c99429846925f886c88798a7c8f81a48ea994ac9dafa8b6c6b5c8b3c858c813c811c710c519961c8f1f8c25862c8440784a74506e536a5a675e605f5c5e565948563f573b5b355a2c5a225b19640e6e07",
+"study": [
+"Engineering"
+],
+"focus": [
+"Projects",
+"Quebec"
+]
 },
 {
 "name": "Hassan Khan",
@@ -2417,16 +2888,19 @@
 "Project Advisory"
 ],
 "level": 4,
-"focus": [
-"Projects"
-],
 "school": [
 "U of Toronto",
 "AIU"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Hassan-Khan.jpg",
 "face": 124,
-"outline": "58036f03720478067d0a851288158b1e8b2a8a308a52885d886089628c64a56ea972ae79b28ab7a3b8adbbbabbc5bbc7b9c869c80dc80bc70ac50aa50c990d860f7b137618711d6e3b633e60435a4655475145444240402f4020411845114a0c4f08"
+"outline": "58036f03720478067d0a851288158b1e8b2a8a308a52885d886089628c64a56ea972ae79b28ab7a3b8adbbbabbc5bbc7b9c869c80dc80bc70ac50aa50c990d860f7b137618711d6e3b633e60435a4655475145444240402f4020411845114a0c4f08",
+"study": [
+"Architecture"
+],
+"focus": [
+"Projects"
+]
 },
 {
 "name": "Brendan Keefe",
@@ -2435,17 +2909,21 @@
 "Opportunity REIT"
 ],
 "level": 5,
-"focus": [
-"REIT",
-"Asset mgmt"
-],
 "school": [
 "U of Toronto",
 "McGill"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/05/Screenshot-2026-10-09-160310.png",
 "face": 125,
-"outline": "4d046104760f7a137d167d1e81238228822f7f3c7e407947784c79537c59815f8866946dac7eb082b489b89ebab4b9c7b7c87bc81ac818c71bc31eaf239b29892f814373486e4b6b4a6645623f5a3b4f3a303723381e3a1b4213450b4808"
+"outline": "4d046104760f7a137d167d1e81238228822f7f3c7e407947784c79537c59815f8866946dac7eb082b489b89ebab4b9c7b7c87bc81ac818c71bc31eaf239b29892f814373486e4b6b4a6645623f5a3b4f3a303723381e3a1b4213450b4808",
+"study": [
+"Business",
+"Engineering"
+],
+"focus": [
+"REIT",
+"Asset mgmt"
+]
 },
 {
 "name": "Saachi Punjabi",
@@ -2454,16 +2932,19 @@
 "Opportunity REIT"
 ],
 "level": 3,
-"focus": [
-"REIT",
-"Asset mgmt"
-],
 "school": [
 "Laurier"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Saachi-Punjabi.jpg",
 "face": 126,
-"outline": "5e036f0377067d0c871a8a238c2c8f418f62936b93719674aa7caf81b085b3a3b3b8b6c5b5c7b3c86bc816c814c813c614ad18881c842e7b3178336c385c395739403c2e402045144c0d5506"
+"outline": "5e036f0377067d0c871a8a238c2c8f418f62936b93719674aa7caf81b085b3a3b3b8b6c5b5c7b3c86bc816c814c813c614ad18881c842e7b3178336c385c395739403c2e402045144c0d5506",
+"study": [
+"Finance"
+],
+"focus": [
+"REIT",
+"Asset mgmt"
+]
 },
 {
 "name": "Jessica Wong",
@@ -2472,15 +2953,18 @@
 "Marketing"
 ],
 "level": 5,
-"focus": [
-"Marketing"
-],
 "school": [
 "Laurier"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Jessica-Wong.jpg",
 "face": 127,
-"outline": "5c05610573067c0d8112851988248f4c90579360946a966da672b079b37cb485b590b5b0b7c3b6c7b4c86fc817c815c814c619ab198d1b7d1e7a20782e71316c355e3a4f3a433e2b402445164a1051095707"
+"outline": "5c05610573067c0d8112851988248f4c90579360946a966da672b079b37cb485b590b5b0b7c3b6c7b4c86fc817c815c814c619ab198d1b7d1e7a20782e71316c355e3a4f3a433e2b402445164a1051095707",
+"study": [
+"Marketing"
+],
+"focus": [
+"Marketing"
+]
 },
 {
 "name": "Ainsley Sedore",
@@ -2489,15 +2973,18 @@
 "Marketing"
 ],
 "level": 1,
-"focus": [
-"Digital marketing"
-],
 "school": [
 "Sheridan"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/10/Ainsley-Sedore-768x768.jpg",
 "face": 128,
-"outline": "5b0462046b05770880108a1d9028923c954899599c6da071a874ac78b585b993b9a3baa9b6c6b5c865c80ac808c807c6129e1a84207c247829752c6e336b35683462355a385338463a3e3c2e421d4a12520a"
+"outline": "5b0462046b05770880108a1d9028923c954899599c6da071a874ac78b585b993b9a3baa9b6c6b5c865c80ac808c807c6129e1a84207c247829752c6e336b35683462355a385338463a3e3c2e421d4a12520a",
+"study": [
+"Media & design"
+],
+"focus": [
+"Digital marketing"
+]
 },
 {
 "name": "Christel Le",
@@ -2506,15 +2993,18 @@
 "Marketing"
 ],
 "level": 1,
-"focus": [
-"Digital marketing"
-],
 "school": [
 "Laurier"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Christel-Le.jpg",
 "face": 129,
-"outline": "510364036904700a791380248535863e864f825e8267866f897299759c78a27eab97b4b0bcc3bcc7b9c880c81cc81ac71bc218b616a8168a18791c741f712a6d2c6b2d682a5f2b553246362c39223d15430d4907"
+"outline": "510364036904700a791380248535863e864f825e8267866f897299759c78a27eab97b4b0bcc3bcc7b9c880c81cc81ac71bc218b616a8168a18791c741f712a6d2c6b2d682a5f2b553246362c39223d15430d4907",
+"study": [
+"Marketing"
+],
+"focus": [
+"Digital marketing"
+]
 },
 {
 "name": "Karina Dougall",
@@ -2523,15 +3013,18 @@
 "Marketing"
 ],
 "level": 1,
-"focus": [
-"Digital marketing"
-],
 "school": [
 "Wisconsin–Stout"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/M3_3846-Karina-Dougall-Crop-BusinessPortraits.ca_-768x768.jpg",
 "face": 130,
-"outline": "53036a036f0472077a0f81178625873088398c3e8f548f669873a278a47aa77da98aaf9bb3a9bac0bbc6bac8b8c878c81dc81bc715b3119d117b15761972206f2d6a2f682f52352d3d18411149094e05"
+"outline": "53036a036f0472077a0f81178625873088398c3e8f548f669873a278a47aa77da98aaf9bb3a9bac0bbc6bac8b8c878c81dc81bc715b3119d117b15761972206f2d6a2f682f52352d3d18411149094e05",
+"study": [
+"Media & design"
+],
+"focus": [
+"Digital marketing"
+]
 },
 {
 "name": "Kate Grondin",
@@ -2540,15 +3033,18 @@
 "Marketing"
 ],
 "level": 1,
-"focus": [
-"Brand"
-],
 "school": [
 "Dalhousie"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Kate-Grondin-edited.jpg",
 "face": 131,
-"outline": "63036c036f0474067d0f83178b308e428e4991579165927094739675ab7db082b487b68ab795bca8c4c4c4c7c1c86fc811c80fc70ec50fbb0f9110851382177e1c7a28742f6d3069304f3244323a352a3c194310480b4d075504"
+"outline": "63036c036f0474067d0f83178b308e428e4991579165927094739675ab7db082b487b68ab795bca8c4c4c4c7c1c86fc811c80fc70ec50fbb0f9110851382177e1c7a28742f6d3069304f3244323a352a3c194310480b4d075504",
+"study": [
+"Business"
+],
+"focus": [
+"Brand"
+]
 },
 {
 "name": "Maria Gianfriddo",
@@ -2557,15 +3053,18 @@
 "Marketing"
 ],
 "level": 1,
-"focus": [
-"Digital marketing"
-],
 "school": [
 "Guelph"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Maria-Gianfriddo.jpg",
 "face": 132,
-"outline": "58046c0473057d0c86158f25912d9336934c964f9e58a361a371a573b179b37cb483b6a2b4b5b4c0b6c7b4c86cc813c811c711c612c114a31b7f1c7b20772774346f366d37693563345936503d473d423a3b3a333d26411948104f09"
+"outline": "58046c0473057d0c86158f25912d9336934c964f9e58a361a371a573b179b37cb483b6a2b4b5b4c0b6c7b4c86cc813c811c711c612c114a31b7f1c7b20772774346f366d37693563345936503d473d423a3b3a333d26411948104f09",
+"study": [
+"Marketing"
+],
+"focus": [
+"Digital marketing"
+]
 },
 {
 "name": "Sierra Campbell",
@@ -2574,15 +3073,18 @@
 "Marketing"
 ],
 "level": 1,
-"focus": [
-"Digital marketing"
-],
 "school": [
 "Western"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/10/Sierra-Campbell-768x768.jpeg",
 "face": 133,
-"outline": "5003600369056d06770e7910842887378757865d866a876e8a719876a179a47ca67eb08fc0b4c4c2c7c6c7c8c5c86bc803c801c700c5009e088f157d147b0b7a0a790a7718721d6e23682561254f26492542253d2d333025341b39133e0e4707"
+"outline": "5003600369056d06770e7910842887378757865d866a876e8a719876a179a47ca67eb08fc0b4c4c2c7c6c7c8c5c86bc803c801c700c5009e088f157d147b0b7a0a790a7718721d6e23682561254f26492542253d2d333025341b39133e0e4707",
+"study": [
+"Media & design"
+],
+"focus": [
+"Digital marketing"
+]
 },
 {
 "name": "Anitha Jesudasan",
@@ -2591,15 +3093,18 @@
 "Loan Asset Mgmt"
 ],
 "level": 8,
-"focus": [
-"Asset mgmt"
-],
 "school": [
 "York"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Anitha-Jesudasan.jpg",
 "face": 134,
-"outline": "5203710379087f1186268a3b8a578766876f8a72a57bab80ae83b49cb5a6b4bdb5c2b9c7b7c868c803c801c700c500b401b20eb211af159719881c80227a38753a733b70375c373e3b2740174410480a4f05"
+"outline": "5203710379087f1186268a3b8a578766876f8a72a57bab80ae83b49cb5a6b4bdb5c2b9c7b7c868c803c801c700c500b401b20eb211af159719881c80227a38753a733b70375c373e3b2740174410480a4f05",
+"study": [
+"Finance"
+],
+"focus": [
+"Asset mgmt"
+]
 },
 {
 "name": "Todd Reid",
@@ -2608,16 +3113,19 @@
 "Loan Asset Mgmt"
 ],
 "level": 8,
-"focus": [
-"Operations",
-"Technology"
-],
 "school": [
 "Bishop’s"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/04/Todd-Reid.jpg",
 "face": 135,
-"outline": "4c03650369046d057309780e80198035813b7e47784c7551755a765d886ca575b47bbb82bf8cc5a4c8adc8c5c7c7c5c88cc815c813c812c611bf12871382177e1c7a3d6f406c4562455a414c3a44383a3a2c3a183c103f0d4507"
+"outline": "4c03650369046d057309780e80198035813b7e47784c7551755a765d886ca575b47bbb82bf8cc5a4c8adc8c5c7c7c5c88cc815c813c812c611bf12871382177e1c7a3d6f406c4562455a414c3a44383a3a2c3a183c103f0d4507",
+"study": [
+"Finance"
+],
+"focus": [
+"Operations",
+"Technology"
+]
 },
 {
 "name": "Brook Sullivan",
@@ -2626,17 +3134,20 @@
 "Loan Asset Mgmt"
 ],
 "level": 7,
-"focus": [
-"Operations",
-"U.S. markets"
-],
 "school": [
 "St. Thomas (MN)",
 "U of Minnesota"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Brook-Sullivan-500x500-1.jpg",
 "face": 136,
-"outline": "49085a086109660c6d127217772178327a3b7943745174547a5a80639f76b287ba8fbe99c0aec0c0c2c7c0c883c811c80fc80ec610b112a7178c1c791f7623722c6d3b683e643e623b593a53354b3446333d3435342036193c12400c"
+"outline": "49085a086109660c6d127217772178327a3b7943745174547a5a80639f76b287ba8fbe99c0aec0c0c2c7c0c883c811c80fc80ec610b112a7178c1c791f7623722c6d3b683e643e623b593a53354b3446333d3435342036193c12400c",
+"study": [
+"Arts"
+],
+"focus": [
+"Operations",
+"U.S. markets"
+]
 },
 {
 "name": "Suzette Persad",
@@ -2645,16 +3156,19 @@
 "Loan Asset Mgmt"
 ],
 "level": 5,
-"focus": [
-"Asset mgmt"
-],
 "school": [
 "Sheridan",
 "West Indies"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Suzette-Persad.jpg",
 "face": 137,
-"outline": "54036e0372047b07800b8a188f2590369550945c935f9066916a926ca670b475b97abc84bc8ebd94bdc1bec6bec7bcc867c803c801c700c500ba03b606ad1188167d1c772274396f3d6d3d6b3764355d3657363a392a3b2242114a094f05"
+"outline": "54036e0372047b07800b8a188f2590369550945c935f9066916a926ca670b475b97abc84bc8ebd94bdc1bec6bec7bcc867c803c801c700c500ba03b606ad1188167d1c772274396f3d6d3d6b3764355d3657363a392a3b2242114a094f05",
+"study": [
+"Education"
+],
+"focus": [
+"Asset mgmt"
+]
 },
 {
 "name": "Michael Brookmon",
@@ -2663,15 +3177,18 @@
 "Loan Asset Mgmt"
 ],
 "level": 4,
-"focus": [
-"Asset mgmt"
-],
 "school": [
 "Appalachian State"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Michael-Brookmon.jpg",
 "face": 138,
-"outline": "5203700373047906810d8410881a8938883c864383467f497d4d7d537e5786618d68b178b87ebe86c191c39cc3a3c5afc5b6c8c4c7c7c5c881c810c80ec714b4198a1a841c811f7e2679456b4a664d634d5a423f3f393f314221431845104d07"
+"outline": "5203700373047906810d8410881a8938883c864383467f497d4d7d537e5786618d68b178b87ebe86c191c39cc3a3c5afc5b6c8c4c7c7c5c881c810c80ec714b4198a1a841c811f7e2679456b4a664d634d5a423f3f393f314221431845104d07",
+"study": [
+"Business"
+],
+"focus": [
+"Asset mgmt"
+]
 },
 {
 "name": "Chloe Hua",
@@ -2680,16 +3197,20 @@
 "Loan Asset Mgmt"
 ],
 "level": 3,
-"focus": [
-"Asset mgmt"
-],
 "school": [
 "Queen’s",
 "Guelph"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Chloe-Hua.jpg",
 "face": 139,
-"outline": "53035c0365056f0977117f1c8328895090629567ae6db16fb372b399b49fb5b7b6c3b8c7b6c875c819c817c719c31ab71aa41c951c871d811d73216e246c3a6a3e663f5c3c4f393f39373831391f3b17411045094b04"
+"outline": "53035c0365056f0977117f1c8328895090629567ae6db16fb372b399b49fb5b7b6c3b8c7b6c875c819c817c719c31ab71aa41c951c871d811d73216e246c3a6a3e663f5c3c4f393f39373831391f3b17411045094b04",
+"study": [
+"Economics",
+"Finance"
+],
+"focus": [
+"Asset mgmt"
+]
 },
 {
 "name": "Jasman Deol",
@@ -2698,16 +3219,20 @@
 "Loan Asset Mgmt"
 ],
 "level": 3,
-"focus": [
-"Asset mgmt"
-],
 "school": [
 "McMaster",
 "Oregon State"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Jasman-Deol.jpg",
 "face": 140,
-"outline": "590375037d0582068608880b8c118e1f8d3d8b46844e835282578a629169b478b87cbd83bf97bab2b8bab5c1b5c6b4c866c803c801c800c60bad15901e7d227725762a7533714a6c4e684f634a58474f4743453845304328431a441548105306"
+"outline": "590375037d0582068608880b8c118e1f8d3d8b46844e835282578a629169b478b87cbd83bf97bab2b8bab5c1b5c6b4c866c803c801c800c60bad15901e7d227725762a7533714a6c4e684f634a58474f4743453845304328431a441548105306",
+"study": [
+"Finance",
+"Computer science"
+],
+"focus": [
+"Asset mgmt"
+]
 },
 {
 "name": "Negar Matin",
@@ -2716,15 +3241,19 @@
 "Loan Asset Mgmt"
 ],
 "level": 3,
-"focus": [
-"Asset mgmt"
-],
 "school": [
 "McGill"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Negar-Matin.jpg",
 "face": 141,
-"outline": "570372037905820d901e9224942c9c399e419f4fa354a55cab63ab66a96caa73ac75b47db783bb91bea0bec5bdc867c809c807c806c6159b1e871e80207d247a24781f721f6b226929672c642c5e2a552b4b362845114d09"
+"outline": "570372037905820d901e9224942c9c399e419f4fa354a55cab63ab66a96caa73ac75b47db783bb91bea0bec5bdc867c809c807c806c6159b1e871e80207d247a24781f721f6b226929672c642c5e2a552b4b362845114d09",
+"study": [
+"Science",
+"Math"
+],
+"focus": [
+"Asset mgmt"
+]
 },
 {
 "name": "Shivi Shrivastava",
@@ -2733,16 +3262,19 @@
 "Loan Asset Mgmt"
 ],
 "level": 3,
-"focus": [
-"Asset mgmt"
-],
 "school": [
 "George Brown",
 "Delhi"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Shivi-Shrivastava.jpg",
 "face": 142,
-"outline": "5e036f0373047a0b841b8624843f81517d5a77627769796b7e6f9a799f7ca382a487a4b1a6baa7c3a9c7a7c84dc802c800c602c002ac08890f7f117d1d793a6f3d6c465f475c465a40513b453a383a273b233d1c4a0a4d075505"
+"outline": "5e036f0373047a0b841b8624843f81517d5a77627769796b7e6f9a799f7ca382a487a4b1a6baa7c3a9c7a7c84dc802c800c602c002ac08890f7f117d1d793a6f3d6c465f475c465a40513b453a383a273b233d1c4a0a4d075505",
+"study": [
+"Business"
+],
+"focus": [
+"Asset mgmt"
+]
 },
 {
 "name": "Taylor Palaroan",
@@ -2751,15 +3283,18 @@
 "Loan Asset Mgmt"
 ],
 "level": 3,
-"focus": [
-"Asset mgmt"
-],
 "school": [
 "TMU"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Taylor-Palaroan.jpg",
 "face": 143,
-"outline": "550370037a0a81118b248e2d8f33933f964c9d5fa468a370a472aa79ae7eb392b6aab6b3b9c5b8c7b7c869c807c805c705c606c107b909b0099f0b920d88117b14762070236d256a26622d5a2f543346353e39333c273f1d44144a0c5006"
+"outline": "550370037a0a81118b248e2d8f33933f964c9d5fa468a370a472aa79ae7eb392b6aab6b3b9c5b8c7b7c869c807c805c705c606c107b909b0099f0b920d88117b14762070236d256a26622d5a2f543346353e39333c273f1d44144a0c5006",
+"study": [
+"Real estate"
+],
+"focus": [
+"Asset mgmt"
+]
 },
 {
 "name": "Wendy Romanko",
@@ -2768,15 +3303,18 @@
 "Loan Asset Mgmt"
 ],
 "level": 3,
-"focus": [
-"Asset mgmt"
-],
 "school": [
 "Unknown"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/M3_4052-Wendy-Romanko-Crop-BusinessPortraits.ca_-768x768.jpg",
 "face": 144,
-"outline": "56036e03710475057b0a800f86168d279134974699519b569c61a36ba66eb474ba7abd83c5a2c8a6c8c5c7c880c812c810c713c215b41485157c17791c74236f2a6d2d6a2e672f5835423a2940164311480b4f06"
+"outline": "56036e03710475057b0a800f86168d279134974699519b569c61a36ba66eb474ba7abd83c5a2c8a6c8c5c7c880c812c810c713c215b41485157c17791c74236f2a6d2d6a2e672f5835423a2940164311480b4f06",
+"study": [
+"Unknown"
+],
+"focus": [
+"Asset mgmt"
+]
 },
 {
 "name": "Alvin Chan",
@@ -2785,15 +3323,19 @@
 "Loan Asset Mgmt"
 ],
 "level": 2,
-"focus": [
-"Asset mgmt"
-],
 "school": [
 "York"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Alvin-Chan.jpg",
 "face": 145,
-"outline": "550478047f0984118716881e872b874484517d5d7d617f638466996d9d71a176a37ca88ea8aea9b4a9c0abc7a9c861c809c807c706c5089e0d80107614721a6d386040584552464d4245403b411a46104e08"
+"outline": "550478047f0984118716881e872b874484517d5d7d617f638466996d9d71a176a37ca88ea8aea9b4a9c0abc7a9c861c809c807c706c5089e0d80107614721a6d386040584552464d4245403b411a46104e08",
+"study": [
+"Finance",
+"Marketing"
+],
+"focus": [
+"Asset mgmt"
+]
 },
 {
 "name": "Maya Rundic",
@@ -2802,15 +3344,18 @@
 "Loan Asset Mgmt"
 ],
 "level": 2,
-"focus": [
-"Asset mgmt"
-],
 "school": [
 "McGill"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Maya-Rundic.jpg",
 "face": 146,
-"outline": "66037003740478057d09830f8a18942b97369a449b5899619966a279a57db084b48cb6c6b5c8b3c855c80ac808c707c5128e14871883277b2b73376d3a683a613652383c3d2c45164a0f52085904"
+"outline": "66037003740478057d09830f8a18942b97369a449b5899619966a279a57db084b48cb6c6b5c8b3c855c80ac808c707c5128e14871883277b2b73376d3a683a613652383c3d2c45164a0f52085904",
+"study": [
+"Finance"
+],
+"focus": [
+"Asset mgmt"
+]
 },
 {
 "name": "Parth Sharma",
@@ -2819,15 +3364,18 @@
 "Loan Asset Mgmt"
 ],
 "level": 2,
-"focus": [
-"Asset mgmt"
-],
 "school": [
 "McGill"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Parth-Sharma.jpg",
 "face": 147,
-"outline": "6103730478057f0a850f8b158f1e90268f2e8b378a47874f8655835d7c667b6b7b6f7d717f739179977d9c81a085a38aa796acaeacb9b1c7b0c8afc869c811c80fc711c010ba11ae1196148c18811b7e23783071386f3f6a45634b5a4b5648524241422d41274416500a56075c07"
+"outline": "6103730478057f0a850f8b158f1e90268f2e8b378a47874f8655835d7c667b6b7b6f7d717f739179977d9c81a085a38aa796acaeacb9b1c7b0c8afc869c811c80fc711c010ba11ae1196148c18811b7e23783071386f3f6a45634b5a4b5648524241422d41274416500a56075c07",
+"study": [
+"Math"
+],
+"focus": [
+"Asset mgmt"
+]
 },
 {
 "name": "Mayur Sharma",
@@ -2836,15 +3384,18 @@
 "Loan Asset Mgmt"
 ],
 "level": 2,
-"focus": [
-"Tax"
-],
 "school": [
 "Unknown"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Mayur-Sharma.jpg",
 "face": 148,
-"outline": "5a0371037b05800a87138a1d8a2a8c358c3a8653815e81648467876a976fb37cb57eb881ba8ac0a5c4bcc4c6c3c8c1c870c809c807c706c506a8098a0c7f107a12783f674a5c4b56484d43434037402e421c46114c0a5106"
+"outline": "5a0371037b05800a87138a1d8a2a8c358c3a8653815e81648467876a976fb37cb57eb881ba8ac0a5c4bcc4c6c3c8c1c870c809c807c706c506a8098a0c7f107a12783f674a5c4b56484d43434037402e421c46114c0a5106",
+"study": [
+"Finance"
+],
+"focus": [
+"Tax"
+]
 },
 {
 "name": "Fahad Ashraf",
@@ -2853,15 +3404,18 @@
 "Loan Asset Mgmt"
 ],
 "level": 4,
-"focus": [
-"Technology"
-],
 "school": [
 "Punjab"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/M3_3763-Fahad-Ashraf-Crop-BusinessPortraits.ca_-768x768.jpg",
 "face": 149,
-"outline": "55036e037605800988128a198a2c8c3789438249814b8154835e85648a69946e9f76a779ab7daf85b39bb3b4b0c0b0c6afc85bc808c806c805c606c2189e1d98228e2984327c39794e7551745372556b53654b5b475146464335442d4223421844124a0b4e07"
+"outline": "55036e037605800988128a198a2c8c3789438249814b8154835e85648a69946e9f76a779ab7daf85b39bb3b4b0c0b0c6afc85bc808c806c805c606c2189e1d98228e2984327c39794e7551745372556b53654b5b475146464335442d4223421844124a0b4e07",
+"study": [
+"Computer science"
+],
+"focus": [
+"Technology"
+]
 },
 {
 "name": "Hamza Khan",
@@ -2870,15 +3424,18 @@
 "Loan Asset Mgmt"
 ],
 "level": 3,
-"focus": [
-"Technology"
-],
 "school": [
 "TMU"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/10/Hamza-Khan-768x768.jpg",
 "face": 150,
-"outline": "55036c0375077d0e8011831787378543854c82507c5e7c6b80708373ae84b288b48eb79bbdc2bdc7bac866c803c801c700c500af03a2068c08860b83147c386e3e694760485c475945523e4a3b3c3b373d2e3d1e3f1743104b08"
+"outline": "55036c0375077d0e8011831787378543854c82507c5e7c6b80708373ae84b288b48eb79bbdc2bdc7bac866c803c801c700c500af03a2068c08860b83147c386e3e694760485c475945523e4a3b3c3b373d2e3d1e3f1743104b08",
+"study": [
+"Computer science"
+],
+"focus": [
+"Technology"
+]
 },
 {
 "name": "Quinn Sondermeyer",
@@ -2887,15 +3444,18 @@
 "Loan Asset Mgmt"
 ],
 "level": 3,
-"focus": [
-"Technology"
-],
 "school": [
 "Carleton"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Quinn-Sondermeyer.jpg",
 "face": 151,
-"outline": "5603720375067b0c7d138118821c842582387f407e4c7b507a5e786078677b6a856d95719a749d77a582ae94b6abbbb3c3c5c2c7c0c882c819c818c719c214b4109f108d1280157a1b75356b37693c61425a4356434f3e323e21401c401343104b08"
+"outline": "5603720375067b0c7d138118821c842582387f407e4c7b507a5e786078677b6a856d95719a749d77a582ae94b6abbbb3c3c5c2c7c0c882c819c818c719c214b4109f108d1280157a1b75356b37693c61425a4356434f3e323e21401c401343104b08",
+"study": [
+"Computer science"
+],
+"focus": [
+"Technology"
+]
 },
 {
 "name": "Prema Jhurry",
@@ -2904,15 +3464,19 @@
 "Loan Asset Mgmt"
 ],
 "level": 3,
-"focus": [
-"Asset mgmt"
-],
 "school": [
 "UTech Mauritius"
 ],
 "photo": null,
 "face": null,
-"outline": null
+"outline": null,
+"study": [
+"Finance",
+"Business"
+],
+"focus": [
+"Asset mgmt"
+]
 },
 {
 "name": "Andy Quinn",
@@ -2921,15 +3485,18 @@
 "Loan Asset Mgmt"
 ],
 "level": 2,
-"focus": [
-"Asset mgmt"
-],
 "school": [
 "Queen’s"
 ],
 "photo": null,
 "face": null,
-"outline": null
+"outline": null,
+"study": [
+"Economics"
+],
+"focus": [
+"Asset mgmt"
+]
 },
 {
 "name": "Charlie Wade",
@@ -2938,15 +3505,18 @@
 "Loan Asset Mgmt"
 ],
 "level": 2,
-"focus": [
-"Asset mgmt"
-],
 "school": [
 "Dalhousie"
 ],
 "photo": null,
 "face": null,
-"outline": null
+"outline": null,
+"study": [
+"Finance"
+],
+"focus": [
+"Asset mgmt"
+]
 },
 {
 "name": "Ryan Tahbazian",
@@ -2955,15 +3525,18 @@
 "Loan Asset Mgmt"
 ],
 "level": 2,
-"focus": [
-"Asset mgmt"
-],
 "school": [
 "Western"
 ],
 "photo": null,
 "face": null,
-"outline": null
+"outline": null,
+"study": [
+"Politics"
+],
+"focus": [
+"Asset mgmt"
+]
 },
 {
 "name": "Hope Frew",
@@ -2972,15 +3545,19 @@
 "Loan Asset Mgmt"
 ],
 "level": 1,
-"focus": [
-"Asset mgmt"
-],
 "school": [
 "U of Toronto"
 ],
 "photo": null,
 "face": null,
-"outline": null
+"outline": null,
+"study": [
+"Finance",
+"Economics"
+],
+"focus": [
+"Asset mgmt"
+]
 },
 {
 "name": "Jessica Tsui",
@@ -2989,15 +3566,18 @@
 "Funding"
 ],
 "level": 4,
-"focus": [
-"Funding"
-],
 "school": [
 "York"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/11/Jessica-Tsui-1-768x768.jpg",
 "face": 152,
-"outline": "5603690371057b0c7e0f85189034954b985399609e6c9f75ad8fb2a2c0c4c1c7bec880c818c816c815c616b718a6188d1a7f1d792772296f29662e5e2f4b3342343b382f3e1f44144a0d5205"
+"outline": "5603690371057b0c7e0f85189034954b985399609e6c9f75ad8fb2a2c0c4c1c7bec880c818c816c815c616b718a6188d1a7f1d792772296f29662e5e2f4b3342343b382f3e1f44144a0d5205",
+"study": [
+"Arts"
+],
+"focus": [
+"Funding"
+]
 },
 {
 "name": "Karen Sazdoff",
@@ -3006,17 +3586,21 @@
 "Funding"
 ],
 "level": 4,
-"focus": [
-"Funding",
-"U.S. markets"
-],
 "school": [
 "Indiana",
 "Saint Louis"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Karen-Sazdoff-New-500x500-1.jpg",
 "face": 153,
-"outline": "630667066e097409780a7d118113831688298849894f8957835f82628365866d97739b779e7aa18da79da7aaaabaacc3afc7adc85dc814c813c812c714c014a0178e188a1c85257d416d436b495f4a514645473844314226441f500f5d08"
+"outline": "630667066e097409780a7d118113831688298849894f8957835f82628365866d97739b779e7aa18da79da7aaaabaacc3afc7adc85dc814c813c812c714c014a0178e188a1c85257d416d436b495f4a514645473844314226441f500f5d08",
+"study": [
+"Arts",
+"Psychology"
+],
+"focus": [
+"Funding",
+"U.S. markets"
+]
 },
 {
 "name": "Adam Harris",
@@ -3025,16 +3609,20 @@
 "Funding"
 ],
 "level": 3,
-"focus": [
-"Funding"
-],
 "school": [
 "Algonquin",
 "Seneca"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/M3_3393-Adam-Harris-Crop-BusinessPortraits.ca_-768x768.jpg",
 "face": 154,
-"outline": "56036f037b0a7e0c8111851c862f8a348b388a3e8846844f845385588e5dbd6ec774c877c8c5c7c7c5c871c803c801c700c5007401720270116a32613b5d4259435443503f483b3a3b363e323f2e401c4213460e4c08"
+"outline": "56036f037b0a7e0c8111851c862f8a348b388a3e8846844f845385588e5dbd6ec774c877c8c5c7c7c5c871c803c801c700c5007401720270116a32613b5d4259435443503f483b3a3b363e323f2e401c4213460e4c08",
+"study": [
+"Accounting",
+"Law"
+],
+"focus": [
+"Funding"
+]
 },
 {
 "name": "Darcy Bukeyeneza",
@@ -3043,15 +3631,18 @@
 "Funding"
 ],
 "level": 2,
-"focus": [
-"Funding"
-],
 "school": [
 "Unknown"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Darcy-Bukeyeneza.jpg",
 "face": 155,
-"outline": "5403710378057b088417851e872b87398643844a854e84507f527d557d5f7e64836b887090729f76a879ac7daf85af93ada2acaba8b2a6bca6c0a8c7a6c85ac803c801c701c506c407c21a921e862281257e337a4576506c5168515b4d544750464e47484444423341234414480d4f07"
+"outline": "5403710378057b088417851e872b87398643844a854e84507f527d557d5f7e64836b887090729f76a879ac7daf85af93ada2acaba8b2a6bca6c0a8c7a6c85ac803c801c701c506c407c21a921e862281257e337a4576506c5168515b4d544750464e47484444423341234414480d4f07",
+"study": [
+"Unknown"
+],
+"focus": [
+"Funding"
+]
 },
 {
 "name": "Stephanie Naamani",
@@ -3060,15 +3651,18 @@
 "Funding"
 ],
 "level": 2,
-"focus": [
-"Funding"
-],
 "school": [
 "TMU"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Stephanie-Naamani.jpg",
 "face": 156,
-"outline": "5603720378088213892194439747994f9e599f60a264a36da670b075b479b786b798b99bbfa0c0a4c1acc0afbfb0bbb1b9b3b8bbb9c6b8c874c811c80fc712c313b912b50db20cad0da913a4169f16921a781d752570296c2c642e53363e3e2746124b0c4f08"
+"outline": "5603720378088213892194439747994f9e599f60a264a36da670b075b479b786b798b99bbfa0c0a4c1acc0afbfb0bbb1b9b3b8bbb9c6b8c874c811c80fc712c313b912b50db20cad0da913a4169f16921a781d752570296c2c642e53363e3e2746124b0c4f08",
+"study": [
+"Real estate"
+],
+"focus": [
+"Funding"
+]
 },
 {
 "name": "Vania Hedayati",
@@ -3077,15 +3671,19 @@
 "Funding"
 ],
 "level": 2,
-"focus": [
-"Funding"
-],
 "school": [
 "York"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/10/Vania-Hedayati-1-768x768.jpg",
 "face": 157,
-"outline": "610370037e08810a86108a188d239039904f925d926a937195739775a77bab7fb5a0bab4bcc5bbc7b9c866c80ec80cc80bc60db5119e119815861b8029782c753065354d3a393e2c451b4f0e5707"
+"outline": "610370037e08810a86108a188d239039904f925d926a937195739775a77bab7fb5a0bab4bcc5bbc7b9c866c80ec80cc80bc60db5119e119815861b8029782c753065354d3a393e2c451b4f0e5707",
+"study": [
+"Finance",
+"Economics"
+],
+"focus": [
+"Funding"
+]
 },
 {
 "name": "Yuanyuan Huang",
@@ -3094,15 +3692,18 @@
 "Funding"
 ],
 "level": 2,
-"focus": [
-"Funding"
-],
 "school": [
 "McGill"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/M3_3454-Yuanyuan-Huang-Crop-BusinessPortraits.ca_-768x768.jpg",
 "face": 158,
-"outline": "5c036e037705800b87128c18912a97439c659f709f7da180a884ae8caea4abb8a7c2a7c6a6c85cc80dc80bc70ac50ebc1ba81e9b2b852e82327e3d793f774074405c44464434432e431b45184e0c"
+"outline": "5c036e037705800b87128c18912a97439c659f709f7da180a884ae8caea4abb8a7c2a7c6a6c85cc80dc80bc70ac50ebc1ba81e9b2b852e82327e3d793f774074405c44464434432e431b45184e0c",
+"study": [
+"Economics"
+],
+"focus": [
+"Funding"
+]
 },
 {
 "name": "Jan De Gracia",
@@ -3111,15 +3712,18 @@
 "Funding"
 ],
 "level": 3,
-"focus": [
-"Funding"
-],
 "school": [
 "York"
 ],
 "photo": null,
 "face": null,
-"outline": null
+"outline": null,
+"study": [
+"Science"
+],
+"focus": [
+"Funding"
+]
 },
 {
 "name": "Kelly Schwartz",
@@ -3128,15 +3732,18 @@
 "Accounting & Finance"
 ],
 "level": 7,
-"focus": [
-"Finance"
-],
 "school": [
 "Brock"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Kelly-Schwartz.jpg",
 "face": 159,
-"outline": "6405720579077e0b8613891693349a549a60986b977099729b74aa79ad7cb07fb1b1afbeb0c6aec858c80bc809c808c616ab287c2c782f753e734370456e4662455c4550464a46424a2a4d1a5112590a5f07"
+"outline": "6405720579077e0b8613891693349a549a60986b977099729b74aa79ad7cb07fb1b1afbeb0c6aec858c80bc809c808c616ab287c2c782f753e734370456e4662455c4550464a46424a2a4d1a5112590a5f07",
+"study": [
+"Accounting"
+],
+"focus": [
+"Finance"
+]
 },
 {
 "name": "Jeetesh Mehta",
@@ -3145,16 +3752,20 @@
 "Accounting & Finance"
 ],
 "level": 4,
-"focus": [
-"Finance"
-],
 "school": [
 "York",
 "Mumbai"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Jeetesh-Mehta.jpg",
 "face": 160,
-"outline": "560373037a0882108519852a873385457e577d5a7e5d80638669a576ab7bae7eb28abbc5bac7b8c865c803c801c700c500b302ab0687097d0c7a177236673e6442604b554c514c4e464742384330431d44134a0b4f06"
+"outline": "560373037a0882108519852a873385457e577d5a7e5d80638669a576ab7bae7eb28abbc5bac7b8c865c803c801c700c500b302ab0687097d0c7a177236673e6442604b554c514c4e464742384330431d44134a0b4f06",
+"study": [
+"Accounting",
+"Finance"
+],
+"focus": [
+"Finance"
+]
 },
 {
 "name": "Emine Dursun",
@@ -3163,16 +3774,20 @@
 "Accounting & Finance"
 ],
 "level": 4,
-"focus": [
-"Accounting"
-],
 "school": [
 "Algonquin",
 "Boğaziçi"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/04/Emine-Dursun.jpg",
 "face": 161,
-"outline": "5a037b037e06850d89128d1f912f9235964f966497679c6cab6db371b674b977bb81bbacb8beb8c7b6c861c803c801c700c500ba04b50da11e7822742770326d3e6b416943674463443843324328451f48164f0c5407"
+"outline": "5a037b037e06850d89128d1f912f9235964f966497679c6cab6db371b674b977bb81bbacb8beb8c7b6c861c803c801c700c500ba04b50da11e7822742770326d3e6b416943674463443843324328451f48164f0c5407",
+"study": [
+"Business",
+"Accounting"
+],
+"focus": [
+"Accounting"
+]
 },
 {
 "name": "Floramae Divinagracia",
@@ -3181,15 +3796,18 @@
 "Accounting & Finance"
 ],
 "level": 4,
-"focus": [
-"Accounting"
-],
 "school": [
 "George Brown"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Flora-Divinagracia.jpg",
 "face": 162,
-"outline": "53036c03710476087d0f83178a24913a934393669568976aa770a972ad77b288b599bbb6bdc5bdc7bbc876c816c815c716c214bd11b10e980e81107a1470196d266829652a622a482c3d3034362b3d194211490a"
+"outline": "53036c03710476087d0f83178a24913a934393669568976aa770a972ad77b288b599bbb6bdc5bdc7bbc876c816c815c716c214bd11b10e980e81107a1470196d266829652a622a482c3d3034362b3d194211490a",
+"study": [
+"Accounting"
+],
+"focus": [
+"Accounting"
+]
 },
 {
 "name": "Joseph Sibal",
@@ -3198,15 +3816,18 @@
 "Accounting & Finance"
 ],
 "level": 2,
-"focus": [
-"Accounting"
-],
 "school": [
 "TMU"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/04/Joseph-Sibal.jpg",
 "face": 163,
-"outline": "55036b037004790d801780297e327a497358735d746077637d65916c9c6d9f70a475b495c2aac8b0c8c5c8c7c6c87dc818c816c716c20dad0a9f099309830b770d70116c1469355f385c3f554152414f3b443a3c352a362438173e0f48064b04"
+"outline": "55036b037004790d801780297e327a497358735d746077637d65916c9c6d9f70a475b495c2aac8b0c8c5c8c7c6c87dc818c816c716c20dad0a9f099309830b770d70116c1469355f385c3f554152414f3b443a3c352a362438173e0f48064b04",
+"study": [
+"Accounting"
+],
+"focus": [
+"Accounting"
+]
 },
 {
 "name": "Kayla Erasmus",
@@ -3215,15 +3836,18 @@
 "Accounting & Finance"
 ],
 "level": 2,
-"focus": [
-"Accounting"
-],
 "school": [
 "Brock"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Kayla-Erasmus.jpg",
 "face": 164,
-"outline": "5703600370057c0b86168b1f902e95479650995f996f9c72a976ad7ab07db28bb3b2b1c3b3c7b1c866c80ac808c807c60da60f9d1583197f247b30783375356535553c2845144f09"
+"outline": "5703600370057c0b86168b1f902e95479650995f996f9c72a976ad7ab07db28bb3b2b1c3b3c7b1c866c80ac808c807c60da60f9d1583197f247b30783375356535553c2845144f09",
+"study": [
+"Accounting"
+],
+"focus": [
+"Accounting"
+]
 },
 {
 "name": "Tharini Thevakumar",
@@ -3232,15 +3856,18 @@
 "Accounting & Finance"
 ],
 "level": 2,
-"focus": [
-"Accounting"
-],
 "school": [
 "Unknown"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Tharini-Thevakumar.jpg",
 "face": 165,
-"outline": "61036c0377047c05810989138c1c943b964f98579a609c709e72a175ae7cb682ba86bc8ec3a9c6bbc8c3c8c7c5c871c80dc80bc70dc00ea6128e14861b7d1c7b237b28782b752f703264324d3349363f41204716500d5707"
+"outline": "61036c0377047c05810989138c1c943b964f98579a609c709e72a175ae7cb682ba86bc8ec3a9c6bbc8c3c8c7c5c871c80dc80bc70dc00ea6128e14861b7d1c7b237b28782b752f703264324d3349363f41204716500d5707",
+"study": [
+"Unknown"
+],
+"focus": [
+"Accounting"
+]
 },
 {
 "name": "Lynn Lu",
@@ -3249,16 +3876,19 @@
 "Accounting & Finance"
 ],
 "level": 5,
-"focus": [
-"Tax"
-],
 "school": [
 "U of Toronto",
 "Macau"
 ],
 "photo": null,
 "face": null,
-"outline": null
+"outline": null,
+"study": [
+"Accounting"
+],
+"focus": [
+"Tax"
+]
 },
 {
 "name": "Pratham Gandhi",
@@ -3267,15 +3897,19 @@
 "Accounting & Finance"
 ],
 "level": 2,
-"focus": [
-"Accounting"
-],
 "school": [
 "TMU"
 ],
 "photo": null,
 "face": null,
-"outline": null
+"outline": null,
+"study": [
+"Real estate",
+"Business"
+],
+"focus": [
+"Accounting"
+]
 },
 {
 "name": "Pam Greenstein",
@@ -3284,9 +3918,6 @@
 "People & Culture"
 ],
 "level": 8,
-"focus": [
-"People"
-],
 "school": [
 "Western",
 "U of Toronto",
@@ -3294,7 +3925,13 @@
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Pam-Greenstein.jpg",
 "face": 166,
-"outline": "5c036c037d08800a861393339536963a9542924b90538c588c678f6a946fa575ab78b27fb684b786b6c0b8c7b7c8b6c861c81ac819c71ac219ba16b517b221a423a1239e209a2097278c2983317b44734a6d4c6b4b694a673c673863354836393a283e2346134b0c4e0a5605"
+"outline": "5c036c037d08800a861393339536963a9542924b90538c588c678f6a946fa575ab78b27fb684b786b6c0b8c7b7c8b6c861c81ac819c71ac219ba16b517b221a423a1239e209a2097278c2983317b44734a6d4c6b4b694a673c673863354836393a283e2346134b0c4e0a5605",
+"study": [
+"Arts"
+],
+"focus": [
+"People"
+]
 },
 {
 "name": "Leanna Baijnauth",
@@ -3303,15 +3940,18 @@
 "People & Culture"
 ],
 "level": 5,
-"focus": [
-"Firm-wide"
-],
 "school": [
 "Unknown"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Leanna-Baijnauth.jpg",
 "face": 167,
-"outline": "550377037f0985128f2a9031975499629c6e9f74a579a87ca980a988aa8ea9a2a3bfa2c7a0c860c80dc80bc70bc60fb816a11f8629752c733371376d376239593a483d383e2f421f48105006"
+"outline": "550377037f0985128f2a9031975499629c6e9f74a579a87ca980a988aa8ea9a2a3bfa2c7a0c860c80dc80bc70bc60fb816a11f8629752c733371376d376239593a483d383e2f421f48105006",
+"study": [
+"Unknown"
+],
+"focus": [
+"Firm-wide"
+]
 },
 {
 "name": "Pat Fox",
@@ -3320,16 +3960,19 @@
 "People & Culture"
 ],
 "level": 1,
-"focus": [
-"Administration",
-"U.S. markets"
-],
 "school": [
 "Unknown"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Pat-Fox-500x500-1.jpg",
 "face": 168,
-"outline": "59096909770c7b0d8112891b8c208e2a97349b3b9d41a44ba45fa169a26ca56fb27ab880c3acc4b7c4c5c4c7c2c86ec807c805c704c506bc129919852071236e296a2b672b65295e285829542c502d4132363430382a3d1d401a4c0f"
+"outline": "59096909770c7b0d8112891b8c208e2a97349b3b9d41a44ba45fa169a26ca56fb27ab880c3acc4b7c4c5c4c7c2c86ec807c805c704c506bc129919852071236e296a2b672b65295e285829542c502d4132363430382a3d1d401a4c0f",
+"study": [
+"Unknown"
+],
+"focus": [
+"Administration",
+"U.S. markets"
+]
 },
 {
 "name": "Fiona Pavolvska",
@@ -3338,15 +3981,18 @@
 "People & Culture"
 ],
 "level": 1,
-"focus": [
-"Administration"
-],
 "school": [
 "TMU"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/11/Fiona-Pavlovska-768x768.jpg",
 "face": 169,
-"outline": "5c036a0376057e0d84158d2b913896419749984e9754975c94659467976aa16fa472a979aa82aa94a99fa5b4a2c1a2c7a0c85dc80dc80bc70ec211b1179b1b8e217d29712d6d3669396639633758374f3d2d411c44174b0d5208"
+"outline": "5c036a0376057e0d84158d2b913896419749984e9754975c94659467976aa16fa472a979aa82aa94a99fa5b4a2c1a2c7a0c85dc80dc80bc70ec211b1179b1b8e217d29712d6d3669396639633758374f3d2d411c44174b0d5208",
+"study": [
+"Real estate"
+],
+"focus": [
+"Administration"
+]
 },
 {
 "name": "Makayla Hobgood",
@@ -3355,15 +4001,18 @@
 "People & Culture"
 ],
 "level": 1,
-"focus": [
-"Administration"
-],
 "school": [
 "Grand Canyon"
 ],
 "photo": null,
 "face": null,
-"outline": null
+"outline": null,
+"study": [
+"Education"
+],
+"focus": [
+"Administration"
+]
 },
 {
 "name": "Mia Stancer",
@@ -3372,16 +4021,19 @@
 "People & Culture"
 ],
 "level": 1,
-"focus": [
-"People"
-],
 "school": [
 "McGill",
 "George Brown"
 ],
 "photo": null,
 "face": null,
-"outline": null
+"outline": null,
+"study": [
+"Psychology"
+],
+"focus": [
+"People"
+]
 },
 {
 "name": "Brady McLeod",
@@ -3390,16 +4042,19 @@
 "Legal & Compliance"
 ],
 "level": 9,
-"focus": [
-"Legal",
-"Compliance"
-],
 "school": [
 "Queen’s"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Brady-McLeod.jpg",
 "face": 170,
-"outline": "5203660369047207770b7d1280178122812b8432843582417f487b4e7a5579597963816c85708a739e7aa681af8db39cb4a6b5c5b4c870c811c80fc80ec614ab179b19931d88208523822b7e377a3e76456f476d475d3f4a3c3b3b353c2f3c233e19430e460b4908"
+"outline": "5203660369047207770b7d1280178122812b8432843582417f487b4e7a5579597963816c85708a739e7aa681af8db39cb4a6b5c5b4c870c811c80fc80ec614ab179b19931d88208523822b7e377a3e76456f476d475d3f4a3c3b3b353c2f3c233e19430e460b4908",
+"study": [
+"Law"
+],
+"focus": [
+"Legal",
+"Compliance"
+]
 },
 {
 "name": "Karina Daniels",
@@ -3408,16 +4063,20 @@
 "Legal & Compliance"
 ],
 "level": 1,
-"focus": [
-"Legal"
-],
 "school": [
 "Western",
 "York"
 ],
 "photo": "https://www.peakhillcapital.com/wp-content/uploads/2026/03/Karina-Daniels-1.jpg",
 "face": 171,
-"outline": "520369036c047a08810f8f20932a95309837994099509f57a262a1689e6c99769a78a27ca581a686a899a8c0aac7a8c86cc816c814c717c21ba2208f248327802e7b2f792e762771266d29642c602c592e512e3e303333293e17450f4c08"
+"outline": "520369036c047a08810f8f20932a95309837994099509f57a262a1689e6c99769a78a27ca581a686a899a8c0aac7a8c86cc816c814c717c21ba2208f248327802e7b2f792e762771266d29642c602c592e512e3e303333293e17450f4c08",
+"study": [
+"Law",
+"Business"
+],
+"focus": [
+"Legal"
+]
 }
 ],
 "days": [

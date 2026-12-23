@@ -16,7 +16,7 @@ It reads the public Peakhill team page, adds new people, removes people who have
 
 To run it now: **Actions**, **Weekly roster check**, **Run workflow**.
 
-New people's level, focus and school are worked out from their title and bio. To correct one, edit that person in `roster.json`. Corrections are kept until their title or team changes.
+New people's level, studies and school are worked out from their title and bio. To correct one, edit that person in `roster.json`. Corrections are kept until their title or team changes.
 
 ## Good to know
 
