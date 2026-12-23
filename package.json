@@ -1,0 +1,15 @@
+{
+  "name": "peak-who",
+  "private": true,
+  "description": "Tools for working on Peak Who. The live game itself needs none of this.",
+  "scripts": {
+    "start": "node tools/dev-server.mjs",
+    "stamp": "node tools/stamp.mjs",
+    "test": "node --test test/clues.test.mjs test/browser.test.mjs",
+    "test:rules": "node --test test/rules.test.mjs",
+    "test:roster": "python -m unittest discover -s test -p \"*_test.py\""
+  },
+  "devDependencies": {
+    "playwright": "1.63.0"
+  }
+}

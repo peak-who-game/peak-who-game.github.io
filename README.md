@@ -4,11 +4,17 @@ A daily guessing game about the Peakhill team. Eight guesses, one mystery teamma
 
 ## Files
 
-- `index.html`: the game
+- `index.html`, `css/`, `js/`: the game
 - `roster.json`: everyone in the game, plus the schedule of daily teammates
 - `faces.jpg`: the headshot sheet shown when a round ends
 - `tools/update_roster.py`: the weekly roster check
+- `database.rules.json`: a copy of the leaderboard's rules in Firebase
+- `test/` and `.github/workflows/checks.yml`: automatic checks on every change
 - `.github/workflows/roster.yml`: runs the check every Monday just after midnight, Toronto time
+
+## Changing the game
+
+Read [CLAUDE.md](CLAUDE.md) first. In short: `main` is live, so work on a branch and open a pull request.
 
 ## The weekly check
 
