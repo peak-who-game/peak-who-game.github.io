@@ -84,8 +84,9 @@ nav button{padding:0 13px}
 #opts li{padding:10px 12px;border-radius:4px;cursor:pointer;line-height:1.3}
 #opts li[aria-selected=true]{background:var(--sky)}
 #start{padding:24px;background:var(--sky);border-radius:8px}#start h2{font-size:clamp(28px,5vw,40px)}#start p{margin:6px 0 16px}#start label{display:block;font-weight:700;margin-bottom:6px}
-#start div{display:flex;flex-wrap:wrap;gap:10px}#nick{flex:1 1 220px;height:54px;padding:0 16px;border:2px solid var(--ink);border-radius:6px;background:var(--bg);font-size:18px}#bPlay{height:54px;padding:0 38px;font-size:18px}
-#start #startSay{margin:8px 0 0;color:light-dark(#b3261e,#ff9c92);font-weight:600}#start .fine{margin:8px 0 0;font-size:14px}
+#start div{display:flex;flex-wrap:wrap;gap:10px}#nameForm label{display:block;font-weight:700;margin-bottom:6px}#newName{width:100%;height:50px;padding:0 14px;border:2px solid var(--ink);border-radius:6px;background:var(--bg);font-size:17px}
+#nick{flex:1 1 220px;height:54px;padding:0 16px;border:2px solid var(--ink);border-radius:6px;background:var(--bg);font-size:18px}#bPlay{height:54px;padding:0 38px;font-size:18px}
+#start #as{margin:0 0 12px;font-size:18px;overflow-wrap:anywhere}#start #bRename{height:54px}#start #startSay{margin:8px 0 0;color:light-dark(#b3261e,#ff9c92);font-weight:600}#start .fine{margin:8px 0 0;font-size:14px}
 .line{display:flex;justify-content:space-between;gap:16px}#clock{margin:8px 0 0;font-size:15px;color:var(--soft);white-space:nowrap}#clock b{color:var(--ink);font-size:17px;font-variant-numeric:tabular-nums}
 #say.err{color:light-dark(#b3261e,#ff9c92);font-weight:600}.locked{color:var(--soft);border-style:dashed}
 #sil{margin:12px 0 0;display:flex;align-items:end;gap:18px;background:var(--sky);border-radius:8px;padding:12px 20px 0;overflow:hidden}
@@ -104,7 +105,7 @@ nav button{padding:0 13px}
 @media(max-width:640px){#end{grid-template-columns:minmax(0,1fr)}#end.pic{grid-template-columns:auto minmax(0,1fr)}#end.pic .acts{grid-column:1/-1}.ask{flex-wrap:wrap}.ask>div{flex:1 0 100%}.ask>button{flex:1;height:46px;padding:0 12px}#sil svg{width:120px}}
 </style>
 <main class="wrap play">
-<form id="start" hidden><h2 id="startHead"></h2><p id="startText"></p><label for="nick">Display name for the leaderboard</label><div><input id="nick" maxlength="20" placeholder="Your display name" autocomplete="nickname"><button class="main" id="bPlay">Play</button></div><p id="startSay" role="alert"></p><p class="fine">Your name, guesses and time go on today's leaderboard, solved or not. Anyone with the link can see it.</p></form>
+<form id="start" hidden><h2 id="startHead"></h2><p id="startText"></p><label for="nick" id="nickLab">Display name for the leaderboard</label><p id="as" hidden>Playing as <b id="asName"></b></p><div><input id="nick" maxlength="20" placeholder="Your display name" autocomplete="nickname"><button class="main" id="bPlay">Play</button><button type="button" id="bRename">Change name</button></div><p id="startSay" role="alert"></p><p class="fine">Your name, guesses and time go on that day's leaderboard, solved or not. Anyone with the link can see it. This browser remembers your name.</p></form>
 <div class="ask">
   <div><input id="q" type="text" role="combobox" aria-expanded="false" aria-controls="opts" aria-autocomplete="list" aria-label="Guess a teammate" placeholder="Type a teammate's name" autocomplete="off" spellcheck="false"><ul id="opts" role="listbox" hidden></ul></div>
   <button id="bSil">Silhouette</button><button id="bHint">First initial</button>
@@ -144,7 +145,7 @@ dialog h2{font-size:32px;margin-bottom:12px}
 dialog dl{margin:14px 0;display:grid;grid-template-columns:86px minmax(0,1fr);gap:9px 12px}dt{font-weight:700}dd{margin:0}
 dialog .foot{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
 .tabs{display:flex;flex-wrap:wrap;gap:8px;align-items:center}#boardDay{min-width:9.5em;text-align:center}#winner{margin:14px 0 0;padding:14px 18px;border-radius:8px;background:var(--near);color:#0b1e38}#winner strong{display:block;font:400 28px/1.15 "DM Serif Display",Georgia,serif;overflow-wrap:anywhere}
-#rows{list-style:none;margin:14px 0;padding:0}#rows li{display:grid;grid-template-columns:34px minmax(0,1fr) auto 64px;gap:10px;align-items:baseline;padding:10px;border-top:1px solid var(--line);overflow-wrap:anywhere}#rows li.me{background:var(--sky);border-radius:6px;font-weight:700}#rows b{font:400 22px/1 "DM Serif Display",Georgia,serif}#rows span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+#rows{list-style:none;margin:14px 0;padding:0}#rows li{display:grid;grid-template-columns:34px minmax(0,1fr) auto 64px;gap:10px;align-items:baseline;padding:10px;border-top:1px solid var(--line);overflow-wrap:anywhere}#rows li.split{display:block;padding:16px 10px 6px;font-weight:700;border-top:0}#rows li.me{background:var(--sky);border-radius:6px;font-weight:700}#rows b{font:400 22px/1 "DM Serif Display",Georgia,serif}#rows span:last-child{text-align:right;font-variant-numeric:tabular-nums}
 .nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:18px}
 .nums b{display:block;font:400 36px/1.1 "DM Serif Display",Georgia,serif}.nums span{font-size:14px;color:var(--soft)}
 #hh3{margin:20px 0 4px;font-size:17px}.past{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:10px 0;border-top:1px solid var(--line)}.past span{font-size:14px;color:var(--soft)}.past b:last-of-type{font-size:18px}
@@ -167,7 +168,8 @@ dialog .foot{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
 </dl>
 <p>A few teammates share all six clues, so a full row of green can still be the wrong person. Stuck? Silhouette shows their outline at any time, or their school if they have no photo yet. First initial unlocks on your last guess. Neither costs a guess, but your copied result mentions them. When the round ends, the outline turns into their photo. A new teammate appears every day at midnight Toronto time, the same one for everyone, and nobody repeats until the whole team has had a turn. You also get 3 practice games a day.</p><p>Pressing Play adds you to that day's leaderboard and starts the clock, which keeps running if you leave the page. Your result is added when you finish, solved or not.</p>
 <div class="foot"><button class="main" data-x>Start guessing</button></div></dialog>
-<dialog id="dBoard" aria-labelledby="hb"><h2 id="hb">Leaderboard</h2><div class="tabs"><button id="bPrev" aria-label="Previous day">◀</button><b id="boardDay"></b><button id="bNext" aria-label="Next day">▶</button><button id="bNow">Today</button></div><p id="winner" hidden></p><p id="boardSay" role="status"></p><ol id="rows"></ol><p style="font-size:14px;color:var(--soft)">Fewest guesses first, then fastest time. A new board starts at midnight Toronto time. Everyone who plays the daily puzzle is listed. Replaying a past puzzle doesn't count.</p><div class="foot"><button class="main" data-x>Close</button></div></dialog>
+<dialog id="dName" aria-labelledby="hn"><form id="nameForm"><h2 id="hn">Change display name</h2><p>Your new name is used from now on, and replaces the old one on leaderboards you've already joined.</p><label for="newName">Display name</label><input id="newName" maxlength="20" autocomplete="nickname"><p id="nameSay" role="status"></p><div class="foot"><button class="main" id="saveName">Save</button><button type="button" data-x>Close</button></div></form></dialog>
+<dialog id="dBoard" aria-labelledby="hb"><h2 id="hb">Leaderboard</h2><div class="tabs"><button id="bPrev" aria-label="Previous day">◀</button><b id="boardDay"></b><button id="bNext" aria-label="Next day">▶</button><button id="bNow">Today</button></div><p id="winner" hidden></p><p id="boardSay" role="status"></p><ol id="rows"></ol><p style="font-size:14px;color:var(--soft)">Fewest guesses first, then fastest time. A new board starts at midnight Toronto time. People who play a day after it's over are listed underneath as "Played later".</p><div class="foot"><button class="main" data-x>Close</button><button id="bRename2">Change my name</button></div></dialog>
 <dialog id="dStats" aria-labelledby="hs"><h2 id="hs">Your stats</h2><div class="nums" id="nums"></div><div id="dist"></div><h3 id="hh3">Your daily results</h3><div id="hist"></div><p style="font-size:14px;color:var(--soft)">Daily puzzles only, saved in this browser.</p><div class="foot"><button class="main" data-x>Close</button></div></dialog>
 <dialog id="dPast" aria-labelledby="hp"><h2 id="hp">Past puzzles</h2><p id="pastSay"></p><ul id="days"></ul><button id="older" hidden>Show older days</button><div class="foot"><button class="main" data-x>Close</button></div></dialog>
 
@@ -245,7 +247,7 @@ const clues=(g,a)=>[
 // ---- Daily pick: same for everyone, no repeats inside a full pass of the roster
 const START="2026-12-22",dayNo=d=>Math.round((Date.parse(d+"T00:00Z")-Date.parse(START+"T00:00Z"))/864e5)+1;
 const addDay=(d,n)=>new Date(Date.parse(d+"T00:00Z")+n*864e5).toISOString().slice(0,10);
-const today=()=>new Intl.DateTimeFormat("en-CA",{timeZone:"America/Toronto",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
+const dayOf=t=>new Intl.DateTimeFormat("en-CA",{timeZone:"America/Toronto",year:"numeric",month:"2-digit",day:"2-digit"}).format(t),today=()=>dayOf(new Date());
 const hash=s=>{let h=2166136261;for(const c of s)h=Math.imul(h^c.codePointAt(0),16777619);h=Math.imul(h^h>>>15,2246822507);h=Math.imul(h^h>>>13,3266489909);return(h^h>>>16)>>>0};
 // Someone who has left can still be on an old date, so a stand-in is chosen for that day.
 const pick=d=>IDS[DAYS[dayNo(d)-1]]||[...PEOPLE].sort((a,b)=>hash(d+a.name)-hash(d+b.name))[0];
@@ -267,7 +269,7 @@ const result=d=>{const s=store[d];if(!s?.g)return null;const w=s.g.includes(s.a)
 
 function draw(fresh){
   const n=g.guesses.length,a=A(),end=over();
-  $("which").textContent=g.mode==="past"?`Past puzzle No. ${dayNo(g.day)}, ${longDay(g.day)}, ${end?(won()?`solved in ${n} of 8`:"not solved this time"):"just for fun"}`:`No. ${dayNo(g.day)}, guess the Peakhill teammate in 8 tries`;
+  $("which").textContent=g.mode==="past"?`Past puzzle No. ${dayNo(g.day)}, ${longDay(g.day)}, ${end?(won()?`solved in ${n} of 8`:"not solved this time"):"guess the teammate in 8 tries"}`:`No. ${dayNo(g.day)}, guess the Peakhill teammate in 8 tries`;
   $("board").innerHTML=g.guesses.map((name,i)=>{const p=BY[name];return`<div class="row${fresh&&i===n-1?" new":""}" role="group" aria-label="Guess ${i+1}: ${esc(name)}"><div class="who">${esc(name)}</div>${clues(p,a).map((c,j)=>{
     const st=c.s==="go"?"match":c.s?"close":"no match",ar=c.d?`<i>${c.d>0?"▲":"▼"} ${c.w[+(c.d>0)]}</i>`:"";
     return`<div class="t ${c.s}" style="--i:${j}" role="img" aria-label="${c.k}: ${esc(c.big??c.v)}${c.sub?", "+esc(c.sub):""}, ${st}${c.d?", answer is "+c.w[+(c.d>0)]:""}"><em>${c.k}</em>${c.big!=null?`<b>${c.big}</b>`:esc(c.v)}${c.sub?`<i>${esc(c.sub)}</i>`:""}${ar}</div>`}).join("")}</div>`}).join("")
@@ -281,8 +283,8 @@ function draw(fresh){
   const gate=needName(),fresh0=gate&&!end&&!n;$("start").hidden=!gate;if(gate&&end)$("end").after($("start"));else document.querySelector(".ask").before($("start"));
   document.querySelector(".ask").hidden=document.querySelector(".line").hidden=end||gate;
   for(const x of[document.querySelector(".heads"),$("board"),document.querySelector(".key")])x.hidden=fresh0;
-  if(gate){$("startHead").textContent=end?"Add your result":`Puzzle No. ${dayNo(g.day)}`;$("startText").textContent=end?"You finished before names were asked for. Add yours to join today's leaderboard.":n?"Add your name to carry on. Your guesses are saved.":"Name the mystery teammate in 8 guesses. The clock starts when you press Play.";
-    $("bPlay").textContent=end?"Add me":n?"Continue":"Play";if(!$("nick").value)$("nick").value=me.name||""}$("bSil").disabled=end||g.sil;$("bHint").disabled=end||g.hint;$("bHint").classList.toggle("locked",!end&&!g.hint&&n<7);$("say").classList.remove("err");
+  if(gate){const late=g.day!==today(),known=!!me.name;$("as").hidden=$("bRename").hidden=!known;$("nick").hidden=$("nickLab").hidden=known;$("asName").textContent=me.name||"";$("startHead").textContent=end?"Add your result":`Puzzle No. ${dayNo(g.day)}`;$("startText").textContent=end?`Add your name to join ${late?"that day's":"today's"} leaderboard.`:n?"Add your name to carry on. Your guesses are saved.":"Name the mystery teammate in 8 guesses. The clock starts when you press Play."+(late?" You'll join that day's leaderboard, marked as played later.":"");
+    $("bPlay").textContent=end?"Add me":n?"Continue":"Play";$("nick").value=me.name||$("nick").value}$("bSil").disabled=end||g.sil;$("bHint").disabled=end||g.hint;$("bHint").classList.toggle("locked",!end&&!g.hint&&n<7);$("say").classList.remove("err");
   const pts=a.outline,has=a.face!=null,show=end?has:g.sil;$("sil").hidden=!show;
   if(end)$("end").prepend($("sil"));else $("end").before($("sil"));
   $("end").classList.toggle("pic",!!(end&&has));$("end").classList.toggle("new",!!fresh);
@@ -315,10 +317,10 @@ function tick(){
   $("next").textContent=`Next teammate in ${Math.floor(r/60)}h ${r%60}m.`;
 }
 const clock=ms=>{const s=Math.floor(ms/1000),h=Math.floor(s/3600),m=Math.floor(s/60)%60;return(h?h+":"+String(m).padStart(2,"0"):m)+":"+String(s%60).padStart(2,"0")};
-// The daily clock starts when Play is pressed and keeps running if the page is closed.
-function startClock(){if(g.mode==="daily"&&!g.t0&&!g.guesses.length)g.t0=Date.now()}
+// The clock starts when Play is pressed and keeps running if the page is closed.
+function startClock(){if(g.mode!=="practice"&&!g.t0&&!g.guesses.length)g.t0=Date.now()}
 function showClock(){
-  $("clock").hidden=!g||g.mode!=="daily"||over()||needName()||(!g.t0&&g.guesses.length>0);
+  $("clock").hidden=!g||g.mode==="practice"||over()||needName()||(!g.t0&&g.guesses.length>0);
   $("clock").lastElementChild.textContent=g?.t0?clock((g.t1||Date.now())-g.t0):"0:00";
 }
 setInterval(showClock,500);
@@ -334,13 +336,19 @@ function catchUp(){
 addEventListener("storage",e=>{if(e.key==="peakwho.v1"||e.key===null){if(!catchUp()&&g)draw()}else if(e.key==="peakwho.practice"&&g)allowance()});
 function daily(){const d=today(),s=store[d];g={mode:"daily",day:d,answer:s?.a in BY?s.a:pick(d).name,guesses:(s?.g||[]).filter(x=>x in BY),hint:!!s?.h,sil:!!s?.s,t0:s?.t0,t1:s?.t1,name:s?.name};close();draw()}
 // Past puzzles played later are remembered separately, so they never touch stats. A result from the day itself comes first.
-const pastRec=d=>result(d)?store[d]:read("peakwho.past",{})[d];
+const pastRec=d=>result(d)?store[d]:read("peakwho.past",{})[d]||store[d];
+const rec=d=>d===today()?store[d]:pastRec(d);
+function setRec(d,patch){
+  store=read("peakwho.v1",store);const m=read("peakwho.past",{});
+  if(d!==today()&&!result(d)&&m[d]){m[d]={...m[d],...patch};try{localStorage.setItem("peakwho.past",JSON.stringify(m))}catch{}}
+  else{store[d]={...store[d],...patch};keep()}
+}
 const done=s=>{if(!s?.g?.length)return null;const w=s.g.includes(s.a);return w||s.g.length>=8?{n:s.g.length,w}:null};
 function past(d){
   const s=pastRec(d),ok=s?.a in BY;
-  g={mode:"past",day:d,answer:ok?s.a:pick(d).name,guesses:ok?s.g.filter(x=>x in BY):[],hint:ok&&!!s.h,sil:ok&&!!s.s,t0:ok?s.t0:undefined,t1:ok?s.t1:undefined};close();draw();
+  g={mode:"past",day:d,answer:ok?s.a:pick(d).name,guesses:ok?s.g.filter(x=>x in BY):[],hint:ok&&!!s.h,sil:ok&&!!s.s,t0:ok?s.t0:undefined,t1:ok?s.t1:undefined,name:ok?s.name:undefined};close();draw();
 }
-function savePast(){const m=read("peakwho.past",{});m[g.day]={a:g.answer,g:g.guesses,h:g.hint,s:g.sil};try{localStorage.setItem("peakwho.past",JSON.stringify(m))}catch{}}
+function savePast(){const m=read("peakwho.past",{});m[g.day]={...(m[g.day]||store[g.day]),a:g.answer,g:g.guesses,h:g.hint,s:g.sil,t0:g.t0,t1:g.t1,name:g.name};try{localStorage.setItem("peakwho.past",JSON.stringify(m))}catch{}}
 // Practice: a browser that has opened the private admin link is unlimited, everyone else gets 3 rounds a day.
 // Only a SHA-256 of the admin key is stored here. To change the key, replace ADMIN with the hash of a new one.
 // A round counts from its first guess or hint, and an unfinished one is picked up again.
@@ -374,7 +382,7 @@ function savePractice(){
 function save(){if(g.mode==="past")savePast();if(g.mode==="practice")savePractice();if(g.mode==="daily"){store[g.day]={...store[g.day],a:g.answer,g:g.guesses,h:g.hint,s:g.sil,t0:g.t0,t1:g.t1,p:over()?g.guesses.map(n=>clues(BY[n],A()).map(c=>c.s)):undefined};keep()}}
 function guess(name){
   const n=g.guesses.length;if(catchUp()&&g.guesses.length!==n){$("q").value="";close();if(!over())$("say").textContent="Caught up with your other tab. Guess again.";return}
-  if(over()||g.guesses.includes(name))return;startClock();g.guesses.push(name);if(over()&&g.t0)g.t1=Date.now();save();$("q").value="";close();draw(true);if(over())$("end").scrollIntoView({block:"nearest"});if(g.mode==="daily")sync(g.day)}
+  if(over()||g.guesses.includes(name))return;startClock();g.guesses.push(name);if(over()&&g.t0)g.t1=Date.now();save();$("q").value="";close();draw(true);if(over())$("end").scrollIntoView({block:"nearest"});if(g.mode!=="practice")sync(g.day)}
 
 // ---- Search box
 let hits=[],at=0;
@@ -407,7 +415,7 @@ $("bHint").onclick=()=>{
   catchUp();if(over())return;
   if(g.guesses.length<7){$("say").textContent="You can only use First initial on your last guess.";$("say").classList.add("err");return}
   g.hint=true;save();draw()};
-$("bPractice").onclick=$("bAgain").onclick=practice;$("bToday").onclick=daily;$("bDay").onclick=()=>{daily();if(over())$("end").scrollIntoView({block:"center"});else(needName()?$("nick"):$("q")).focus()};
+$("bPractice").onclick=$("bAgain").onclick=practice;$("bToday").onclick=daily;$("bDay").onclick=()=>{daily();if(over())$("end").scrollIntoView({block:"center"});else focusIn()};
 $("bShare").onclick=async()=>{
   const sq={go:"🟩",near:"🟨","":"⬜"},t=`Peak Who ${g.mode==="practice"?"practice":"No. "+dayNo(g.day)}: ${won()?g.guesses.length:"X"}/8${won()&&g.t0&&g.t1?" in "+clock(g.t1-g.t0):""}${g.sil||g.hint?" with "+[g.sil&&"silhouette",g.hint&&"initial"].filter(Boolean).join(" and "):""}\n`+g.guesses.map(n=>clues(BY[n],A()).map(c=>sq[c.s]).join("")).join("\n");
   try{await navigator.clipboard.writeText(t);$("bShare").textContent="Copied"}catch{$("bShare").textContent="Copy blocked here"}
@@ -418,7 +426,7 @@ let shown=14;
 const longDay=d=>new Date(d+"T12:00Z").toLocaleDateString("en-CA",{weekday:"long",month:"long",day:"numeric",timeZone:"UTC",...(d.slice(0,4)!==today().slice(0,4)&&{year:"numeric"})});
 function pastList(){
   store=read("peakwho.v1",store);const total=dayNo(today());
-  $("pastSay").textContent="Today's puzzle counts for your stats and the leaderboard. Earlier ones are just for fun.";
+  $("pastSay").textContent="Missed a day? Play it now and you'll join that day's leaderboard, marked as played later. Only today's puzzle counts for your stats.";
   $("days").innerHTML=Array.from({length:Math.min(total,shown)},(_,i)=>{
     const d=addDay(today(),-i),s=i?pastRec(d):store[d],x=done(s),full=longDay(d),on=!x&&(s?.g?.length||(!i&&s?.name)),gone=x&&!(s.a in BY);
     const act=x?"See results":on?"Continue":"Play";
@@ -429,7 +437,7 @@ $("bPast").onclick=()=>{shown=14;pastList();$("dPast").showModal()};
 $("older").onclick=()=>{const n=shown;shown+=14;pastList();$("days").children[n]?.querySelector("button").focus()};
 $("days").onclick=e=>{
   const b=e.target.closest("button");if(!b)return;$("dPast").close();
-  if(b.dataset.stats)$("bStats").click();else if(b.dataset.play===today())$("bDay").click();else if(b.dataset.play){past(b.dataset.play);if(over())$("end").scrollIntoView({block:"center"});else{scrollTo({top:0});$("q").focus()}}else openBoard(b.dataset.board);
+  if(b.dataset.stats)$("bStats").click();else if(b.dataset.play===today())$("bDay").click();else if(b.dataset.play){past(b.dataset.play);if(over())$("end").scrollIntoView({block:"center"});else{scrollTo({top:0});focusIn()}}else openBoard(b.dataset.board);
 };
 $("bStats").onclick=()=>{
   const done=Object.entries(store).map(([d,s])=>({d,n:s.g.length,w:s.g.includes(s.a)})).filter(r=>r.w||r.n>=8),wins=new Set(done.filter(r=>r.w).map(r=>r.d));
@@ -458,32 +466,64 @@ const keepMe=()=>{try{localStorage.setItem("peakwho.me",JSON.stringify(me))}catc
 const slot=d=>`${BOARD.replace(/\/$/,"")}/scores/d${dayNo(d)}`,myKey=async d=>(await sha(me.id+"|"+d)).slice(0,24);
 // Pressing Play puts you on the day's board as "playing" (0 guesses). Finishing fills in the result: 1 to 8, or 9 for not solved.
 let posting=false,trouble=false;
-const needName=()=>!!(BOARD&&g&&g.mode==="daily"&&g.day===today()&&!g.name&&!store[g.day]?.posted&&(!over()||g.t1));
-async function sync(d){
-  const s=store[d];if(!BOARD||posting||!s?.name||s.posted||d!==today())return;
-  const res=result(d),fin=!!(res&&s.t1);if(!fin&&(s.joined||res))return;
-  posting=true;let state="";
-  try{
-    const url=`${slot(d)}/${await myKey(d)}.json`,r=await fetch(url,{method:"PUT",body:JSON.stringify({name:s.name,guesses:fin?(res.w?res.n:9):0,ms:fin?Math.round(Math.max(0,Math.min(864e5,s.t1-s.t0))):0,n:dayNo(d),at:{".sv":"timestamp"}})});
-    if(r.ok)state=fin?"posted":"joined";
-    else{const row=await(await fetch(url,{cache:"no-store"})).json();state=row?.guesses>0?"posted":row&&!fin?"joined":""}
-  }catch{}
-  posting=false;trouble=!state&&fin;
-  if(state){store=read("peakwho.v1",store);store[d]={...store[d],[state]:true};keep()}
-  if(g)boardBox();if(state==="joined"&&result(d))sync(d);
+const needName=()=>!!(BOARD&&g&&(g.mode==="past"||g.mode==="daily"&&g.day===today())&&!g.name&&!rec(g.day)?.posted&&(!over()||g.t1));
+const focusIn=()=>(!needName()?$("q"):$("nick").hidden?$("bPlay"):$("nick")).focus();
+const cleanName=s=>s.replace(/[<>\s]+/g," ").trim().slice(0,20);
+const NOW={".sv":"timestamp"};
+// Every write carries a private key that only this browser can work out, so nobody else can change your entries.
+async function write(d,row){
+  const k=await myKey(d),at=`d${dayNo(d)}/${k}`,s=(await sha("own|"+me.id+"|"+d)).slice(0,32);
+  return fetch(BOARD.replace(/\/$/,"")+"/.json",{method:"PATCH",body:JSON.stringify({["scores/"+at]:{...row,n:dayNo(d)},["proof/"+at]:{s,t:NOW}})});
 }
-setInterval(()=>{if(g)sync(today())},15000);addEventListener("online",()=>{if(g)sync(today())});
+const readRow=async d=>(await fetch(`${slot(d)}/${await myKey(d)}.json`,{cache:"no-store"})).json();
+async function sync(d){
+  const s=rec(d);if(!BOARD||posting||!s?.name||s.posted||d>today()||d<START)return;
+  const res=done(s),fin=!!(res&&s.t1);if(!fin&&(s.joined||res))return;
+  posting=true;let state="",own=false;
+  try{
+    const r=await write(d,{name:s.name,guesses:fin?(res.w?res.n:9):0,ms:fin?Math.round(Math.max(0,Math.min(864e5,s.t1-s.t0))):0,at:NOW});
+    if(r.ok){state=fin?"posted":"joined";own=true}
+    else{const row=await readRow(d);state=row?.guesses>0?"posted":row&&!fin?"joined":""}
+  }catch{}
+  posting=false;if(g?.day===d)trouble=!state&&fin;
+  if(state)setRec(d,{[state]:true,...(own&&{own})});
+  if(g)boardBox();if(state==="joined"&&done(rec(d)))sync(d);
+}
+// Anything finished but not yet on its board is tried again, whichever day it belongs to
+const allDays=()=>[...new Set([...Object.keys(store),...Object.keys(read("peakwho.past",{}))])].sort().reverse();
+const catchUpBoard=()=>{if(!g||posting)return;const d=allDays().find(d=>{const s=rec(d);return s?.name&&!s.posted&&(done(s)?s.t1:!s.joined&&d===today())});if(d)sync(d)};
+setInterval(catchUpBoard,15000);addEventListener("online",catchUpBoard);
 function boardBox(){
-  $("bPost").hidden=!(BOARD&&g.mode==="daily"&&over());
-  $("postErr").hidden=!(trouble&&g.mode==="daily"&&over());$("postErr").textContent="Your result hasn't reached the leaderboard yet. Keep this page open and it will try again.";
+  const on=g.mode!=="practice"&&over();$("bPost").hidden=!(BOARD&&on);
+  $("postErr").hidden=!(trouble&&on);$("postErr").textContent="Your result hasn't reached the leaderboard yet. Keep this page open and it will try again.";
 }
 $("bPost").onclick=()=>openBoard(g.day);
 $("start").onsubmit=e=>{
-  e.preventDefault();const name=$("nick").value.replace(/[<>\s]+/g," ").trim().slice(0,20);
+  e.preventDefault();const name=me.name||cleanName($("nick").value);
   if(!name){$("startSay").textContent="Type a display name to play.";$("nick").focus();return}
-  $("startSay").textContent="";if(g.day!==today()){daily();return}
-  if(catchUp()&&g.name)return;
-  me={...me,...read("peakwho.me",{}),name};keepMe();g.name=name;startClock();save();store[g.day].name=name;keep();draw();if(!over())$("q").focus();sync(g.day);
+  $("startSay").textContent="";if(g.mode==="daily"&&g.day!==today()){daily();return}
+  if(g.mode==="daily"&&catchUp()&&g.name)return;
+  if(g.mode==="past"){const s=rec(g.day);if(s?.name&&s.g?.length>g.guesses.length){past(g.day);return}}
+  me={...me,...read("peakwho.me",{}),name};keepMe();g.name=name;startClock();save();setRec(g.day,{name});draw();if(!over())$("q").focus();trouble=false;sync(g.day);
+};
+// ---- Change display name, here and on the boards this browser has already joined (the latest 60 days)
+function openRename(){$("newName").value=me.name||"";$("nameSay").textContent="";$("dName").showModal();$("newName").select()}
+$("bRename").onclick=$("bRename2").onclick=openRename;
+$("nameForm").onsubmit=async e=>{
+  e.preventDefault();const name=cleanName($("newName").value);if(!name){$("nameSay").textContent="Type a name first.";return}
+  $("saveName").disabled=true;$("nameSay").textContent="Saving…";me={...me,...read("peakwho.me",{}),name};keepMe();
+  let bad=0,old=0;
+  for(const d of allDays().slice(0,60)){
+    const s=rec(d);if(!s?.name||s.name===name)continue;
+    if(!s.joined&&!s.posted){setRec(d,{name});continue}
+    if(!s.own){old++;continue}
+    try{const row=await readRow(d);if(row){const r=await write(d,{name,guesses:row.guesses,ms:row.ms,at:row.at});if(!r.ok)throw 0}setRec(d,{name})}catch{bad++}
+  }
+  if(g?.name)g.name=rec(g.day)?.name||g.name;
+  $("saveName").disabled=false;if(needName())draw();
+  if($("dBoard").open)openBoard(boardDate);
+  $("nameSay").textContent=bad?"Your new name is saved, but some leaderboard entries couldn't be updated. Try again in a moment.":old?`Saved. ${old===1?"1 older entry keeps":old+" older entries keep"} the previous name.`:"Saved.";
+  if(!bad&&!old)setTimeout(()=>$("dName").close(),700);
 };
 let boardDate="";
 const nice=d=>d===today()?"Today":d===addDay(today(),-1)?"Yesterday":new Date(d+"T12:00Z").toLocaleDateString("en-CA",{weekday:"short",month:"short",day:"numeric",year:"numeric",timeZone:"UTC"});
@@ -494,14 +534,15 @@ async function openBoard(d){
   if(!$("dBoard").open)$("dBoard").showModal();if(!BOARD)return;
   try{
     const r=await fetch(slot(d)+".json",{cache:"no-store"});if(!r.ok)throw 0;
-    const mine=await myKey(d),all=Object.entries(await r.json()||{}).map(([k,v])=>({k,...v})).sort((a,b)=>(+a.guesses||99)-(+b.guesses||99)||a.ms-b.ms||a.at-b.at);
+    const mine=await myKey(d),all=Object.entries(await r.json()||{}).map(([k,v])=>({k,...v,late:dayOf(+v.at)>d})).sort((a,b)=>a.late-b.late||(+a.guesses||99)-(+b.guesses||99)||a.ms-b.ms||a.at-b.at);
     if(boardDate!==d)return;
-    const gs=v=>+v.guesses===9?"Not solved":+v.guesses?`${+v.guesses} ${+v.guesses===1?"guess":"guesses"}`:t?"Playing":"Didn't finish",won1=all.length&&+all[0].guesses>0&&+all[0].guesses<9;
+    const gs=v=>+v.guesses===9?"Not solved":+v.guesses?`${+v.guesses} ${+v.guesses===1?"guess":"guesses"}`:t||v.late&&Date.now()-v.at<36e5?"Playing":"Didn't finish",won1=all.length&&!all[0].late&&+all[0].guesses>0&&+all[0].guesses<9;
     $("boardSay").textContent=all.length?`${all.length} ${all.length===1?"player":"players"}, puzzle No. ${dayNo(d)}`:t?"Nobody yet. Play today's puzzle to be first.":"Nobody played that day.";
     if(won1){$("winner").hidden=false;$("winner").innerHTML=`${t?"In the lead":"Winner"}<strong>${esc(all[0].name)}</strong>${gs(all[0])}, ${clock(+all[0].ms)}`}
-    $("rows").innerHTML=all.map((v,i)=>`<li${v.k===mine?' class="me"':""}><b>${i+1}</b><span>${esc(v.name)}${v.k===mine?" (you)":""}</span><span>${gs(v)}</span><span>${+v.guesses?clock(+v.ms):"–"}</span></li>`).join("");
+    $("rows").innerHTML=all.map((v,i)=>`${v.late&&!all[i-1]?.late?'<li class="split">Played later</li>':""}<li${v.k===mine?' class="me"':""}><b>${i+1}</b><span>${esc(v.name)}${v.k===mine?" (you)":""}</span><span>${gs(v)}</span><span>${+v.guesses?clock(+v.ms):"–"}</span></li>`).join("");
   }catch{if(boardDate===d)$("boardSay").textContent="Couldn't load the leaderboard. Try again in a moment."}
 }
+$("bRename2").hidden=!BOARD;
 $("bBoard").onclick=$("bNow").onclick=()=>openBoard(today());
 $("bPrev").onclick=()=>openBoard(addDay(boardDate,-1));$("bNext").onclick=()=>openBoard(addDay(boardDate,1));
 
@@ -521,7 +562,7 @@ document.addEventListener("visibilitychange",async()=>{
   try{await loadRoster()}catch{$("which").textContent="The team list didn't load. Refresh the page to try again.";return}
   for(const i of["bDay","bPast","bPractice","bStats"])$(i).disabled=false;
   navigator.storage?.persist?.().catch(()=>{});
-  daily();sync(today());seen().then(v=>version=v,()=>{});
+  daily();catchUpBoard();seen().then(v=>version=v,()=>{});
 })();
 }
 </script>
