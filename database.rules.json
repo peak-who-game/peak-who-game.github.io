@@ -1,0 +1,50 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "scores": {
+      "$day": {
+        ".read": true,
+        "$id": {
+          ".write": "newData.exists() && (newData.parent().parent().parent().child('proof').child($day).child($id).child('t').val() === now) && (!data.exists() || data.child('guesses').val() === 0 || (newData.child('guesses').val() === data.child('guesses').val() && newData.child('ms').val() === data.child('ms').val() && newData.child('at').val() === data.child('at').val()))",
+          ".validate": "$id.matches(/^[a-f0-9]{24}$/) && newData.hasChildren(['name','guesses','ms','n','at']) && $day === 'd' + newData.child('n').val() && now >= 1797915600000 + (newData.child('n').val() - 1) * 86400000 - 3600000",
+          "name": {
+            ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 20 && !newData.val().matches(/[<>]/)"
+          },
+          "guesses": {
+            ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 9 && newData.val() % 1 === 0"
+          },
+          "ms": {
+            ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 86400000"
+          },
+          "n": {
+            ".validate": "newData.isNumber() && newData.val() >= 1 && newData.val() % 1 === 0"
+          },
+          "at": {
+            ".validate": "newData.val() === now || (newData.val() === data.val() && newData.parent().child('guesses').val() === data.parent().child('guesses').val())"
+          },
+          "$other": {
+            ".validate": false
+          }
+        }
+      }
+    },
+    "proof": {
+      "$day": {
+        "$id": {
+          ".write": "newData.exists() && (data.exists() ? newData.child('s').val() === data.child('s').val() : (!root.child('scores').child($day).child($id).exists() || root.child('scores').child($day).child($id).child('guesses').val() === 0))",
+          ".validate": "newData.hasChildren(['s','t']) && newData.parent().parent().parent().child('scores').child($day).child($id).exists()",
+          "s": {
+            ".validate": "newData.isString() && newData.val().matches(/^[a-f0-9]{32}$/)"
+          },
+          "t": {
+            ".validate": "newData.val() === now"
+          },
+          "$other": {
+            ".validate": false
+          }
+        }
+      }
+    }
+  }
+}
