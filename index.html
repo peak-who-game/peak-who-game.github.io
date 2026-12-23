@@ -28,6 +28,7 @@ button:hover{border-color:var(--gold)}button:disabled{opacity:.5;cursor:default}
 header{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;padding-block:14px}
 h1{font-size:clamp(34px,6vw,50px)}
 header p{margin:2px 0 0;font-size:15px}
+.brand{display:flex;align-items:center;gap:16px}.brand h1{white-space:nowrap}.brand img{width:auto;height:clamp(30px,5vw,42px);flex:none;padding-left:16px;border-left:1px solid #5d7698;box-sizing:content-box}
 nav{display:flex;flex-wrap:wrap;gap:8px}
 nav button{padding:0 13px}
 #hill{display:block;width:100%;height:clamp(200px,31vw,330px)}
@@ -37,7 +38,7 @@ nav button{padding:0 13px}
 </style>
 <section class="scene">
 <div class="top"><header class="wrap">
-  <div><h1>Peak Who</h1><p id="which">Guess the Peakhill teammate in 8 tries</p></div>
+  <div><div class="brand"><h1>Peak Who</h1><img src="logo.svg" alt="Peakhill Capital" width="300" height="68"></div><p id="which">Guess the Peakhill teammate in 8 tries</p></div>
   <nav aria-label="Game menu">
     <button id="bDay">Today's puzzle</button><button id="bHelp">How to play</button><button id="bBoard">Leaderboard</button><button id="bStats">Stats</button><button id="bPast">Past puzzles</button><button id="bPractice">Practice</button>
   </nav>
@@ -150,7 +151,9 @@ dialog .foot{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
 .sq{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px 10px;margin-top:4px}.sq div{display:flex;gap:2px}.sq i{width:11px;height:11px;border-radius:2px;background:var(--line)}.sq i.go{background:var(--go)}.sq i.near{background:var(--near)}
 .bar{display:grid;grid-template-columns:18px minmax(0,1fr);gap:8px;margin:5px 0;font-size:14px;align-items:center}
 .bar div{background:var(--btn);color:var(--btnink);border-radius:4px;padding:2px 8px;text-align:right;min-width:26px;width:var(--w)}
-#day{height:48px;padding:0 12px;border:2px solid var(--ink);border-radius:6px;background:var(--bg);font-size:16px}
+#days{list-style:none;margin:16px 0 0;padding:0}#days li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
+#days strong{display:block;font-size:17px}#days span{font-size:14px;color:var(--soft)}#days .ok{color:light-dark(#17693f,#6fcf97);font-weight:600}#days .acts{display:flex;gap:8px}#older{width:100%;margin-top:8px}
+@media(max-width:480px){#days li{grid-template-columns:minmax(0,1fr)}#days .acts button{flex:1}}
 </style>
 <dialog id="dHelp" aria-labelledby="hh"><h2 id="hh">How to play</h2>
 <p>Name the mystery teammate in 8 guesses. Each guess moves the climber one camp higher and shows how close you are. Green is a match, yellow is close.</p>
@@ -166,7 +169,7 @@ dialog .foot{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
 <div class="foot"><button class="main" data-x>Start guessing</button></div></dialog>
 <dialog id="dBoard" aria-labelledby="hb"><h2 id="hb">Leaderboard</h2><div class="tabs"><button id="bPrev" aria-label="Previous day">◀</button><b id="boardDay"></b><button id="bNext" aria-label="Next day">▶</button><button id="bNow">Today</button></div><p id="winner" hidden></p><p id="boardSay" role="status"></p><ol id="rows"></ol><p style="font-size:14px;color:var(--soft)">Fewest guesses first, then fastest time. A new board starts at midnight Toronto time. Everyone who plays the daily puzzle is listed. Replaying a past puzzle doesn't count.</p><div class="foot"><button class="main" data-x>Close</button></div></dialog>
 <dialog id="dStats" aria-labelledby="hs"><h2 id="hs">Your stats</h2><div class="nums" id="nums"></div><div id="dist"></div><h3 id="hh3">Your daily results</h3><div id="hist"></div><p style="font-size:14px;color:var(--soft)">Daily puzzles only, saved in this browser.</p><div class="foot"><button class="main" data-x>Close</button></div></dialog>
-<dialog id="dPast" aria-labelledby="hp"><h2 id="hp">Past puzzles</h2><p id="noPast" hidden>There are no past puzzles yet. Today is the very first one, and it will be here to replay from tomorrow.</p><p id="pickDay"><label for="day">Pick a day. It won't change your stats or that day's leaderboard.</label></p><input type="date" id="day"><div class="foot"><button class="main" id="goDay">Play this day</button><button data-x>Close</button></div></dialog>
+<dialog id="dPast" aria-labelledby="hp"><h2 id="hp">Past puzzles</h2><p id="pastSay"></p><ul id="days"></ul><button id="older" hidden>Show older days</button><div class="foot"><button class="main" data-x>Close</button></div></dialog>
 
 <script>
 {
@@ -264,7 +267,7 @@ const result=d=>{const s=store[d];if(!s?.g)return null;const w=s.g.includes(s.a)
 
 function draw(fresh){
   const n=g.guesses.length,a=A(),end=over();
-  $("which").textContent=g.mode==="past"?`No. ${dayNo(g.day)}, ${g.day}, doesn't count for stats or the leaderboard`:`No. ${dayNo(g.day)}, guess the Peakhill teammate in 8 tries`;
+  $("which").textContent=g.mode==="past"?`Past puzzle No. ${dayNo(g.day)}, ${longDay(g.day)}, just for fun`:`No. ${dayNo(g.day)}, guess the Peakhill teammate in 8 tries`;
   $("board").innerHTML=g.guesses.map((name,i)=>{const p=BY[name];return`<div class="row${fresh&&i===n-1?" new":""}" role="group" aria-label="Guess ${i+1}: ${esc(name)}"><div class="who">${esc(name)}</div>${clues(p,a).map((c,j)=>{
     const st=c.s==="go"?"match":c.s?"close":"no match",ar=c.d?`<i>${c.d>0?"▲":"▼"} ${c.w[+(c.d>0)]}</i>`:"";
     return`<div class="t ${c.s}" style="--i:${j}" role="img" aria-label="${c.k}: ${esc(c.big??c.v)}${c.sub?", "+esc(c.sub):""}, ${st}${c.d?", answer is "+c.w[+(c.d>0)]:""}"><em>${c.k}</em>${c.big!=null?`<b>${c.big}</b>`:esc(c.v)}${c.sub?`<i>${esc(c.sub)}</i>`:""}${ar}</div>`}).join("")}</div>`}).join("")
@@ -403,8 +406,23 @@ $("bShare").onclick=async()=>{
   try{await navigator.clipboard.writeText(t);$("bShare").textContent="Copied"}catch{$("bShare").textContent="Copy blocked here"}
 };
 $("bHelp").onclick=()=>$("dHelp").showModal();
-$("bPast").onclick=()=>{const y=addDay(today(),-1),none=y<START;$("noPast").hidden=!none;for(const i of["pickDay","day","goDay"])$(i).hidden=none;$("day").min=START;$("day").max=y;$("day").value=y;$("dPast").showModal()};
-$("goDay").onclick=()=>{const d=$("day").value;if(d>=START&&d<today()){$("dPast").close();past(d)}else $("day").reportValidity()};
+// Past puzzles: every earlier day, newest first, two weeks at a time
+let shown=14;
+const longDay=d=>new Date(d+"T12:00Z").toLocaleDateString("en-CA",{weekday:"long",month:"long",day:"numeric",timeZone:"UTC",...(d.slice(0,4)!==today().slice(0,4)&&{year:"numeric"})});
+function pastList(){
+  store=read("peakwho.v1",store);const total=dayNo(today())-1;
+  $("pastSay").textContent=total<1?"There are no past puzzles yet. Today's will be here from tomorrow.":`${total===1?"There is 1 past puzzle":`There are ${total} past puzzles`} so far, and a new one is added every day. Playing them is just for fun: it won't change your stats or the leaderboard.`;
+  $("days").innerHTML=Array.from({length:Math.max(0,Math.min(total,shown))},(_,i)=>{
+    const d=addDay(today(),-1-i),x=result(d),full=longDay(d);
+    return`<li><div><strong>${i?full:"Yesterday, "+full}</strong><span>No. ${dayNo(d)} · </span><span class="${x?.w?"ok":""}">${x?x.w?`✓ You solved it in ${x.n}`:"You didn't solve it":"You haven't played it"}</span></div><div class="acts"><button class="main" data-play="${d}" aria-label="${x?"Play again":"Play"}, ${full}">${x?"Play again":"Play"}</button><button data-board="${d}" aria-label="Leaderboard for ${full}">Leaderboard</button></div></li>`}).join("");
+  $("older").hidden=total<=shown;
+}
+$("bPast").onclick=()=>{shown=14;pastList();$("dPast").showModal()};
+$("older").onclick=()=>{const n=shown;shown+=14;pastList();$("days").children[n]?.querySelector("button").focus()};
+$("days").onclick=e=>{
+  const b=e.target.closest("button");if(!b)return;$("dPast").close();
+  if(b.dataset.play){past(b.dataset.play);scrollTo({top:0});$("q").focus()}else openBoard(b.dataset.board);
+};
 $("bStats").onclick=()=>{
   const done=Object.entries(store).map(([d,s])=>({d,n:s.g.length,w:s.g.includes(s.a)})).filter(r=>r.w||r.n>=8),wins=new Set(done.filter(r=>r.w).map(r=>r.d));
   let cs=0,d=today();if(!wins.has(d)&&!done.some(r=>r.d===d))d=addDay(d,-1);while(wins.has(d)){cs++;d=addDay(d,-1)}
